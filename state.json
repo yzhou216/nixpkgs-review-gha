@@ -1715,8 +1715,17 @@
   },
   "514448": {
    "head": "a0f07ffe371ec5640b5c4751b6101e47af365fa1",
+   "on_success": "nothing",
    "previous_run_id": 41172012785,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 46210943751,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:23:18+00:00",
    "title": "python3Packages.openturns: 1.26 -> 1.28"
   },
   "514541": {
