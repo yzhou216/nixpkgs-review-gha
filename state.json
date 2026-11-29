@@ -45478,7 +45478,17 @@
   },
   "594814": {
    "head": "b1d20dfbcca29b5ec26218eca06308af066b92c4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46233621121,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:28:20+00:00",
    "title": "nim-atlas: 0.16.4 -> 0.17.1"
   },
   "594818": {
@@ -45525,17 +45535,47 @@
   },
   "594821": {
    "head": "bb63869edf5f107578d3a8b86930ab5ef4642583",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46233572736,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:27:41+00:00",
    "title": "vscode-extensions.databricks.databricks: 2.23.0 -> 2.24.1"
   },
   "594829": {
    "head": "440035d84c5e10aa55995bb8f0b20dc16be04f0d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46233212941,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:22:49+00:00",
    "title": "terminus-rs: 3.8.0 -> 3.10.0"
   },
   "594830": {
    "head": "4647dbaa9d7b02cc8ed9f5212769e0a9c1b50bb6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46232162340,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:08:44+00:00",
    "title": "python3Packages.uasiren: 0.0.1 -> 0.2.0"
   },
   "594834": {
