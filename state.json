@@ -44966,6 +44966,8 @@
    "title": "libredwg: 0.14 -> 0.15"
   },
   "594674": {
+   "examined": 1,
+   "final": "review (aarch64-linux): The operation was canceled.; review (x86_64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "d2764c76f7a00f5e11370712bb4a461f7f6bcff9",
    "on_success": "nothing",
    "previous_run_id": null,
