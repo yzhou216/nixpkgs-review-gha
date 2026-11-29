@@ -26165,9 +26165,10 @@
    "title": "sioyek: 2.0.0-unstable-2026-10-31 -> 2.0.0-unstable-2026-11-04"
   },
   "587086": {
-   "head": "c393da787c7ce544c1683c4c8139bbb0325d4749",
-   "status": "requeue",
-   "title": "home-assistant-custom-components.localthings: 0.35.0 -> 0.38.0"
+   "reason": "merge conflict",
+   "status": "skipped",
+   "title": "home-assistant-custom-components.localthings: 0.35.0 -> 0.38.0",
+   "tries": 0
   },
   "587089": {
    "head": "9b5455122d1ca9abc09ed95fd65781839941c0bd",
@@ -26737,9 +26738,10 @@
    "title": "homer: 26.08.3 -> 26.11.2"
   },
   "587275": {
-   "head": "ea81bbd9b58533a5288b64b73340e20754dcd960",
-   "status": "requeue",
-   "title": "python3Packages.pypdfium2: 5.14.0 -> 5.15.2"
+   "reason": "merge conflict",
+   "status": "skipped",
+   "title": "python3Packages.pypdfium2: 5.14.0 -> 5.15.2",
+   "tries": 0
   },
   "587302": {
    "head": "a9f8b1399721402e311ed696d63977039d4227da",
@@ -34307,9 +34309,10 @@
    "title": "tree-sitter-grammars.tree-sitter-tcl: 0-unstable-2026-08-05 -> 0-unstable-2026-11-09"
   },
   "591017": {
-   "head": "5ea30c68cf8111111bba404056d14e85d31f9ba9",
-   "status": "requeue",
-   "title": "unsloth-desktop: 0.1.916-beta -> 0.1.921-beta"
+   "reason": "merge conflict",
+   "status": "skipped",
+   "title": "unsloth-desktop: 0.1.916-beta -> 0.1.921-beta",
+   "tries": 0
   },
   "591023": {
    "head": "332e6251ab4709571e137b99814e6fe4255948d8",
@@ -44534,7 +44537,16 @@
   },
   "594553": {
    "head": "288c7ec745bc21b255164b1a30d65ab6baf762c7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205847999,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:19:48+00:00",
    "title": "coroot-node-agent: 1.38.2 -> 1.38.3"
   },
   "594556": {
@@ -44554,37 +44566,100 @@
   },
   "594567": {
    "head": "e5d4cee932bbb13524ffa15c8ff0c4a1837c978b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205779048,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:18:52+00:00",
    "title": "xcb-imdkit: 1.0.9 -> 1.0.10"
   },
   "594568": {
    "head": "b667a5d0bb71a37eec870b0a9e8f5dd9f85c338f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205723772,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:18:11+00:00",
    "title": "fcitx5-anthy: 5.1.11 -> 5.1.12"
   },
   "594569": {
    "head": "b0828edf1e4728dc74555915c4a1ff75ea2295c4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205559031,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:16:06+00:00",
    "title": "fcitx5-gtk: 5.1.7 -> 5.1.8"
   },
   "594570": {
    "head": "3ed171fd866f26ebd9fe3670b7e1576aa912c965",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205504731,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:15:26+00:00",
    "title": "kdePackages.fcitx5-unikey: 5.1.12 -> 5.1.13"
   },
   "594571": {
    "head": "bc4a7e10a80fa0a5286845f672d4948d33208535",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205449252,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:14:47+00:00",
    "title": "fcitx5-rime: 5.1.16 -> 5.1.17"
   },
   "594572": {
    "head": "56558b69e3779023823151b3c1b6d73c4b625271",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205392217,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:14:05+00:00",
    "title": "kdePackages.fcitx5-skk-qt: 5.1.11 -> 5.1.12"
   },
   "594573": {
    "head": "c013efa696842816d46590aaca4993b906e1b89c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205341912,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:13:26+00:00",
    "title": "kdePackages.fcitx5-configtool: 5.1.16 -> 5.1.17"
   },
   "594585": {
@@ -44604,7 +44679,15 @@
   },
   "594604": {
    "head": "f15e52b6d6213b1283ba4c42d0ff0c92b9427b09",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205260671,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-11-29T00:12:24+00:00",
    "title": "maptool: 1.18.8 -> 1.18.9"
   },
   "594606": {
@@ -44629,17 +44712,43 @@
   },
   "594630": {
    "head": "0ac4f8daf796a12ca5727fd64db9844c05c9c297",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204997220,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:09:09+00:00",
    "title": "home-assistant-custom-components.philips-sonicare-ble: 0.36.0 -> 0.37.0b1"
   },
   "594636": {
    "head": "cd643493b7c43f180a75e348dedfe38a4af7e0ae",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204947934,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-11-29T00:08:30+00:00",
    "title": "omada-software-controller: 6.3.0.45 -> 6.3.0.112"
   },
   "594648": {
    "head": "6c83d39feccee5093dc2239be4ce6122f0f38eb4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204890061,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:07:48+00:00",
    "title": "gcsfuse: 3.11.6 -> 4.0.0"
   },
   "594649": {
@@ -44669,12 +44778,30 @@
   },
   "594676": {
    "head": "e90c88dfe10f0208d9d7a8d080959107b71f9c4d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204654212,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:04:56+00:00",
    "title": "python3Packages.cantools: 45.1.2 -> 45.2.0"
   },
   "594679": {
    "head": "085e1833a395f35c06fa68f088dcf9ee91aa088d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204601956,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:04:15+00:00",
    "title": "goldendict-ng: 26.11.0 -> 26.11.1"
   },
   "594683": {
@@ -44699,127 +44826,363 @@
   },
   "594690": {
    "head": "afb860af6a3e4cab7a755d87f94d103570d2f64b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205673434,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:17:32+00:00",
    "title": "fortran-fpm: 0.13.0 -> 0.14.0"
   },
   "594691": {
    "head": "abf844f0216d242593c9157b4cfd81aee30fcf3c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205613861,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:16:46+00:00",
    "title": "lstk: 1.4.5 -> 1.5.1"
   },
   "594692": {
    "head": "79ad2c3ba14285a121733d78c62509793f37cf43",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205161098,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:11:10+00:00",
    "title": "gearboy: 3.8.21 -> 3.8.22"
   },
   "594693": {
    "head": "ab8f73258ff84b8a7f70ccfb9dbcd22ebe02184d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205106265,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:10:29+00:00",
    "title": "python3Packages.odfdo: 3.27.3 -> 3.27.4"
   },
   "594700": {
    "head": "4d41669927314c4dc238a709c12e0afdf4a926b2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46205048645,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:09:49+00:00",
    "title": "phpPackages.grumphp: 2.26.0 -> 2.27.2"
   },
   "594721": {
    "head": "20247904654631001a867d02ae3c3673181366a3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204769336,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:06:17+00:00",
    "title": "pscale: 0.353.0 -> 0.357.0"
   },
   "594728": {
    "head": "d2dd688e61ee35f6495e4ab617daca11ff28af59",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204712647,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:05:35+00:00",
    "title": "python3Packages.pyinstrument: 5.1.3 -> 5.1.4"
   },
   "594732": {
    "head": "fe93f7cda16b48afe909df26ebbc6dba92eff5fb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204471079,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:02:42+00:00",
    "title": "python3Packages.perplexityai: 0.46.1 -> 0.50.0"
   },
   "594733": {
    "head": "14aa5661475b580439978b22a1c834a6b9711cf7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204382261,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:01:36+00:00",
    "title": "comrak: 1.0.0 -> 1.2.0"
   },
   "594736": {
    "head": "105b1133441580da8624d8a1526c3858ef728725",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204310642,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T00:00:49+00:00",
    "title": "img4tool: 227 -> 229"
   },
   "594738": {
    "head": "9745d3fc5a52aed93bb7cb145b63209ee4290331",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204248411,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:00:10+00:00",
    "title": "valeStyles.redhat: 683 -> 688"
   },
   "594741": {
    "head": "45f215bb7812a53a196384c338d8f0d35ce1e16b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204195216,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-28T23:59:29+00:00",
    "title": "gefyra: 2.5.7 -> 2.5.10"
   },
   "594744": {
    "head": "4588502060446d497e6128ab360196f73b940d5d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204149002,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:58:50+00:00",
    "title": "gogcli: 0.48.1 -> 0.48.2"
   },
   "594745": {
    "head": "b15d04f552f99124eadfe71ccdab5511eea0059d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204099046,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:58:09+00:00",
    "title": "tock: 2.1.0 -> 2.3.0"
   },
   "594753": {
    "head": "d81ef85a391eaa2e34d88da977567c6318501eef",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204051411,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:57:30+00:00",
    "title": "vscode-extensions.danielsanmedium.dscodegpt: 3.24.81 -> 3.24.87"
   },
   "594754": {
    "head": "12cc2052d70b595b25dd8de5a59a0b082ccaa0c2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46204003080,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:56:49+00:00",
    "title": "gokrazy: 0-unstable-2026-11-16 -> 0-unstable-2026-11-28"
   },
   "594758": {
    "head": "f73356903dc02042fa5126489c42cbbc404c4e3a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203954106,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:56:10+00:00",
    "title": "wordcraft: 0.18.1 -> 0.19.1"
   },
   "594763": {
    "head": "fdd6d8333b73562796c6ab1e38ccc72650835052",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203896176,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:55:24+00:00",
    "title": "crates-tui: 0.1.25 -> 0.1.26"
   },
   "594767": {
    "head": "7017c88fd22f1047c1bfb7812f0b2d1759d5cef8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203846042,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-28T23:54:45+00:00",
    "title": "siril: 1.4.4 -> 1.4.5"
   },
   "594777": {
-   "head": "9ae6883fed061be950ce4ecf4ee8516534c7421f",
-   "status": "requeue",
-   "title": "simpleini: 4.27 -> 4.28"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "simpleini: 4.27 -> 4.28",
+   "tries": 1
   },
   "594781": {
    "head": "569e9745116ff9453c4ae6c8dd027ef7bcf7167c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203750512,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:53:29+00:00",
    "title": "jactionlint: 2.6.0 -> 2.7.0"
   },
   "594782": {
    "head": "019068316576e783bc183eaff6bc3768b5b08d53",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203698334,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:52:48+00:00",
    "title": "muse-code: 1.4.23 -> 1.4.25"
   },
   "594784": {
    "head": "506c9d8ca668ff0b8cd5e63f2d5ae801c3ff0e08",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203646516,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-28T23:52:09+00:00",
    "title": "plasma-panel-colorizer: 8.0.0 -> 8.2.0"
   },
   "594785": {
    "head": "b5a88ab169f96e60b586183853ff33ab564ac4cb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203600545,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:51:33+00:00",
    "title": "arxiv-latex-cleaner: 1.0.12 -> 1.4.2"
   },
   "594786": {
    "head": "1ab9e4a6f3d8474d25b44493e6410960bd8dcb06",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46203554908,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-28T23:50:58+00:00",
    "title": "sqldef: 3.11.30 -> 3.11.31"
   }
  }
