@@ -45434,12 +45434,32 @@
   },
   "594788": {
    "head": "3aa069a494917aef2c6b8cfa0825c00b4eb68ac3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46235177997,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:49:00+00:00",
    "title": "python3Packages.django-import-export: 4.4.5 -> 4.4.6"
   },
   "594792": {
    "head": "d7a3660099b01ea3b659ba900679de12ac3635f7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46235128154,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:48:20+00:00",
    "title": "whichllm: 0.6.8 -> 0.6.9"
   },
   "594795": {
@@ -45458,22 +45478,62 @@
   },
   "594803": {
    "head": "fe641bdb818bbe5dd4b0383dbc6e4e8418db7458",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46234928914,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:45:37+00:00",
    "title": "smenu: 1.5.0 -> 1.6.0"
   },
   "594805": {
    "head": "79696ff04575e6bb6b89dab5a3f374829c502ae5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46234863607,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:44:52+00:00",
    "title": "asmjit: 0-unstable-2026-03-26 -> 0-unstable-2026-11-25"
   },
   "594811": {
    "head": "9ffd68ccef9460fce6f3ade12e7f1e982055c492",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46234509597,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:40:07+00:00",
    "title": "python3Packages.imagecodecs: 2026.10.10 -> 2026.11.11"
   },
   "594813": {
    "head": "0e1d97f01baafa36e2c9ec48eacf26bc3012c753",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46234309410,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T06:37:24+00:00",
    "title": "bento: 1.21.1 -> 1.23.0"
   },
   "594814": {
