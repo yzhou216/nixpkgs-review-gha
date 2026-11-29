@@ -1714,6 +1714,7 @@
    "title": "python3Packages.ftputil: 5.1.0 -> 5.2.0"
   },
   "514448": {
+   "final": "cancelled after 4 hours",
    "head": "a0f07ffe371ec5640b5c4751b6101e47af365fa1",
    "on_success": "nothing",
    "previous_run_id": 41172012785,
