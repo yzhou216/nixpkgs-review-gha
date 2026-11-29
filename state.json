@@ -44567,7 +44567,17 @@
   },
   "594549": {
    "head": "3aa10cb543f1cc17e7d7e330fc3850d5ffd03c91",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46210632858,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:19:28+00:00",
    "title": "go-dnscollector: 3.3.7 -> 3.3.8"
   },
   "594553": {
@@ -44586,17 +44596,47 @@
   },
   "594556": {
    "head": "50531f4d233d0c9219e367bd863e946f67ec648d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46210586211,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:18:49+00:00",
    "title": "python3Packages.ahocorasick-rs: 1.0.3 -> 1.0.4"
   },
   "594559": {
    "head": "f1a7c96750af4b66ec0cfda11fed5dec5990c656",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46210032619,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:11:56+00:00",
    "title": "renovate: 44.247.1 -> 45.3.2"
   },
   "594564": {
    "head": "abbd0eadc67a0f6ad45232c7e46054010088b9eb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46209888774,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:10:10+00:00",
    "title": "nedit: 5.8 -> 5.8.1"
   },
   "594567": {
@@ -44699,17 +44739,47 @@
   },
   "594585": {
    "head": "e99369ccf42a3705301edfd6a1cb8f75e8db4248",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46209756840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:08:28+00:00",
    "title": "python3Packages.python-bsblan: 6.2.1 -> 7.0.0"
   },
   "594589": {
    "head": "ab3ab113a4de514d17b77eafca46570753e6e341",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46209293450,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T01:02:37+00:00",
    "title": "transfer-sh: 1.6.1 -> 1.7.0"
   },
   "594600": {
    "head": "9fb3c83c574a20f1536b1715e8cec446f99da84b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208900526,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:57:46+00:00",
    "title": "python3Packages.yara-x: 1.23.0 -> 1.25.0"
   },
   "594604": {
@@ -44727,22 +44797,62 @@
   },
   "594606": {
    "head": "111544852c33720d7bfbbcfb9571e1da646b327a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208851679,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:57:07+00:00",
    "title": "magic-vlsi: 8.3.703 -> 8.3.709"
   },
   "594607": {
    "head": "ada2066b0ab36de45f0d6b090c9b97a5b6e6391a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208719405,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:55:25+00:00",
    "title": "updatecli: 0.123.0 -> 0.125.0"
   },
   "594609": {
    "head": "bd06d9682d9c0a2548085fd832dea4bd28a475eb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208652461,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:54:39+00:00",
    "title": "zuban: 0.10.2 -> 0.11.1"
   },
   "594629": {
    "head": "c41b67be3fc9dc9f4f00304c08cda27639449d1f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208600428,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:54:00+00:00",
    "title": "cargo-deny: 0.21.0 -> 0.22.2"
   },
   "594630": {
@@ -44788,7 +44898,17 @@
   },
   "594649": {
    "head": "9875bf844f10323a3b48904647a60f656cca8dce",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46208387976,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T00:51:17+00:00",
    "title": "topgrade: 17.16.0 -> 17.17.0"
   },
   "594650": {
