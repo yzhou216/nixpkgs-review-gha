@@ -46300,6 +46300,7 @@
    "title": "openrazer-daemon: 3.12.4 -> 3.12.5"
   },
   "594953": {
+   "final": "cancelled after 4 hours",
    "head": "fe476b2d75c7a629b0422f50d9329322695140e1",
    "on_success": "nothing",
    "previous_run_id": null,
