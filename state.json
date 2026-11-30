@@ -47649,13 +47649,12 @@
   },
   "595399": {
    "examined": 1,
+   "final": "closed before the re-run",
    "head": "ed120ca6238ee894a9dd8ffa30cab9a414d2b9ec",
    "no_runner_at": "2026-11-30T09:35:51+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-11-30T10:05:51+00:00",
    "run_id": 46388329701,
    "status": "dispatched",
    "systems": [
