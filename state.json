@@ -46354,7 +46354,16 @@
   },
   "595035": {
    "head": "241c3fab441cb6cb91fd9d920635d052e0275691",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326532986,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-30T00:02:33+00:00",
    "title": "unfold: 1.0.4 -> 1.0.5"
   },
   "595066": {
@@ -46379,12 +46388,30 @@
   },
   "595100": {
    "head": "5db272852d9fca0a04273df8aa5cc9c0091d70fa",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326273764,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:59:55+00:00",
    "title": "yarnspinner-console: 3.3.0 -> 3.3.4"
   },
   "595101": {
    "head": "75497790be769f8c0408211e1ad3f0138a85a1d8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325927657,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:55:43+00:00",
    "title": "python3Packages.openrazer: 3.12.4 -> 3.12.5"
   },
   "595103": {
@@ -46434,182 +46461,513 @@
   },
   "595171": {
    "head": "a5060e1c01f6399cf2e0f31b2e6f9c873916f623",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326467796,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:01:51+00:00",
    "title": "python3Packages.elementpath: 5.1.1 -> 5.1.4"
   },
   "595172": {
    "head": "1eb82d5114ae9423e00731a65ae246904a589df4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326343290,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:00:35+00:00",
    "title": "gecode: 6.6.0 -> 6.6.1"
   },
   "595174": {
    "head": "48f29b4f3f3ceb419749f562d52def1ec040ac90",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325548996,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:51:22+00:00",
    "title": "home-assistant-custom-components.tibber_local: 2026.11.1 -> 2026.11.3"
   },
   "595181": {
    "head": "f5bd26c8657d45414a6325e080e98406cc82e024",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325488819,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:50:42+00:00",
    "title": "python3Packages.zigpy: 2.4.1 -> 2.5.1"
   },
   "595188": {
    "head": "5fa19b8ee0abc6f13df21f06846a8b4f895fa1f8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326210479,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:59:07+00:00",
    "title": "opentrack: 2026.1.0-unstable-2026-10-30 -> 2026.1.0-unstable-2026-11-25"
   },
   "595189": {
    "head": "56274e29888e3df13e839611c8508750381a1887",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326154517,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:58:27+00:00",
    "title": "python3Packages.django-ical: 1.9.2 -> 1.10.0"
   },
   "595192": {
    "head": "9526afcfc9734d76c642aefecc1a2a1a43076ce8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326097501,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:57:45+00:00",
    "title": "stalwart-cli: 2.0.0 -> 2.0.1"
   },
   "595198": {
    "head": "e79ff6fd17dbf7e847f3c317e39583b7160f1b19",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325254451,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:48:03+00:00",
    "title": "bilibili: 1.20.0-2 -> 1.21.0-1"
   },
   "595199": {
    "head": "f3a245712c6437820887f910320dfd9f2b8fd592",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46326042787,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:57:05+00:00",
    "title": "rain-bittorrent: 2.4.5 -> 2.5.1"
   },
   "595202": {
    "head": "504d29203af45068da8dd6dead56244f079b44ec",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325984081,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:56:23+00:00",
    "title": "python3Packages.coqpit: 0.2.5 -> 0.2.6"
   },
   "595207": {
    "head": "07d9e021aef3d900b1422981cd9651279c016bac",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325865939,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:55:01+00:00",
    "title": "pkgsite: 0.6.0-unstable-2026-11-17 -> 0.7.0-unstable-2026-11-24"
   },
   "595208": {
    "head": "14855b4f1a65217be0dc36169c9f6f7d236a3fa1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325132073,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:46:39+00:00",
    "title": "simplex-chat-desktop: 7.1.4 -> 7.1.5"
   },
   "595209": {
    "head": "00c3db38124c36e9b3b26f2b4cb3f76d371c085e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325764776,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:53:49+00:00",
    "title": "valeStyles.alex: 0.2.3 -> 0.3.0"
   },
   "595210": {
    "head": "928b2857f5171d472c8f63e7ff2b15eefa0cbf4e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325657333,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:52:36+00:00",
    "title": "vscode-extensions.shd101wyy.markdown-preview-enhanced: 0.8.40 -> 0.8.41"
   },
   "595218": {
    "head": "0cc923787612506f460fb5d38aee826a164f5956",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325422132,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:50:00+00:00",
    "title": "vscode-extensions.hediet.vscode-drawio: 1.18.0 -> 1.19.0"
   },
   "595220": {
    "head": "2ba4a1cee3f3d52a931fdfa3b99fe5f8260da71d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325312609,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:48:43+00:00",
    "title": "logisim-evolution: 5.0.0 -> 5.1.0"
   },
   "595224": {
    "head": "de0855c2bf271f01bcc79d9b2ade387f6706ccb5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325058664,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:45:49+00:00",
    "title": "httrack: 3.51.0 -> 3.52.0"
   },
   "595227": {
    "head": "9d1c03d0c50fc59312fb347e2b3a0203fd6dd352",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46325002279,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:45:13+00:00",
    "title": "flix: 0.80.0 -> 0.81.0"
   },
   "595229": {
    "head": "f43e08b0bbf63eb535947e569dd00c0fb4c70500",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324893733,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:43:59+00:00",
    "title": "python3Packages.fastcore: 2.3.3 -> 2.3.10"
   },
   "595232": {
    "head": "1fac2bc6de273305a58a3040e7f632e83a6df2fe",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324833066,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:43:16+00:00",
    "title": "python3Packages.py-synologydsm-api: 2.12.0 -> 2.12.2"
   },
   "595237": {
    "head": "d2c223800649e86782fa57c565d95392f625ae33",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324780798,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:42:40+00:00",
    "title": "lightning-terminal: 0.17.11 -> 0.17.12"
   },
   "595244": {
    "head": "713608c96cb12b7dede0658917ca34f73a37a415",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324724117,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:42:02+00:00",
    "title": "androidStudioPackages.canary: 2026.3.1.1 -> 2026.3.1.4"
   },
   "595248": {
    "head": "99526d7af5448f2cfb2b138144d0eba518bf9e18",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324671734,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:41:27+00:00",
    "title": "dhcpdump: 2.00 -> 2.01"
   },
   "595251": {
    "head": "b4a1cbe281ec0df12f7859a449e928bdd27f9e47",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324609883,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:40:45+00:00",
    "title": "inotify-tools: 4.26.287 -> 4.26.291"
   },
   "595254": {
    "head": "efc374355b53d828db420dc867085bda86e119e9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324546303,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:40:05+00:00",
    "title": "chainsaw: 2.18.0 -> 2.18.1"
   },
   "595255": {
    "head": "03894f4db6738fa18a88249a0d0ad0d7344b7742",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324487180,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:39:23+00:00",
    "title": "linuxPackages.pktgen: 26.03.0 -> 26.11.0"
   },
   "595256": {
-   "head": "f2281f8619ba61ccad73c2a99db852c737904404",
-   "status": "requeue",
-   "title": "pg_exporter: 1.6.0 -> 1.6.1"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "pg_exporter: 1.6.0 -> 1.6.1",
+   "tries": 0
   },
   "595258": {
    "head": "56aca1f02e6c04a84e13eba87ba3f90d969412ca",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324429977,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:38:42+00:00",
    "title": "apache-jena: 6.2.0 -> 6.3.0"
   },
   "595259": {
    "head": "4d6c5802e500bc7d2f04c1a489bddaf0790a4f26",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324360646,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:37:54+00:00",
    "title": "python3Packages.alibabacloud-gateway-pop: 0.1.6 -> 0.1.7"
   },
   "595260": {
    "head": "3e2770e509ac43af79f4a202554297f0fa749683",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324302377,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-11-29T23:37:14+00:00",
    "title": "hifile: 0.9.21.1 -> 0.9.22.0"
   },
   "595262": {
    "head": "db61020b4d719bca92fe8529a733d0119ad23805",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324239739,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:36:32+00:00",
    "title": "python3Packages.google-nest-sdm: 9.2.1 -> 9.2.3"
   },
   "595265": {
    "head": "7a4a3067960584130df7c2049b365b05f6b0a312",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324177511,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:35:52+00:00",
    "title": "boring: 0.18.0 -> 0.18.2"
   },
   "595267": {
    "head": "9401eae808c488019945eda7b6c0464b700f7710",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324112329,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:35:10+00:00",
    "title": "wtfutil: 0.51.0 -> 0.51.1"
   },
   "595271": {
    "head": "6515cadfd831358a1094403df86702942213499d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46324052126,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-29T23:34:29+00:00",
    "title": "qownnotes: 26.11.11 -> 26.11.17"
   },
   "595283": {
-   "head": "35a3c942893a322532f0fe160d82df69d30d5bf9",
-   "status": "requeue",
-   "title": "terraform-providers.selectel_selectel: 9.7.0 -> 9.8.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "terraform-providers.selectel_selectel: 9.7.0 -> 9.8.0",
+   "tries": 1
   },
   "595284": {
    "head": "7abc0d50e39cfffe4d747162bc877b8c44f3e623",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46323940841,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-11-29T23:33:15+00:00",
    "title": "snippetpixie: 1.5.3 -> 1.5.4"
   }
  }
