@@ -48342,7 +48342,17 @@
   },
   "595661": {
    "head": "feb64435c33ae2623d7a074f58fd55778e7cfb1b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46501964061,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T20:03:35+00:00",
    "title": "tdlib: 1.8.70 -> 1.8.71"
   },
   "595668": {
@@ -48389,10 +48399,14 @@
    "title": "libretro.vice-x128: 0-unstable-2026-11-09 -> 0-unstable-2026-11-28"
   },
   "595682": {
+   "examined": 1,
    "head": "8eddbb87246321e70ea4ebbd842c86a08a219dcf",
+   "no_runner_at": "2026-11-30T20:22:00+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T20:52:00+00:00",
    "run_id": 46499999776,
    "status": "dispatched",
    "systems": [
@@ -48404,10 +48418,14 @@
    "title": "nerva: 1.84.6 -> 1.87.0"
   },
   "595684": {
+   "examined": 1,
    "head": "c0b6092f4a1fa8c100dbbfb08bacb67f4405fdac",
+   "no_runner_at": "2026-11-30T20:17:00+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T20:47:00+00:00",
    "run_id": 46499671604,
    "status": "dispatched",
    "systems": [
@@ -48478,10 +48496,14 @@
    "title": "python3Packages.microsoft-kiota-serialization-form: 1.18.0 -> 1.19.0"
   },
   "595698": {
+   "examined": 1,
    "head": "408d8a23f1d9f6a51ec9c9d545930e9c2e38a311",
+   "no_runner_at": "2026-11-30T20:03:21+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T20:33:21+00:00",
    "run_id": 46497322891,
    "status": "dispatched",
    "systems": [
@@ -48493,10 +48515,14 @@
    "title": "mc-monitor: 1.18.3 -> 1.21.1"
   },
   "595703": {
+   "examined": 1,
    "head": "d6c8433cd1c444d2c9867059173e490a5eac1221",
+   "no_runner_at": "2026-11-30T20:00:21+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T20:30:21+00:00",
    "run_id": 46497177523,
    "status": "dispatched",
    "systems": [
