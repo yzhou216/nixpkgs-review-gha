@@ -47540,7 +47540,17 @@
   },
   "595372": {
    "head": "32063421910bae45edc3117bcf7272e074d94992",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46390154459,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T09:24:06+00:00",
    "title": "rio: 0.5.28 -> 0.5.32"
   },
   "595376": {
@@ -47551,17 +47561,47 @@
   },
   "595377": {
    "head": "5c8a42069d798451ac741c645d04023bb4290ea2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46389882104,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T09:22:21+00:00",
    "title": "openfortivpn: 1.24.1 -> 1.24.2"
   },
   "595378": {
    "head": "f207b1c188c1dec7e7197ed8c1153f7f10232e7d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46389768712,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T09:21:38+00:00",
    "title": "quickemu: 4.9.9 -> 4.9.10"
   },
   "595384": {
    "head": "50a52b11424f33f0bc735f3a337339c36aa3b5ab",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46389663203,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T09:20:58+00:00",
    "title": "infracost: 0.10.50 -> 0.10.51"
   },
   "595385": {
@@ -47580,7 +47620,17 @@
   },
   "595387": {
    "head": "588a680e7085499e038aa83d24efe7663fe772b3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46388731513,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T09:15:00+00:00",
    "title": "vscode-extensions.ms-vscode-remote.remote-containers: 0.469.0 -> 0.481.0"
   },
   "595388": {
@@ -47598,10 +47648,14 @@
    "title": "libretro.mame2003: 0-unstable-2026-11-17 -> 0-unstable-2026-11-22"
   },
   "595399": {
+   "examined": 1,
    "head": "ed120ca6238ee894a9dd8ffa30cab9a414d2b9ec",
+   "no_runner_at": "2026-11-30T09:35:51+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T10:05:51+00:00",
    "run_id": 46388329701,
    "status": "dispatched",
    "systems": [
