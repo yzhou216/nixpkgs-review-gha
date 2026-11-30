@@ -15680,8 +15680,17 @@
   },
   "578678": {
    "head": "7b64eeb347fc894df02916eeca26b9761a8db7ca",
+   "on_success": "nothing",
    "previous_run_id": 44434860122,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 46330524409,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:42:41+00:00",
    "title": "python3Packages.petl: 1.7.29 -> 1.8.0"
   },
   "578685": {
@@ -46352,7 +46361,17 @@
   },
   "594989": {
    "head": "3f198890187588dc98e54e95572900db4298b445",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46330458248,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:42:01+00:00",
    "title": "valhalla: 3.9.1 -> 3.9.3"
   },
   "594992": {
@@ -46371,17 +46390,47 @@
   },
   "594995": {
    "head": "f415d384eff2f97666e325a6a1cdf089cdb774e5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46330069674,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:38:08+00:00",
    "title": "sjasmplus: 1.24.0 -> 1.24.1"
   },
   "594997": {
    "head": "88564d4942b24640b6b469e366bcf65a85aa74ee",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46329898812,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:36:25+00:00",
    "title": "vidmerger: 0.4.2 -> 0.4.3"
   },
   "595010": {
    "head": "00075b7624065177b67433348b218ce6528ce54f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46329627293,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T00:33:41+00:00",
    "title": "benthos: 4.84.0 -> 4.85.0"
   },
   "595020": {
