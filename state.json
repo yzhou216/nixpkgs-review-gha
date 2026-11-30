@@ -46669,6 +46669,8 @@
    "title": "sunxi-tools: 0-unstable-2026-11-05 -> 0-unstable-2026-11-24"
   },
   "595157": {
+   "examined": 1,
+   "final": "review (aarch64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "a309a8d55833f88df12d465b57a546d650f8bd6b",
    "on_success": "nothing",
    "previous_run_id": null,
