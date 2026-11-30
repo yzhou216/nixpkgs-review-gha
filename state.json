@@ -48288,7 +48288,17 @@
   },
   "595625": {
    "head": "b5d6ac054beeb65cf8bcde7ff35e22db70ae6635",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46524862433,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-11-30T22:13:22+00:00",
    "title": "python3Packages.rosbags: 0.11.9 -> 0.11.11"
   },
   "595630": {
@@ -48472,13 +48482,15 @@
    "title": "libretro.vice-x128: 0-unstable-2026-11-09 -> 0-unstable-2026-11-28"
   },
   "595682": {
-   "examined": 1,
+   "examined": 2,
    "head": "8eddbb87246321e70ea4ebbd842c86a08a219dcf",
-   "no_runner_at": "2026-11-30T20:22:00+00:00",
+   "no_runner_at": "2026-11-30T22:18:04+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
    "reran": "no runner",
+   "rerun": "no runner",
+   "rerun_after": "2026-11-30T23:18:04+00:00",
    "run_id": 46499999776,
    "status": "dispatched",
    "systems": [
