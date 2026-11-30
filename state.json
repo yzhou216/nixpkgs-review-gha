@@ -47347,6 +47347,7 @@
    "title": "hextazy: 0.8.6 -> 0.8.7"
   },
   "595328": {
+   "final": "cancelled after 4 hours",
    "head": "4f879cb8ab899fc0348d311a4f0e0f4b7390e576",
    "on_success": "nothing",
    "previous_run_id": null,
