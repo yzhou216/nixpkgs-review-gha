@@ -47478,6 +47478,7 @@
    "title": "fx-sh: 0.0.16 -> 0.0.18"
   },
   "595358": {
+   "final": "cancelled after 4 hours",
    "head": "060760ea85e5405a59036fb730609c596eb7c6bb",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -47521,6 +47522,7 @@
    "title": "icm: 0.11.5 -> 0.11.6"
   },
   "595364": {
+   "final": "cancelled after 4 hours",
    "head": "b09874853226751f08f9df23f4fb11ea2f97546a",
    "on_success": "nothing",
    "previous_run_id": null,
