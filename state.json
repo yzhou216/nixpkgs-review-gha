@@ -48789,12 +48789,31 @@
   },
   "595754": {
    "head": "c380e2a8aeef8eb4d93dda99bc77fcca9d7dc2ce",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46631726227,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:57:29+00:00",
    "title": "pixi: 0.84.2 -> 0.85.0"
   },
   "595772": {
    "head": "5ce66146f0cdc133a860c9b8d36f18a5c0614f34",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46631099514,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:53:40+00:00",
    "title": "androidStudioPackages.beta: 2026.2.3.4 -> 2026.2.3.5"
   },
   "595778": {
@@ -48813,22 +48832,64 @@
   },
   "595783": {
    "head": "d7a301b013a9ee044b38ba047656ad6b984f80ea",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46630622967,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:50:44+00:00",
    "title": "adpathfinder: 1.2.0 -> 1.2.1"
   },
   "595786": {
    "head": "e7d895d4057f5bd3f8cf2646d465fc24e908af6b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46630331378,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:48:59+00:00",
    "title": "python3Packages.altcha: 2.4.0 -> 2.5.0"
   },
   "595787": {
    "head": "efb7ecee27cebad57ff792b52fadb9098b2ba0d9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46629670408,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:45:01+00:00",
    "title": "factoriolab: 4.16.5 -> 4.16.11"
   },
   "595789": {
+   "examined": 1,
+   "final": "review (x86_64-linux): Process completed with exit code 2.",
    "head": "5af39e3e01389a5332899fcc2fae6f943ecb06c2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46626915194,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:28:26+00:00",
    "title": "mono_repo: 6.6.3 -> 6.9.0"
   },
   "595790": {
@@ -48927,10 +48988,13 @@
    "title": "codegraph: 1.6.3 -> 1.6.7"
   },
   "595816": {
+   "examined": 1,
    "head": "7ffb8d0489056903a4f239aff847af76e6745585",
+   "no_runner_at": "2026-12-01T10:27:39+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "reran": "no runner",
    "run_id": 46618836463,
    "status": "dispatched",
    "systems": [
