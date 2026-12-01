@@ -135,7 +135,52 @@ if ($env.GH_TOKEN | is-empty) {
   exit
 }
 
-let posted = $inputs.post-result and (not $inputs.post-result-on-failure or not $review.success)
+# Package names that nixpkgs-review results in the input text list as failing to
+# build, in the HTML layout that nixpkgs-review and nixpkgs-review-gha share
+def failing-in []: string -> list<string> {
+  parse -r '(?s)<summary>[^<]*fail(?:ed|ing) to build[^<]*</summary>\s*<ul>(?<items>.*?)</ul>'
+  | get items
+  | each { parse -r '<li>\s*(?<name>[^<\s]+)' | get name }
+  | flatten
+  | uniq
+}
+
+# Packages that the pull request already shows as failing, from the results in
+# its description (r-ryantm's own nixpkgs-review run), its comments and its
+# reviews.  Return null when GitHub cannot be read, so that no result is posted.
+def known-failures [pr: int] {
+  let bodies = [
+    $"repos/NixOS/nixpkgs/pulls/($pr)"
+    $"repos/NixOS/nixpkgs/issues/($pr)/comments"
+    $"repos/NixOS/nixpkgs/pulls/($pr)/reviews"
+  ]
+  | each {|path| gh api --paginate $path --jq 'if type == "array" then .[].body else .body end // ""' | complete }
+  if ($bodies | any { $in.exit_code != 0 }) { return null }
+  $bodies.stdout | str join "\n" | failing-in
+}
+
+# Systems with a failed package that the pull request does not already show as
+# failing.  Only those make a result worth posting: a maintainer asked on
+# 2026-11-30 not to repeat failures that r-ryantm's report already lists.
+let failing = $review.reports | compact | where { $in.result.failed | is-not-empty }
+let known = if ($failing | is-empty) { [] } else { known-failures $inputs.pr }
+let new_systems = if $known == null {
+  $failing
+} else {
+  $failing
+  | where {
+    $in.result.failed
+    | any {|pkg| [$pkg.name ...($pkg.aliases? | default [])] | all { $in not-in $known } }
+  }
+}
+| each { $in.system }
+
+# A follow-up run reviews a system that failed in a silent batch review, and
+# posts its result only when it has a new failure to show
+let follow_up = $inputs.post-result and $inputs.post-result-on-failure
+let posted = $inputs.post-result and (
+  not $follow_up or ($known != null and ($new_systems | is-not-empty))
+)
 if $posted {
   gha group "post comment" {
     gh pr -R NixOS/nixpkgs comment $inputs.pr -b $review.report
@@ -143,16 +188,23 @@ if $posted {
 }
 
 if not $review.success {
-  # A silent review names the systems that failed in a failure annotation, so that
-  # the dispatcher can review those systems alone and post their result
-  if not $posted {
-    $review.reports
-    | compact
-    | where { not ($in.result.failed | is-empty) }
-    | each { gha error $"failed on ($in.system)" }
-    exit 1
+  if $posted { exit }
+  if $known == null {
+    gha error "could not read the pull request to compare failures, so nothing was posted"
+    if $follow_up { exit 1 }
   }
-  exit
+  if $follow_up {
+    print "every failed package is already listed as failing on the pull request, so nothing was posted"
+    exit
+  }
+  # A silent review names the systems with new failures in a failure annotation,
+  # so that the dispatcher can review those systems alone and post their result
+  $new_systems | each { gha error $"failed on ($in)" } | ignore
+  $failing
+  | where { $in.system not-in $new_systems }
+  | each { gha error $"known failures on ($in.system)" }
+  | ignore
+  exit 1
 }
 
 if $inputs.on-success == 'mark_as_ready' {
