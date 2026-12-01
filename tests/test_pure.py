@@ -47,8 +47,14 @@ assert d.dispatch(5, "nothing", ("aarch64-linux",)) == 12
 inputs = dict(a.split("=", 1) for a in sent[0][sent[0].index("-f") + 1 :: 2])
 assert inputs["x86_64-linux"] == "false" and inputs["aarch64-linux"] == "true", inputs
 assert inputs["aarch64-darwin"] == "no" and inputs["x86_64-darwin"] == "no" and inputs["on-success"] == "nothing", inputs
+assert inputs["post-result"] == "false" and inputs["post-result-on-failure"] == "true", inputs
 d.dispatch(5, "nothing", d.SYSTEMS)
 inputs = dict(a.split("=", 1) for a in sent[1][sent[1].index("-f") + 1 :: 2])
 assert inputs["x86_64-linux"] == inputs["aarch64-linux"] == "true" and inputs["aarch64-darwin"] == "yes_sandbox_true", inputs
+# A follow-up run for a failed system posts its result, but only if the system fails again
+d.dispatch(5, "nothing", ("x86_64-linux",), post_result=True)
+inputs = dict(a.split("=", 1) for a in sent[2][sent[2].index("-f") + 1 :: 2])
+assert inputs["post-result"] == "true" and inputs["post-result-on-failure"] == "true", inputs
+assert inputs["x86_64-linux"] == "true" and inputs["aarch64-linux"] == "false", inputs
 print("pure helpers ok")
 assert d.APPROVE is False, "the batch must not approve while approvals are off"

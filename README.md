@@ -21,3 +21,5 @@ On 2026-11-06, 200 more r-ryantm pull requests without a result for their head w
 Since 2026-11-11, `APPROVE = False` in `dispatch.py` turns approvals off: every review only posts its result as a comment, whoever wrote the pull request, and no review that ran with an approval is re-run.
 
 `tests/` holds stub tests of `dispatch.py`, which replace `gh` and every GitHub request, so they never touch GitHub.  Run each with CPython from this directory, for example `PATH=/nonexistent python3 -I tests/test_rerun.py .`, where the last argument is the directory that holds `dispatch.py`.
+
+Since 2026-11-30, a review is silent: it posts no result comment, and its `dispatched` record marks the head as reviewed for `nrgha.rs classify`, which keeps the local queue from reviewing the same head again.  When packages fail to build on a system, `report.nu` names that system in a failure annotation instead of posting, and the dispatcher dispatches a follow-up review of that system alone with `post-result` true and `post-result-on-failure` true.  The follow-up posts its result only if the system fails again, once per system and head.

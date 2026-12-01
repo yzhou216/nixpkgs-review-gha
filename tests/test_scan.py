@@ -11,7 +11,7 @@ d.gh = lambda *a, **k: (_ for _ in ()).throw(AssertionError("gh must not be call
 NOT_ACQ = "The job was not acquired by Runner of type hosted even after multiple attempts"
 
 
-def stub_jobs(failed_names):
+def stub_jobs(failed_names, message=NOT_ACQ):
     jobs = [{"id": i, "name": name, "conclusion": "failure", "completed_at": "2026-11-02T10:00:00Z"}
             for i, name in enumerate(failed_names)]
 
@@ -19,7 +19,7 @@ def stub_jobs(failed_names):
         if path.endswith("/jobs?per_page=50"):
             return {"jobs": jobs + [{"id": 99, "name": "prepare", "conclusion": "success", "completed_at": None}]}
         if "/check-runs/" in path:
-            return [{"annotation_level": "failure", "message": NOT_ACQ}]
+            return [{"annotation_level": "failure", "message": message}]
         if "/actions/workflows/review.yml/runs" in path:
             assert paginate and key == "workflow_runs" and "status=failure" in path, (path, paginate, key)
             return [{"id": 7, "run_attempt": 1}]
@@ -29,10 +29,14 @@ def stub_jobs(failed_names):
 
 
 stub_jobs(["review (aarch64-linux)"])
-kind, when, reason, mac = d.failure_kind(7)
-assert kind == "no runner" and mac is False, (kind, mac)
+kind, when, reason, mac, systems = d.failure_kind(7)
+assert kind == "no runner" and mac is False and systems == [], (kind, mac, systems)
 stub_jobs(["review (aarch64-darwin)"])
 assert d.failure_kind(7)[0] == "no runner" and d.failure_kind(7)[3] is True
+# A silent review names the systems whose packages failed, and earns a single-system follow-up
+stub_jobs(["report"], message="failed on x86_64-linux")
+kind, when, reason, mac, systems = d.failure_kind(7)
+assert kind == "other" and systems == ["x86_64-linux"], (kind, systems)
 
 # A Linux arm runner shortage schedules a re-run but does not constrain the Darwin cap
 stub_jobs(["review (aarch64-linux)"])
