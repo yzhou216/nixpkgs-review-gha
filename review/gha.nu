@@ -46,6 +46,7 @@ export def "gha review-inputs" [] {
   | from json
   | upsert extra-args { default "" }
   | upsert extra-build-args { default "" }
+  | upsert post-result-on-failure { default "false" }
   | update cells -c [
     x86_64-linux
     aarch64-linux
@@ -56,6 +57,7 @@ export def "gha review-inputs" [] {
     push-to-cache
     upterm
     post-result
+    post-result-on-failure
   ] { $in == "true" }
   | update pr { str trim | str trim --left --char "#" | into int }
   | update extra-args {|inputs| prepend ([--tests] | where { $inputs.tests }) | compact -e | str join ' ' }

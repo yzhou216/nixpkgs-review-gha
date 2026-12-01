@@ -135,13 +135,24 @@ if ($env.GH_TOKEN | is-empty) {
   exit
 }
 
-if $inputs.post-result {
+let posted = $inputs.post-result and (not $inputs.post-result-on-failure or not $review.success)
+if $posted {
   gha group "post comment" {
     gh pr -R NixOS/nixpkgs comment $inputs.pr -b $review.report
   }
 }
 
-if not $review.success { exit }
+if not $review.success {
+  # A silent review names the systems that failed in a failure annotation, so that
+  # the dispatcher can review those systems alone and post their result
+  if not $posted {
+    $review.reports
+    | where { not ($in.result.failed | is-empty) }
+    | each { gha error $"failed on ($in.system)" }
+    exit 1
+  }
+  exit
+}
 
 if $inputs.on-success == 'mark_as_ready' {
   gha group "mark pull request as ready for review" {

@@ -102,6 +102,11 @@ on:
         required: true
         type: boolean
         default: true
+      post-result-on-failure:
+        description: "Post Result only when the review failed"
+        required: true
+        type: boolean
+        default: false
       on-success:
         description: "What to do on review success"
         required: true
