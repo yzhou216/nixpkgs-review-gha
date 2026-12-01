@@ -48752,7 +48752,17 @@
   },
   "595745": {
    "head": "80e1a48d30ea4143da8ccc6d8872d469cbf77f14",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46632080551,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:59:44+00:00",
    "title": "panvimdoc: 6.1.0 -> 6.2.0"
   },
   "595747": {
@@ -48771,7 +48781,17 @@
   },
   "595751": {
    "head": "fb83e7bdb72c2909cdc72d642078314f80de07de",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46631974743,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:59:02+00:00",
    "title": "python3Packages.pyrate-limiter: 4.5.1 -> 4.6.0"
   },
   "595753": {
