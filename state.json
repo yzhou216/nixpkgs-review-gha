@@ -48780,6 +48780,7 @@
    "title": "v2rayn: 7.25.6 -> 8.0.2"
   },
   "595751": {
+   "final": "cancelled after 4 hours",
    "head": "fb83e7bdb72c2909cdc72d642078314f80de07de",
    "on_success": "nothing",
    "previous_run_id": null,
