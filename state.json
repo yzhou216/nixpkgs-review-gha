@@ -49008,11 +49008,20 @@
    "title": "codegraph: 1.6.3 -> 1.6.7"
   },
   "595816": {
-   "examined": 1,
+   "examined": 2,
+   "failed_at": "2026-12-01T11:34:06+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "7ffb8d0489056903a4f239aff847af76e6745585",
    "no_runner_at": "2026-12-01T10:27:39+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "7ffb8d0489056903a4f239aff847af76e6745585",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "reran": "no runner",
    "run_id": 46618836463,
@@ -50005,6 +50014,7 @@
    "title": "netbird: 0.83.2 -> 0.84.0"
   },
   "595958": {
+   "final": "cancelled after 4 hours",
    "head": "4c14c4c6b3e0b2fa59dbdf14557da87d7619a088",
    "on_success": "nothing",
    "previous_run_id": null,
