@@ -102,6 +102,9 @@ COMMIT_INTERVAL = 1800
 ENABLED_CHECK_INTERVAL = 120
 ACTIVE = {"queued", "in_progress", "waiting", "pending", "requested"}
 NOT_ACQUIRED = "was not acquired by Runner"
+# Steps of a review job that run before nixpkgs-review; a failure there is infrastructure,
+# such as the 2026-12-01 failures of nothing-but-nix to download rmz from GitHub releases
+SETUP_STEPS = {"setup nu", "setup nix"}
 SMALL = {"1", "1-10", "11-100"}
 COMMENT_ONLY_AUTHORS = {"r-ryantm"}
 # While False, every review only posts its result, and no review that ran with an approval is re-run
@@ -545,7 +548,9 @@ def failure_kind(run_id):
     Return a (kind, time, reason, mac, systems) tuple.  The kind is "no
     runner" when every failed job is a review job that never got a runner,
     "prepare" when only the prepare job failed, for example while GitHub was
-    still computing mergeability, and "other" otherwise.  The time is when
+    still computing mergeability, "setup" when every failed job is a review
+    job that failed while setting up Nix or Nushell, before nixpkgs-review
+    started, and "other" otherwise.  The time is when
     the last failed job ended, mac tells whether a Darwin job found no
     runner, the sign of the afternoon shortage of macOS runners, and systems
     lists the systems whose review job failed with a real failure, such as a
@@ -563,6 +568,9 @@ def failure_kind(run_id):
         return "no runner", when, "no runner", any("darwin" in j["name"] for j in bad), []
     if [j["name"] for j in bad] == ["prepare"]:
         return "prepare", when, "prepare failed", False, []
+    failed_steps = [{s["name"] for s in j.get("steps") or [] if s.get("conclusion") == "failure"} for j in bad]
+    if all(j["name"].startswith("review") and steps and steps <= SETUP_STEPS for j, steps in zip(bad, failed_steps)):
+        return "setup", when, "setup failed", False, []
     systems = [
         m[1].strip(".,;:")
         for j in bad
@@ -731,7 +739,7 @@ def rerun(n, rec, candidate_head=None):
         rec["final"] = "not re-run: has a result for the current head"
         return False, rec["final"]
     # A re-run of the failed jobs of a run without a runner builds the head that the run built
-    built = reviewed_head(run_id) if kind == "no runner" else None
+    built = reviewed_head(run_id) if kind in ("no runner", "setup") else None
     if ran_with == "approve" or pr["user"]["login"] in COMMENT_ONLY_AUTHORS:
         # The pull request must still qualify, as on the main path, and a new head is checked afresh
         head = built or rec.get("head") or candidate_head

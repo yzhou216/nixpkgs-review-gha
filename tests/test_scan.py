@@ -48,6 +48,35 @@ records = {"5": {"status": "dispatched", "run_id": 7, "title": "x"}}
 assert d.scan_failures(records, "2026-11-01") > 0 and records["5"]["no_runner_at"]
 
 
+# A review job that failed while setting up Nix is infrastructure and is re-run; one that
+# failed in nixpkgs-review, or a report job, is not
+def stub_steps(name, step):
+    jobs = [{"id": 1, "name": name, "conclusion": "failure", "completed_at": "2026-12-01T10:00:00Z",
+             "steps": [{"name": "setup nu", "conclusion": "success"}, {"name": step, "conclusion": "failure"}]}]
+
+    def api(path, paginate=False, key=None):
+        if path.endswith("/jobs?per_page=50"):
+            return {"jobs": jobs}
+        if "/check-runs/" in path:
+            return [{"annotation_level": "failure", "message": "Process completed with exit code 2."}]
+        if "/actions/workflows/review.yml/runs" in path:
+            return [{"id": 7, "run_attempt": 1}]
+        raise AssertionError(path)
+
+    d.api = api
+
+
+stub_steps("review (x86_64-linux)", "setup nix")
+assert d.failure_kind(7)[0] == "setup", d.failure_kind(7)
+records = {"5": {"status": "dispatched", "run_id": 7, "title": "x"}}
+assert d.scan_failures(records, "2026-11-01") == 0.0 and records["5"]["rerun"] == "setup", records
+assert "final" not in records["5"] and "no_runner_at" not in records["5"], records
+stub_steps("review (x86_64-linux)", "run nixpkgs-review")
+assert d.failure_kind(7)[0] == "other"
+stub_steps("report", "setup nix")
+assert d.failure_kind(7)[0] == "other"
+
+
 # ci_eval: a run deleted between the listing and its artifacts request holds no evaluation
 def api_eval(path, paginate=False):
     if "actions/runs?head_sha=" in path:
