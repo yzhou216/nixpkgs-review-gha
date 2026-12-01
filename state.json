@@ -34316,9 +34316,9 @@
    "title": "tree-sitter-grammars.tree-sitter-tcl: 0-unstable-2026-08-05 -> 0-unstable-2026-11-09"
   },
   "591017": {
-   "head": "5ea30c68cf8111111bba404056d14e85d31f9ba9",
+   "head": "37eba1350f972904e6f6a6d7fdb544ab6035968d",
    "status": "requeue",
-   "title": "unsloth-desktop: 0.1.916-beta -> 0.1.921-beta"
+   "title": "unsloth-desktop: 0.1.920-beta -> 0.1.926-beta"
   },
   "591023": {
    "head": "332e6251ab4709571e137b99814e6fe4255948d8",
@@ -48702,6 +48702,461 @@
    ],
    "time": "2026-11-30T19:32:26+00:00",
    "title": "libretro.smsplus-gx: 0-unstable-2026-09-04 -> 0-unstable-2026-11-23"
+  },
+  "595745": {
+   "head": "80e1a48d30ea4143da8ccc6d8872d469cbf77f14",
+   "status": "requeue",
+   "title": "panvimdoc: 6.1.0 -> 6.2.0"
+  },
+  "595747": {
+   "head": "5895a57d7b6d6fec058b71568465113a140cfd68",
+   "status": "requeue",
+   "title": "v2rayn: 7.25.6 -> 8.0.2"
+  },
+  "595751": {
+   "head": "fb83e7bdb72c2909cdc72d642078314f80de07de",
+   "status": "requeue",
+   "title": "python3Packages.pyrate-limiter: 4.5.1 -> 4.6.0"
+  },
+  "595753": {
+   "head": "1a0b289b60fd3dc86045292b0ca86dc55d5ddeaf",
+   "status": "requeue",
+   "title": "kmeet: 2.1.0 -> 2.1.1"
+  },
+  "595754": {
+   "head": "c380e2a8aeef8eb4d93dda99bc77fcca9d7dc2ce",
+   "status": "requeue",
+   "title": "pixi: 0.84.2 -> 0.85.0"
+  },
+  "595772": {
+   "head": "5ce66146f0cdc133a860c9b8d36f18a5c0614f34",
+   "status": "requeue",
+   "title": "androidStudioPackages.beta: 2026.2.3.4 -> 2026.2.3.5"
+  },
+  "595778": {
+   "head": "c6b9a41d89489a61d4a601a6acd7ba3ff5ef0e4e",
+   "status": "requeue",
+   "title": "high-tide: 1.7.0 -> 1.12.0"
+  },
+  "595783": {
+   "head": "d7a301b013a9ee044b38ba047656ad6b984f80ea",
+   "status": "requeue",
+   "title": "adpathfinder: 1.2.0 -> 1.2.1"
+  },
+  "595786": {
+   "head": "e7d895d4057f5bd3f8cf2646d465fc24e908af6b",
+   "status": "requeue",
+   "title": "python3Packages.altcha: 2.4.0 -> 2.5.0"
+  },
+  "595787": {
+   "head": "efb7ecee27cebad57ff792b52fadb9098b2ba0d9",
+   "status": "requeue",
+   "title": "factoriolab: 4.16.5 -> 4.16.11"
+  },
+  "595789": {
+   "head": "5af39e3e01389a5332899fcc2fae6f943ecb06c2",
+   "status": "requeue",
+   "title": "mono_repo: 6.6.3 -> 6.9.0"
+  },
+  "595790": {
+   "head": "29a427906ad16460357eabe3981aa8f09ebb537c",
+   "status": "requeue",
+   "title": "dart_frog_cli: 1.2.14 -> 1.2.16"
+  },
+  "595794": {
+   "head": "cacc96a44f7d8e0e4c222b2976964a5c713d3e6b",
+   "status": "requeue",
+   "title": "python3Packages.kajiki: 1.0.2 -> 1.0.3"
+  },
+  "595796": {
+   "head": "7921c83a262ebb1f40985881236791146dd6032b",
+   "status": "requeue",
+   "title": "libretro.mame2003-plus: 0-unstable-2026-11-19 -> 0-unstable-2026-11-30"
+  },
+  "595800": {
+   "head": "58b0416ab1b3855b1330eefd720b070f63925ef4",
+   "status": "requeue",
+   "title": "komari-agent: 1.5.11 -> 1.6.20"
+  },
+  "595803": {
+   "head": "3c06b294850a60ff357c1a765f72ebd54ad4ee42",
+   "status": "requeue",
+   "title": "python3Packages.aioghost: 0.4.37 -> 0.4.39"
+  },
+  "595804": {
+   "head": "056a5ca382fe5cf883575e43a7c470b7916059eb",
+   "status": "requeue",
+   "title": "libvgm: 0-unstable-2026-11-04 -> 0-unstable-2026-11-28"
+  },
+  "595812": {
+   "head": "2cba850f015e6e788175f6fe2a8737a9b4c1ce25",
+   "status": "requeue",
+   "title": "codegraph: 1.6.3 -> 1.6.7"
+  },
+  "595816": {
+   "head": "7ffb8d0489056903a4f239aff847af76e6745585",
+   "status": "requeue",
+   "title": "tusd: 2.10.2 -> 2.10.4"
+  },
+  "595817": {
+   "head": "9a77697fcc661fb368f16651ada7d6820a233cad",
+   "status": "requeue",
+   "title": "datadog-pup: 2.5.2 -> 2.7.3"
+  },
+  "595818": {
+   "head": "084feab8daa7fac77f6ccc3cd9eb755357678028",
+   "status": "requeue",
+   "title": "selene: 0.32.0 -> 0.33.0"
+  },
+  "595819": {
+   "head": "fd3fd117c7822c4c8f3d47957d60bbadb114f4a9",
+   "status": "requeue",
+   "title": "rxvt-unicode-plugins.tabbedex: 26.16.1 -> 26.49"
+  },
+  "595821": {
+   "head": "fb01dc63aa0ea5d5ff1fc78b57f3a21648bb3dba",
+   "status": "requeue",
+   "title": "dashy-ui: 4.9.19 -> 4.10.4"
+  },
+  "595832": {
+   "head": "3732d40f5756a1b5024cafcaf2a6c30c4d136860",
+   "status": "requeue",
+   "title": "copyparty: 1.20.26 -> 1.20.28"
+  },
+  "595833": {
+   "head": "4796b513d50205b50ba40e729af98859013b71b0",
+   "status": "requeue",
+   "title": "buildstream: 2.8.1 -> 2.8.2"
+  },
+  "595834": {
+   "head": "7bcf8c5ecbc1742ee7d4896be84e7f0fc1c6703b",
+   "status": "requeue",
+   "title": "proton-cli: 5.5.0 -> 5.7.0"
+  },
+  "595835": {
+   "head": "716f1815764ba4991bd7bd21a08bf9ef851da493",
+   "status": "requeue",
+   "title": "python3Packages.speechrecognition: 3.17.0 -> 3.18.0"
+  },
+  "595842": {
+   "head": "8153b23d9c2a13e26fc986b76162cbaffaac99f3",
+   "status": "requeue",
+   "title": "python3Packages.graph-tool: 3.9 -> 4.1"
+  },
+  "595843": {
+   "head": "9d8fec9f77de521b236111b67476a65066d1dfd1",
+   "status": "requeue",
+   "title": "aver: 0.36.0 -> 0.38.0"
+  },
+  "595845": {
+   "head": "f39125cafc6babc5152a49b812e3483735cc03d7",
+   "status": "requeue",
+   "title": "python3Packages.python-sat: 1.9.dev15 -> 1.9.dev25"
+  },
+  "595846": {
+   "head": "8a616d8cb5293a98641d5c104658e79993e42e52",
+   "status": "requeue",
+   "title": "python3Packages.pyvmomi: 9.1.0.0 -> 9.1.2.0"
+  },
+  "595847": {
+   "head": "76103670eec2a9d982f0090bd84a57824fb48b7f",
+   "status": "requeue",
+   "title": "python3Packages.netutils: 1.19.2 -> 1.19.3"
+  },
+  "595849": {
+   "head": "0860e07b04d989af273fefd5466ad6ef5ce9d770",
+   "status": "requeue",
+   "title": "python3Packages.swh-objstorage: 8.0.0 -> 9.0.0"
+  },
+  "595852": {
+   "head": "a72ba7f6d0dba9eb5cb5208c20a317107c3fc261",
+   "status": "requeue",
+   "title": "mapillary-desktop-uploader: 5.2.0 -> 5.2.2"
+  },
+  "595854": {
+   "head": "5e468f602f3531f9a41579099be438aa5783947c",
+   "status": "requeue",
+   "title": "convertwithmoss: 20.3.0 -> 21.0.0"
+  },
+  "595856": {
+   "head": "cec265d48a7611d2900bc2bd7fa85a0bd66dbc51",
+   "status": "requeue",
+   "title": "pitchfork: 2.35.0 -> 2.37.0"
+  },
+  "595858": {
+   "head": "3124073dcbb0b3e871f93b74e936157d9f45e6e7",
+   "status": "requeue",
+   "title": "circleci-cli: 1.18.0 -> 1.20.0"
+  },
+  "595859": {
+   "head": "4e1284534d57b81f11b537562c0139548291709f",
+   "status": "requeue",
+   "title": "phpExtensions.zstd: 0.18.0 -> 0.19.1"
+  },
+  "595865": {
+   "head": "24768bfd9a1cf6d10a378a445c83129bc24fa1e5",
+   "status": "requeue",
+   "title": "sketchybar-app-font: 3.0.27 -> 3.0.37"
+  },
+  "595871": {
+   "head": "de752374718bffb5f63b8485f1f28de78ac6237e",
+   "status": "requeue",
+   "title": "remnote: 1.30.4 -> 1.30.9"
+  },
+  "595873": {
+   "head": "605628da3fc4e32f3a473e2bc96340293d2202a4",
+   "status": "requeue",
+   "title": "kodiPackages.upnext: 1.3.7 -> 1.4.1"
+  },
+  "595875": {
+   "head": "37f8728f3ab631a66487bd6df98f9d6d2ef607d5",
+   "status": "requeue",
+   "title": "apacheHttpdPackages.mod_auth_mellon: 0.19.1 -> 0.19.2"
+  },
+  "595877": {
+   "head": "89926619e270097d7b4d231b07c23430b174f160",
+   "status": "requeue",
+   "title": "ricochet-refresh: 3.0.47 -> 3.0.48"
+  },
+  "595878": {
+   "head": "10d85b73a0d38f2381ecdb7545b9892d6c02bd1a",
+   "status": "requeue",
+   "title": "agentaps: 0.7.0 -> 0.8.0"
+  },
+  "595881": {
+   "head": "eb5ddef39f0dd9ab1f72308b101dbb90bdc9c190",
+   "status": "requeue",
+   "title": "fcgiwrap: 1.1.0 -> 1.1.1"
+  },
+  "595882": {
+   "head": "194ac564579c169c02109428f1d645b10375199e",
+   "status": "requeue",
+   "title": "gremlin-console: 3.8.2 -> 3.8.3"
+  },
+  "595883": {
+   "head": "7a3bc9b3b07b23d87f435d3d54a22387ff5852d4",
+   "status": "requeue",
+   "title": "mediawiki: 1.46.3 -> 1.47.0"
+  },
+  "595884": {
+   "head": "365f227d97a4e9060d2b3113ba7b46a8ee691b49",
+   "status": "requeue",
+   "title": "ft2-clone: 2.29 -> 2.30"
+  },
+  "595887": {
+   "head": "c3448d12dd1476896c1be48e69bbac3b686d7a1f",
+   "status": "requeue",
+   "title": "noto-fonts: 2026.11.01 -> 2026.12.01"
+  },
+  "595888": {
+   "head": "fa9d2502be8c977e9e8005fb4e17ed60e70c770a",
+   "status": "requeue",
+   "title": "zettlr: 4.10.0 -> 4.11.0"
+  },
+  "595893": {
+   "head": "91359830b4e778443b171dcb667531a92b7f81f6",
+   "status": "requeue",
+   "title": "rofi-unwrapped: 2.1.1 -> 2.1.2"
+  },
+  "595894": {
+   "head": "3e3a9ab244861f6705124a8db97f4b871ef9dab1",
+   "status": "requeue",
+   "title": "forgejo-mcp: 3.4.1 -> 3.6.0"
+  },
+  "595895": {
+   "head": "45aff4477b0ef4f38567c5fef157af769d0d105f",
+   "status": "requeue",
+   "title": "wiki-go: 1.9.6 -> 1.9.7"
+  },
+  "595898": {
+   "head": "a80f806d5b69cbe7521febb1d2935eae473ddc38",
+   "status": "requeue",
+   "title": "gh-dash: 4.26.3 -> 4.27.0"
+  },
+  "595899": {
+   "head": "dada0cf47848245eb972e6dfa28786c76985dc78",
+   "status": "requeue",
+   "title": "fastcrw: 0.42.1 -> 0.49.5"
+  },
+  "595900": {
+   "head": "3f7a8aada9ce18a2efa8cbde22730ddc6f615f9d",
+   "status": "requeue",
+   "title": "jython: 2.7.4 -> 2.7.5"
+  },
+  "595901": {
+   "head": "26652745a2502dc04199d1a3d51747b295234e2d",
+   "status": "requeue",
+   "title": "graalvmPackages.graalvm-ce: 25.5.5.0.3 -> 25.6.5.1"
+  },
+  "595902": {
+   "head": "a32bfdebed1816671aa6d03ccb62c8bf28f70578",
+   "status": "requeue",
+   "title": "kube-bench: 0.16.0 -> 0.17.0"
+  },
+  "595903": {
+   "head": "0c2235c59cfff166e6d026998785f80cc168b1a2",
+   "status": "requeue",
+   "title": "upx: 5.3.0 -> 5.3.1"
+  },
+  "595904": {
+   "head": "e5a5cdb14543cce9c3c514217a1735561ce661e2",
+   "status": "requeue",
+   "title": "xdg-desktop-portal-generic: 1.3.0 -> 2.0.3"
+  },
+  "595908": {
+   "head": "dc703d1d76caa9b083e6df75d182d853ec3ae486",
+   "status": "requeue",
+   "title": "libtexprintf: 1.31 -> .1.31"
+  },
+  "595910": {
+   "head": "67023bb4acf4ac67b222823fadacddb4e2612de8",
+   "status": "requeue",
+   "title": "python3Packages.shimmy: 2.0.1 -> 2.1.0"
+  },
+  "595913": {
+   "head": "25034b9441a24303220c35e1aa844f1c58643f28",
+   "status": "requeue",
+   "title": "python3Packages.sagemaker-mlflow: 0.5.0 -> 0.7.0"
+  },
+  "595916": {
+   "head": "b806cd10e8b5ab73d3b051f76d8900c134960ace",
+   "status": "requeue",
+   "title": "amp-cli: 0.0.1795176040-g0dd132 -> 0.0.1796068833-g61a0bf"
+  },
+  "595919": {
+   "head": "0655409f85879b9765437cb4fc682c3afea86585",
+   "status": "requeue",
+   "title": "python3Packages.django-dbbackup: 5.4.1 -> 5.4.2"
+  },
+  "595920": {
+   "head": "2ba70755adf698271bf07758e6051682a3b8bf51",
+   "status": "requeue",
+   "title": "gomi: 1.11.0 -> 1.13.0"
+  },
+  "595922": {
+   "head": "3f8d97bb8c45ced067cd9c02c73bbad604d58d7a",
+   "status": "requeue",
+   "title": "tlsx: 1.5.0 -> 1.5.1"
+  },
+  "595923": {
+   "head": "0eb5e05d9047e7d32730419a228d5e2fd4a3f9bb",
+   "status": "requeue",
+   "title": "copybara: 20261026 -> 20261123"
+  },
+  "595924": {
+   "head": "18a91ddd0eccc83fd74456a85a6692664f1f4845",
+   "status": "requeue",
+   "title": "nixos-shell: 2.2.0 -> 2.3.0"
+  },
+  "595926": {
+   "head": "edd50b63e1164714fa6099c2c4b4086217452a73",
+   "status": "requeue",
+   "title": "python3Packages.fhirpy: 2.3.2 -> 2.3.3"
+  },
+  "595928": {
+   "head": "a66a93c4dac06e8ae78c6f46822a004616a3e83c",
+   "status": "requeue",
+   "title": "upbrr: 0.4.1 -> 0.4.2"
+  },
+  "595929": {
+   "head": "ce61f9f862b4f6e184feabfe9c890034a132b6d9",
+   "status": "requeue",
+   "title": "python3Packages.azure-appconfiguration: 1.10.0 -> 1.10.1"
+  },
+  "595930": {
+   "head": "3961899902338cba3b21b1663e8dbdd9c1fc81e1",
+   "status": "requeue",
+   "title": "python3Packages.zigpy-deconz: 1.1.1 -> 1.1.2"
+  },
+  "595938": {
+   "head": "359e24f19450aaa77734598f3a8ccb1b29b51390",
+   "status": "requeue",
+   "title": "avml: 0.21.0 -> 0.22.0"
+  },
+  "595941": {
+   "head": "98644cee05eba475a46e74e78ceed570b9889e68",
+   "status": "requeue",
+   "title": "kicad-testing: 10.0-2026-11-20 -> 10.0-2026-11-30"
+  },
+  "595944": {
+   "head": "c801f97ac7e49fd9b13e544e63f6f8d10ad8ecc8",
+   "status": "requeue",
+   "title": "musescore-evolution: 3.7.0-unstable-2026-11-20 -> 3.7.0-unstable-2026-11-24"
+  },
+  "595945": {
+   "head": "d60a5424af2c4e31f1428c48805d9d7cfbea2064",
+   "status": "requeue",
+   "title": "python3Packages.mcstatus: 14.2.0 -> 15.0.1"
+  },
+  "595946": {
+   "head": "95b07e19aa23bce6a8cb4bee4a6647a9ec4d0d45",
+   "status": "requeue",
+   "title": "awakened-poe-trade: 3.30.102 -> 3.30.103"
+  },
+  "595947": {
+   "head": "65d1047cb1083695c12bb049bcc249aa5429b77b",
+   "status": "requeue",
+   "title": "cgtcalc: 0.1.0-unstable-2026-08-07 -> 0.1.0-unstable-2026-11-26"
+  },
+  "595948": {
+   "head": "805637fba2e5dd33ab98df970123c93f768e305b",
+   "status": "requeue",
+   "title": "home-assistant-custom-components.blueprints-updater: 2.18.0 -> 2.19.0"
+  },
+  "595949": {
+   "head": "b2a81c73fd52dd7920f279c315cb6d265836ca69",
+   "status": "requeue",
+   "title": "incus-ui-canonical: 0.23.1.0 -> 0.23.1.1"
+  },
+  "595953": {
+   "head": "2f41bede80e84b4e5962887256e6da5faa96cbaa",
+   "status": "requeue",
+   "title": "kanboard: 1.2.52 -> 1.2.58"
+  },
+  "595954": {
+   "head": "f8d0ba4c494a14e68952d82d43399cd6a2814e93",
+   "status": "requeue",
+   "title": "netbird: 0.83.2 -> 0.84.0"
+  },
+  "595958": {
+   "head": "4c14c4c6b3e0b2fa59dbdf14557da87d7619a088",
+   "status": "requeue",
+   "title": "python3Packages.openai-agents: 0.26.0 -> 0.26.1"
+  },
+  "595964": {
+   "head": "d5ca16773a95015f46f719eeed641b01568fbffb",
+   "status": "requeue",
+   "title": "libretro.parallel-n64: 0-unstable-2026-11-20 -> 0-unstable-2026-12-01"
+  },
+  "595965": {
+   "head": "5add644cad028f81e39be3d45f0804c4d5fd4b9a",
+   "status": "requeue",
+   "title": "pv-migrate: 3.7.0 -> 3.8.0"
+  },
+  "595968": {
+   "head": "3b1c9bd38aa3f6a9065af17c44d83e4b2369ec77",
+   "status": "requeue",
+   "title": "avbroot: 3.39.1 -> 3.40.0"
+  },
+  "595971": {
+   "head": "9c08080d3a8f47d2ca0de72803c974acbb319c9f",
+   "status": "requeue",
+   "title": "cargo-public-api: 0.52.0 -> 0.53.0"
+  },
+  "595977": {
+   "head": "726712c36d0b4facce3c6e6de1c08c458ef80d67",
+   "status": "requeue",
+   "title": "python3Packages.onvif-parsers: 3.3.0 -> 3.4.0"
+  },
+  "595978": {
+   "head": "62592764dbe22effd5f7d6eda24d44a6d3e869ea",
+   "status": "requeue",
+   "title": "shelfmark: 1.7.0 -> 1.7.2"
+  },
+  "595981": {
+   "head": "3641b6f537711f3ec7f309c5a1c9df20bb8615e1",
+   "status": "requeue",
+   "title": "droidcam: 2.1.7 -> 2.2.0"
   }
  }
 }
