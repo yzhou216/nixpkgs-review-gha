@@ -120,7 +120,9 @@ INPUTS = {
     "builders": "gha",
     "push-to-cache": "true",
     "upterm": "false",
-    "post-result": "true",
+    # Batch reviews stay silent; a follow-up run for a failed system posts the result
+    "post-result": "false",
+    "post-result-on-failure": "true",
     "on-success": "approve",
 }
 
@@ -147,6 +149,7 @@ ALLOWED = [
     re.compile(r'^\s*"' + HASHVAL + r'"\s*[;,]?\s*$'),
 ]
 RUN_TITLE = re.compile(r"^review #(\d+)\b")
+FAILED_ON = re.compile(r"\bfailed on (\S+)")
 # Head commit line of a nixpkgs-review-gha result comment
 RESULT_COMMIT = re.compile(r"^Commit: \[?`([0-9a-f]{40})`", re.M)
 EVAL_WORKFLOWS = {"Eval", "PR"}
@@ -500,8 +503,11 @@ def check_pr(cand, ignore_own=False):
     return "ok", None, pr["title"], systems, on_success, extra_args, pr["head"]["sha"]
 
 
-def dispatch(n, on_success="approve", systems=SYSTEMS, extra_args=None):
-    inputs = INPUTS | {"on-success": on_success}
+def dispatch(n, on_success="approve", systems=SYSTEMS, extra_args=None, post_result=False):
+    inputs = INPUTS | {
+        "on-success": on_success,
+        "post-result": "true" if post_result else "false",
+    }
     for s in LINUX:
         inputs[s] = "true" if s in systems else "false"
     if "aarch64-darwin" not in systems:
@@ -536,27 +542,35 @@ def dispatch(n, on_success="approve", systems=SYSTEMS, extra_args=None):
 def failure_kind(run_id):
     """Classify why the latest attempt of a failed review run failed.
 
-    Return a (kind, time, reason, mac) tuple.  The kind is "no runner" when
-    every failed job is a review job that never got a runner, "prepare" when
-    only the prepare job failed, for example while GitHub was still
-    computing mergeability, and "other" otherwise.  The time is when the
-    last failed job ended, and mac tells whether a Darwin job found no
-    runner, the sign of the afternoon shortage of macOS runners.
+    Return a (kind, time, reason, mac, systems) tuple.  The kind is "no
+    runner" when every failed job is a review job that never got a runner,
+    "prepare" when only the prepare job failed, for example while GitHub was
+    still computing mergeability, and "other" otherwise.  The time is when
+    the last failed job ended, mac tells whether a Darwin job found no
+    runner, the sign of the afternoon shortage of macOS runners, and systems
+    lists the systems whose review job failed with a real failure, such as a
+    package that does not build.
     """
     jobs = api(f"repos/{REPO}/actions/runs/{run_id}/jobs?per_page=50")["jobs"]
     bad = [j for j in jobs if j["conclusion"] not in ("success", "skipped")]
     if not bad:
-        return "other", time.time(), "no failed job found", False
+        return "other", time.time(), "no failed job found", False, []
     for j in bad:
         notes = api(f"repos/{REPO}/check-runs/{j['id']}/annotations")
         j["notes"] = [a["message"] for a in notes if a["annotation_level"] == "failure"]
     when = max((epoch(j["completed_at"]) for j in bad if j["completed_at"]), default=time.time())
     if all(j["name"].startswith("review") and any(NOT_ACQUIRED in m for m in j["notes"]) for j in bad):
-        return "no runner", when, "no runner", any("darwin" in j["name"] for j in bad)
+        return "no runner", when, "no runner", any("darwin" in j["name"] for j in bad), []
     if [j["name"] for j in bad] == ["prepare"]:
-        return "prepare", when, "prepare failed", False
+        return "prepare", when, "prepare failed", False, []
+    systems = [
+        m[1].strip(".,;:")
+        for j in bad
+        for m in (FAILED_ON.search(note) for note in j["notes"])
+        if m
+    ]
     reason = "; ".join(f"{j['name']}: {(j['notes'] or [j['conclusion']])[0][:100]}" for j in bad)
-    return "other", when, reason, False
+    return "other", when, reason, False, systems
 
 
 def scan_failures(records, since):
@@ -576,8 +590,12 @@ def scan_failures(records, since):
         rec = records.get(n) if n else None
         if rec is None or rec.get("examined") == run["run_attempt"]:
             continue
-        kind, when, reason, mac = failure_kind(run["id"])
+        kind, when, reason, mac, systems = failure_kind(run["id"])
         rec["examined"] = run["run_attempt"]
+        # A real failure of a review job earns a single-system follow-up that posts its result
+        if kind == "other" and systems:
+            rec["failed_systems"] = systems
+            rec["failed_at"] = iso(when)
         # Only a Darwin job without a runner shows that Macs are short
         if kind == "no runner" and mac:
             rec["no_runner_at"] = iso(when)
@@ -593,6 +611,47 @@ def scan_failures(records, since):
             rec["final"] = reason if kind == "other" else f"{kind}, gave up after {run['run_attempt']} attempts"
             log(f"#{n} run {run['id']} attempt {run['run_attempt']} failed: {rec['final']}")
     return max((epoch(r["no_runner_at"]) for r in records.values() if r.get("no_runner_at")), default=0.0)
+
+
+def dispatch_reports(records):
+    """Dispatch the follow-up run that reports a system on which a review failed.
+
+    A batch review posts nothing, so a system whose review job failed, as
+    when a package does not build, is reviewed again on that system alone.
+    The follow-up posts its result only when it fails again, which keeps
+    successful results out of the pull request.  Each system is reported
+    once per head.  Return how many follow-up runs were started.
+    """
+    started = 0
+    for n, rec in records.items():
+        if rec.get("status") != "dispatched":
+            continue
+        systems = rec.get("failed_systems") or []
+        if not systems:
+            continue
+        head = rec.get("head")
+        # Old failures are left alone, since the pull request may be closed by now
+        if systems and time.time() - epoch(rec.get("failed_at", iso(time.time()))) > 21600:
+            rec.pop("failed_systems", None)
+            continue
+        if rec.get("reported_head") != head:
+            rec["reported_head"] = head
+            rec["reported_systems"] = []
+        for system in systems:
+            if system in rec.get("reported_systems", []):
+                continue
+            try:
+                run_id = None if DRY_RUN else dispatch(
+                    int(n), "nothing", (system,), rec.get("extra_args"), post_result=True
+                )
+            except (RuntimeError, LookupError) as e:
+                # Try again at the next scan, since a missing report is worse than a late one
+                log(f"#{n} report run for {system} could not be dispatched: {e}")
+                continue
+            rec.setdefault("reported_systems", []).append(system)
+            started += 1
+            log(f"#{n} report run {run_id} for {system} dispatched ({rec.get('title')})")
+    return started
 
 
 def reviewed_head(run_id):
@@ -703,7 +762,17 @@ def rerun(n, rec, candidate_head=None):
     except LookupError as e:
         # As on the main path, a dispatch that GitHub answered with Not Found is tried again later
         raise RuntimeError(f"dispatch failed: {e}") from e
-    for key in ("examined", "no_runner_at", "tries", "reran", "darwin"):
+    for key in (
+        "examined",
+        "no_runner_at",
+        "tries",
+        "reran",
+        "darwin",
+        "failed_systems",
+        "failed_at",
+        "reported_head",
+        "reported_systems",
+    ):
         rec.pop(key, None)
     rec.update(run_id=new_id, title=title, time=iso(time.time()), head=checked, systems=list(systems))
     rec.update(on_success=on_success, redispatched=True)
@@ -870,6 +939,10 @@ def run(start):
         if now - scanned > SCAN_INTERVAL:
             scanned = now
             no_runner_at = scan_failures(records, since)
+            if dispatch_reports(records):
+                # A follow-up report run is in flight, so the chain must not stop yet
+                idle_since = None
+                fetched = 0.0
             save()
         if now - fetched > POLL_INTERVAL:
             active = active_runs()
