@@ -34317,7 +34317,16 @@
   },
   "591017": {
    "head": "37eba1350f972904e6f6a6d7fdb544ab6035968d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46609177130,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-01T08:41:01+00:00",
    "title": "unsloth-desktop: 0.1.920-beta -> 0.1.926-beta"
   },
   "591023": {
@@ -48223,9 +48232,10 @@
    "title": "phpExtensions.relay: 0.61.1 -> 0.62.0"
   },
   "595581": {
-   "head": "b392864885eff29fe39b8eb5e7dbee0d66f5dba1",
-   "status": "requeue",
-   "title": "python3Packages.langchain-chroma: 1.1.0 -> 1.2.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.langchain-chroma: 1.1.0 -> 1.2.0",
+   "tries": 0
   },
   "595589": {
    "head": "038d607ca07d6df7fe7d8ac163215f10506ee24b",
@@ -48710,7 +48720,16 @@
   },
   "595747": {
    "head": "5895a57d7b6d6fec058b71568465113a140cfd68",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46608194293,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-01T08:34:33+00:00",
    "title": "v2rayn: 7.25.6 -> 8.0.2"
   },
   "595751": {
@@ -48720,7 +48739,15 @@
   },
   "595753": {
    "head": "1a0b289b60fd3dc86045292b0ca86dc55d5ddeaf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46607777744,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-01T08:31:48+00:00",
    "title": "kmeet: 2.1.0 -> 2.1.1"
   },
   "595754": {
@@ -48735,7 +48762,16 @@
   },
   "595778": {
    "head": "c6b9a41d89489a61d4a601a6acd7ba3ff5ef0e4e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46607362772,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-01T08:29:11+00:00",
    "title": "high-tide: 1.7.0 -> 1.12.0"
   },
   "595783": {
@@ -48764,9 +48800,10 @@
    "title": "dart_frog_cli: 1.2.14 -> 1.2.16"
   },
   "595794": {
-   "head": "cacc96a44f7d8e0e4c222b2976964a5c713d3e6b",
-   "status": "requeue",
-   "title": "python3Packages.kajiki: 1.0.2 -> 1.0.3"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.kajiki: 1.0.2 -> 1.0.3",
+   "tries": 0
   },
   "595796": {
    "head": "7921c83a262ebb1f40985881236791146dd6032b",
@@ -48894,7 +48931,17 @@
   },
   "595849": {
    "head": "0860e07b04d989af273fefd5466ad6ef5ce9d770",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46611441197,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:55:29+00:00",
    "title": "python3Packages.swh-objstorage: 8.0.0 -> 9.0.0"
   },
   "595852": {
@@ -48925,22 +48972,62 @@
   },
   "595856": {
    "head": "cec265d48a7611d2900bc2bd7fa85a0bd66dbc51",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46610884694,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:51:58+00:00",
    "title": "pitchfork: 2.35.0 -> 2.37.0"
   },
   "595858": {
    "head": "3124073dcbb0b3e871f93b74e936157d9f45e6e7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46610174621,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:47:24+00:00",
    "title": "circleci-cli: 1.18.0 -> 1.20.0"
   },
   "595859": {
    "head": "4e1284534d57b81f11b537562c0139548291709f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46609373542,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:42:17+00:00",
    "title": "phpExtensions.zstd: 0.18.0 -> 0.19.1"
   },
   "595865": {
    "head": "24768bfd9a1cf6d10a378a445c83129bc24fa1e5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46608555154,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:36:54+00:00",
    "title": "sketchybar-app-font: 3.0.27 -> 3.0.37"
   },
   "595871": {
@@ -48958,7 +49045,17 @@
   },
   "595873": {
    "head": "605628da3fc4e32f3a473e2bc96340293d2202a4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46607967759,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:33:03+00:00",
    "title": "kodiPackages.upnext: 1.3.7 -> 1.4.1"
   },
   "595875": {
@@ -49018,8 +49115,20 @@
    "title": "fcgiwrap: 1.1.0 -> 1.1.1"
   },
   "595882": {
+   "examined": 1,
+   "final": "review (x86_64-linux): Process completed with exit code 2.",
    "head": "194ac564579c169c02109428f1d645b10375199e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46607109119,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T08:27:30+00:00",
    "title": "gremlin-console: 3.8.2 -> 3.8.3"
   },
   "595883": {
@@ -49193,9 +49302,19 @@
    "title": "kube-bench: 0.16.0 -> 0.17.0"
   },
   "595903": {
+   "examined": 1,
+   "failed_at": "2026-12-01T08:32:42+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "0c2235c59cfff166e6d026998785f80cc168b1a2",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "0c2235c59cfff166e6d026998785f80cc168b1a2",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 46602578591,
    "status": "dispatched",
@@ -49437,6 +49556,8 @@
    "title": "avml: 0.21.0 -> 0.22.0"
   },
   "595941": {
+   "examined": 1,
+   "final": "review (x86_64-linux): Process completed with exit code 2.",
    "head": "98644cee05eba475a46e74e78ceed570b9889e68",
    "on_success": "nothing",
    "previous_run_id": null,
