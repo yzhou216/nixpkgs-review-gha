@@ -33263,6 +33263,7 @@
    "title": "libmt32emu: 2.8.5 -> 2.8.6"
   },
   "590608": {
+   "final": "cancelled after 4 hours",
    "head": "44764bb13946c5f3756f6570024e9fbabc11ebfc",
    "on_success": "nothing",
    "previous_run_id": 44815156177,
@@ -48448,6 +48449,7 @@
    "title": "source2viewer-cli: 21.1 -> 21.2"
   },
   "595661": {
+   "final": "cancelled after 4 hours",
    "head": "feb64435c33ae2623d7a074f58fd55778e7cfb1b",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -48637,6 +48639,7 @@
    "title": "goose-cli: 1.60.2 -> 1.61.1"
   },
   "595704": {
+   "final": "cancelled after 4 hours",
    "head": "74d39ecdfeb3afeb1bb7f9aa218ede6e2fda6694",
    "on_success": "nothing",
    "previous_run_id": null,
