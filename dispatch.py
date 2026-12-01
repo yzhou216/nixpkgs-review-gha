@@ -616,11 +616,13 @@ def scan_failures(records, since):
 def dispatch_reports(records):
     """Dispatch the follow-up run that reports a system on which a review failed.
 
-    A batch review posts nothing, so a system whose review job failed, as
-    when a package does not build, is reviewed again on that system alone.
-    The follow-up posts its result only when it fails again, which keeps
-    successful results out of the pull request.  Each system is reported
-    once per head.  Return how many follow-up runs were started.
+    A batch review posts nothing.  When a package fails to build that the
+    pull request does not already list as failing, in r-ryantm's report or
+    an earlier result, report.nu names the system, and the system is
+    reviewed again on its own.  The follow-up posts its result only when
+    such a new failure comes back, so neither successes nor known failures
+    reach the pull request.  Each system is reported once per head.  Return
+    how many follow-up runs were started.
     """
     started = 0
     for n, rec in records.items():
