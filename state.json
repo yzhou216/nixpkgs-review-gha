@@ -49471,6 +49471,7 @@
    "title": "ft2-clone: 2.29 -> 2.30"
   },
   "595887": {
+   "final": "cancelled after 4 hours",
    "head": "c3448d12dd1476896c1be48e69bbac3b686d7a1f",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -49593,6 +49594,7 @@
    "title": "jython: 2.7.4 -> 2.7.5"
   },
   "595901": {
+   "final": "cancelled after 4 hours",
    "head": "26652745a2502dc04199d1a3d51747b295234e2d",
    "on_success": "nothing",
    "previous_run_id": null,
