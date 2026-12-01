@@ -48833,7 +48833,17 @@
   },
   "595790": {
    "head": "29a427906ad16460357eabe3981aa8f09ebb537c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46626790336,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:27:42+00:00",
    "title": "dart_frog_cli: 1.2.14 -> 1.2.16"
   },
   "595794": {
@@ -48858,7 +48868,17 @@
   },
   "595800": {
    "head": "58b0416ab1b3855b1330eefd720b070f63925ef4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46625071365,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-01T10:17:26+00:00",
    "title": "komari-agent: 1.5.11 -> 1.6.20"
   },
   "595803": {
