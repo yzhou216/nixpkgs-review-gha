@@ -147,6 +147,7 @@ if not $review.success {
   # the dispatcher can review those systems alone and post their result
   if not $posted {
     $review.reports
+    | compact
     | where { not ($in.result.failed | is-empty) }
     | each { gha error $"failed on ($in.system)" }
     exit 1
