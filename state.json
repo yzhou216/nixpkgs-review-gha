@@ -49655,6 +49655,7 @@
    "title": "libtexprintf: 1.31 -> .1.31"
   },
   "595910": {
+   "final": "cancelled after 4 hours",
    "head": "67023bb4acf4ac67b222823fadacddb4e2612de8",
    "on_success": "nothing",
    "previous_run_id": 46600681652,
@@ -50789,6 +50790,7 @@
    "title": "ntfy-sh: 2.38.1 -> 2.38.3"
   },
   "596328": {
+   "final": "cancelled after 4 hours",
    "head": "8bfdc21a34cc27b9c367d3aede25c8193a1f6c80",
    "on_success": "nothing",
    "previous_run_id": null,
