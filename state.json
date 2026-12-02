@@ -34545,6 +34545,8 @@
    "title": "openfga: 1.22.1 -> 1.23.0"
   },
   "591098": {
+   "examined": 1,
+   "final": "review (aarch64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "0e06b4f2e936cf535b11f385329fa814fff1297d",
    "on_success": "nothing",
    "previous_run_id": 44962194133,
