@@ -50324,6 +50324,7 @@
    "title": "cine: 1.8.8 -> 1.9.2"
   },
   "596201": {
+   "final": "cancelled after 4 hours",
    "head": "c4e72daf255b78f33b19cf9ee13ba5cec1c68532",
    "on_success": "nothing",
    "previous_run_id": null,
