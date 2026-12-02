@@ -4139,6 +4139,7 @@
    "title": "cosmic-ext-tweaks: 0.2.2 -> 0.2.5"
   },
   "543374": {
+   "final": "cancelled after 4 hours",
    "head": "f520a0a880443e05c43f48a4d8e2a97e88c4479c",
    "on_success": "nothing",
    "previous_run_id": 44964768958,
@@ -50474,9 +50475,6 @@
   "596279": {
    "examined": 1,
    "failed_at": "2026-12-02T01:44:52+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "1d2604628656b2e73e1d424d6fc95413c063a476",
    "on_success": "nothing",
@@ -50620,9 +50618,6 @@
   "596309": {
    "examined": 1,
    "failed_at": "2026-12-02T01:38:09+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "ff4f8b9a3b6feb8b2e1cac81a4c9764fc74fb601",
    "on_success": "nothing",
