@@ -50068,7 +50068,17 @@
   },
   "596070": {
    "head": "45fa554f1c89150f6b5d5d91386bb644917441d8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46794344708,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T02:20:58+00:00",
    "title": "python3Packages.pyfaidx: 0.9.2.3 -> 0.9.3"
   },
   "596094": {
@@ -50100,7 +50110,17 @@
   },
   "596118": {
    "head": "4ad90987951c2b6d19d6cb0f30c6cb5db4dcc987",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46794253939,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T02:20:16+00:00",
    "title": "usage: 7.3.0 -> 7.5.0"
   },
   "596123": {
