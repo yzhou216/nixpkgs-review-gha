@@ -50381,6 +50381,7 @@
    "title": "sope: 5.12.12 -> 5.12.14"
   },
   "596223": {
+   "final": "cancelled after 4 hours",
    "head": "f6190c4528e19f3b711c7e14b660900babaa6485",
    "on_success": "nothing",
    "previous_run_id": null,
