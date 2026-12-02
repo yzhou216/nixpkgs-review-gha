@@ -50105,22 +50105,62 @@
   },
   "596123": {
    "head": "388e73cd4bd5ce4a0be3b51f237baec5bb3c952c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46792949049,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T02:09:55+00:00",
    "title": "python3Packages.mkdocs-git-revision-date-localized-plugin: 1.5.3 -> 1.7.3"
   },
   "596124": {
    "head": "8a5f8c393b74e1bceb3ef857ea0b76ae1e57b8ef",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46792732969,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T02:08:10+00:00",
    "title": "equicord: 2026-11-21 -> 2026-11-30"
   },
   "596129": {
    "head": "1b4740520644ff8fb68ea06d0adcab6c5f00a451",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46792215004,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T02:04:14+00:00",
    "title": "python3Packages.spsdk-mcu-link: 0.6.18 -> 0.6.19"
   },
   "596171": {
    "head": "88a90335d0db41f19ae8ef587c7e8d2a9d9885ff",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46790587147,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T01:51:55+00:00",
    "title": "dynamips: 0.2.25 -> 0.2.26"
   },
   "596190": {
@@ -50139,12 +50179,32 @@
   },
   "596201": {
    "head": "c4e72daf255b78f33b19cf9ee13ba5cec1c68532",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46790348895,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T01:50:08+00:00",
    "title": "python3Packages.jwcrypto: 1.6.1 -> 1.6.2"
   },
   "596209": {
    "head": "f534040d3e2c3d2c649031644b7b31c96b8e649c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46789840303,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T01:46:10+00:00",
    "title": "postgresqlPackages.repmgr: 5.5.1 -> 5.5.2"
   },
   "596212": {
@@ -50264,9 +50324,19 @@
    "title": "python3Packages.langchain-classic: 1.0.8 -> 1.1.0"
   },
   "596279": {
+   "examined": 1,
+   "failed_at": "2026-12-02T01:44:52+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "1d2604628656b2e73e1d424d6fc95413c063a476",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "1d2604628656b2e73e1d424d6fc95413c063a476",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 46788290286,
    "status": "dispatched",
