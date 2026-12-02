@@ -50106,9 +50106,6 @@
   "596015": {
    "examined": 1,
    "failed_at": "2026-12-02T03:47:44+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "58a991d4354f722a9ef42a530e246f6ef2987492",
    "on_success": "nothing",
@@ -50877,12 +50874,30 @@
   },
   "596376": {
    "head": "d5c736d46e3feec1bcdd5eda4ccc1a6191b7ab1f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46994119512,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:23:10+00:00",
    "title": "haguichi: 1.5.4 -> 1.5.5"
   },
   "596378": {
    "head": "66aa081c7473cc6afff97643408f087e3b37c40c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46994005648,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:22:26+00:00",
    "title": "splayer-next: 1.2.0 -> 1.2.1"
   },
   "596399": {
@@ -50912,7 +50927,16 @@
   },
   "596432": {
    "head": "8496304296a6fa4a35fcb2484840a7e633045480",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46993792500,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:21:03+00:00",
    "title": "python3Packages.bluetti-modbus: 0.52.0 -> 0.79.0"
   },
   "596439": {
@@ -50932,7 +50956,16 @@
   },
   "596457": {
    "head": "45e8b3acc58d737868684c9b5b97f39d52e6f094",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46993385441,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:18:29+00:00",
    "title": "gvisor: 20261116.0 -> 20261123.2"
   },
   "596473": {
@@ -50942,7 +50975,16 @@
   },
   "596490": {
    "head": "6fda57bd6ec30065247f52ee48d179462f08abf0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46993231935,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:17:32+00:00",
    "title": "xfstests: 2026.09.22 -> 2026.11.10"
   },
   "596505": {
@@ -50987,7 +51029,16 @@
   },
   "596563": {
    "head": "167554994cc4e62f05f1225ee3f8fe68196e8f2f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992819386,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:14:57+00:00",
    "title": "grist-core: 1.7.22 -> 1.7.23"
   },
   "596567": {
@@ -51002,7 +51053,16 @@
   },
   "596572": {
    "head": "a9b204ffe6e3fe739852326dccbfb6cd870ba10c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992542580,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:13:10+00:00",
    "title": "supertux: 0.7.0 -> 0.7.0.1"
   },
   "596580": {
@@ -51057,7 +51117,16 @@
   },
   "596672": {
    "head": "940cb0ec1999678337a49b9679caa6f3f76a6951",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992167676,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:10:47+00:00",
    "title": "libretro.atari800: 0-unstable-2026-09-01 -> 0-unstable-2026-11-28"
   },
   "596676": {
@@ -51072,7 +51141,16 @@
   },
   "596681": {
    "head": "1950587028320da02713ee0a8d6bc7ffa18e5f85",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992000240,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:09:46+00:00",
    "title": "libdnet: 1.18.2 -> 1.18.3"
   },
   "596684": {
@@ -51082,7 +51160,15 @@
   },
   "596687": {
    "head": "506014bd45818ffe58d342e00a367a1d604090db",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991774910,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-02T23:08:17+00:00",
    "title": "redact: 0.21.28 -> 0.21.34"
   },
   "596689": {
@@ -51102,97 +51188,292 @@
   },
   "596703": {
    "head": "3d4ad8b62b543f1844da4a6f446512a68fa0b774",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46993604454,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:19:54+00:00",
    "title": "gmime3: 3.2.15 -> 3.2.16"
   },
   "596704": {
    "head": "75c4a50b53a67348cfa85ee5fdef68719432f4d6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991462945,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:06:18+00:00",
    "title": "libretro.bsnes: 0-unstable-2026-11-06 -> 0-unstable-2026-11-25"
   },
   "596724": {
    "head": "df3a11d6d7417a08cb82ed371c5fe2ab5f72d256",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46993499185,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:19:13+00:00",
    "title": "python3Packages.microsoft-kiota-authentication-azure: 1.18.0 -> 1.19.0"
   },
   "596733": {
    "head": "777fc597b1b2f3a3b9c1c2c3713c5db48507d4d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992935387,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:15:38+00:00",
    "title": "python3Packages.pylibsrtp: 1.0.0 -> 1.1.0"
   },
   "596734": {
    "head": "50461f767de5fbc6fe087ba457ee5840bcaddbd5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46992662006,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:13:56+00:00",
    "title": "git-pages-cli: 1.13.1 -> 1.13.2"
   },
   "596765": {
    "head": "05d784eb88ab0f7bf7739464a6dceaac132fcb01",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991866929,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:08:53+00:00",
    "title": "sabiql: 3.1.0 -> 3.3.0"
   },
   "596766": {
    "head": "87e475ec154466d8d342c07a0989faeda857e941",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991661400,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:07:33+00:00",
    "title": "garm-provider-incus: 0.1.5 -> 0.1.6"
   },
   "596768": {
    "head": "36f5fde3059053fc599cc34f82558253a868fb56",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991257168,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:04:59+00:00",
    "title": "garm: 0.2.1 -> 0.2.2"
   },
   "596769": {
+   "examined": 1,
+   "failed_at": "2026-12-02T23:18:50+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "8390b356ca1a65afae70594cd038291a46bd4c09",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "8390b356ca1a65afae70594cd038291a46bd4c09",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 46991160721,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:04:22+00:00",
    "title": "litestream: 0.5.18 -> 0.5.19"
   },
   "596785": {
    "head": "e17dd96c213c888a41eee17847333b85a2d97b44",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46991058708,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:03:44+00:00",
    "title": "mcuboot-imgtool: 2.5.0 -> 2.5.2"
   },
   "596787": {
    "head": "c728a1240df558c11188f1d3682e1b7ed5be15c0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990963495,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:03:07+00:00",
    "title": "gate: 0.82.3 -> 0.83.4"
   },
   "596793": {
    "head": "e478a1bc6ad3de5ce0c083d77ddb0c2ff2a4f293",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990859803,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:02:29+00:00",
    "title": "sonarqube-cli: 1.12.0.17622 -> 1.13.1.18209"
   },
   "596807": {
    "head": "b390cec1c4346bf7e30e7fab8bd88fa9e8690f01",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990748077,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:01:47+00:00",
    "title": "panache: 3.19.0 -> 3.20.0"
   },
   "596818": {
    "head": "25bf72b56ecf18fd073dd68af3c181892edb8a2f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990627970,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T23:01:03+00:00",
    "title": "fyne: 1.7.4 -> 1.7.5"
   },
   "596828": {
    "head": "033023d6a65fed1be5ef1b2047283dc390e61bf2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990510224,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T23:00:21+00:00",
    "title": "kontainer: 1.6.2 -> 1.7.0"
   },
   "596829": {
    "head": "b627160ee0f67021c94f53c8f3e6e31e81f211d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990387539,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T22:59:37+00:00",
    "title": "home-assistant-custom-lovelace-modules.tankerkoenig-card: 1.9.5 -> 1.10.0"
   },
   "596830": {
    "head": "15cb7c24f57dd44146e4b6341d77521a9dc6c263",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990283909,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T22:58:56+00:00",
    "title": "home-assistant-custom-lovelace-modules.toothbrush-card: 0.39.0 -> 0.40.0"
   },
   "596835": {
    "head": "6e5e9fe69898b17c1d93bb822ff27c2262ab1b87",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990174357,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-02T22:58:13+00:00",
    "title": "gsender: 1.6.5 -> 1.6.6"
   },
   "596839": {
    "head": "62dbf3286d602d26cf687348756f7afba4e183b9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 46990082650,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-02T22:57:36+00:00",
    "title": "linuxPackages.hid-fanatecff: 0.2.3 -> 0.3.0"
   }
  }
