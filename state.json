@@ -48878,8 +48878,17 @@
   },
   "595789": {
    "head": "5af39e3e01389a5332899fcc2fae6f943ecb06c2",
+   "on_success": "nothing",
    "previous_run_id": 46626915194,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 46804510498,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T03:42:15+00:00",
    "title": "mono_repo: 6.6.3 -> 6.9.0"
   },
   "595790": {
@@ -49039,8 +49048,17 @@
   },
   "595821": {
    "head": "fb01dc63aa0ea5d5ff1fc78b57f3a21648bb3dba",
+   "on_success": "nothing",
    "previous_run_id": 46617448444,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 46804221939,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-02T03:39:56+00:00",
    "title": "dashy-ui: 4.9.19 -> 4.10.4"
   },
   "595832": {
