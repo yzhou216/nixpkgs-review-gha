@@ -51936,9 +51936,19 @@
    "title": "linuxPackages.hid-fanatecff: 0.2.3 -> 0.3.0"
   },
   "596852": {
+   "examined": 1,
+   "failed_at": "2026-12-03T11:46:55+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "a140378719a8cd26dba199edb119bab9bb09dcb6",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "a140378719a8cd26dba199edb119bab9bb09dcb6",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47090058419,
    "status": "dispatched",
