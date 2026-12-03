@@ -8786,7 +8786,17 @@
   },
   "567045": {
    "head": "ff5691ecbb1664f8791ca1a75952fe8433c7cc58",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47017038190,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T02:06:32+00:00",
    "title": "zookeeper: 3.9.5 -> 3.10.0"
   },
   "567057": {
@@ -50903,7 +50913,17 @@
   },
   "596365": {
    "head": "219aa8cafc03c33d16f287f13dd891440d2df8f0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47016511899,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T02:02:37+00:00",
    "title": "antidote: 2.3.0 -> 2.4.0"
   },
   "596376": {
