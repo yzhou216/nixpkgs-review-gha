@@ -51055,13 +51055,24 @@
   },
   "596556": {
    "head": "6305a9849d7201240c059a835df4a478c5707ac5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47007644234,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:58:32+00:00",
    "title": "openscadPackages.bosl2: 2.0.787 -> 2.0.788"
   },
   "596560": {
-   "head": "1eb5226c931625594dc42d15fd2b433e4b75df5a",
-   "status": "requeue",
-   "title": "python3Packages.pyphen: 0.18.1 -> 0.19.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.pyphen: 0.18.1 -> 0.19.0",
+   "tries": 0
   },
   "596563": {
    "head": "167554994cc4e62f05f1225ee3f8fe68196e8f2f",
@@ -51079,12 +51090,32 @@
   },
   "596567": {
    "head": "04d9e0c81da6ce4b54898dbab75850b34c712a75",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47007543307,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:57:46+00:00",
    "title": "podman-desktop: 1.30.7 -> 1.31.0"
   },
   "596570": {
    "head": "573386cef4ccd3e32d8025acb2a8a61194f11552",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47007462603,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:57:10+00:00",
    "title": "python3Packages.prana-api-client: 0.12.0 -> 0.15.0"
   },
   "596572": {
@@ -51103,37 +51134,109 @@
   },
   "596580": {
    "head": "c375bd979e0978eef94e215c5e76ca7c798fac2e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47006522354,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:50:06+00:00",
    "title": "elmPackages.elm-verify-examples: 6.0.3 -> 6.1.0"
   },
   "596585": {
    "head": "d19bff34f0468d96dc75b082d29b896d0d4060cb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47006424433,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:49:22+00:00",
    "title": "python3Packages.aiopnsense: 1.4.1 -> 1.6.2"
   },
   "596589": {
    "head": "aae3c5813afef2224c29a4dcfb2c8944b1a80cfd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47006333072,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:48:41+00:00",
    "title": "flink: 2.3.0 -> 2.3.1"
   },
   "596591": {
    "head": "0376e947b4e3e8027f1ad79bcd3625953568efdf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47004947792,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:38:35+00:00",
    "title": "sq: 0.55.0 -> 0.56.0"
   },
   "596597": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "321579f869f4bfcafea3f530eaeee2f4a935b83b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47004108988,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:32:26+00:00",
    "title": "python3Packages.home-connect-async: 0.8.8 -> 0.9.0"
   },
   "596604": {
    "head": "3ac5c5ee78eada77cc6af61b4d3cd7856ec9da13",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47004012733,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:31:43+00:00",
    "title": "oasdiff: 1.39.0 -> 1.41.0"
   },
   "596605": {
    "head": "846f31a08b1b18824b24bbb215cd651d1b32c633",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47003916921,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:31:02+00:00",
    "title": "zsh-ai: 0.11.4 -> 0.11.5"
   },
   "596636": {
@@ -51152,9 +51255,19 @@
    "title": "rocqPackages.rocqnavi: 0.6.0 -> 1.0.0"
   },
   "596638": {
+   "examined": 1,
+   "failed_at": "2026-12-03T00:38:15+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "875cf95b3e4881503635fe6cca5301110f001513",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "875cf95b3e4881503635fe6cca5301110f001513",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47001651983,
    "status": "dispatched",
@@ -51211,9 +51324,19 @@
    "title": "leetcode-cli: 0.5.5 -> 0.5.6"
   },
   "596677": {
+   "examined": 1,
+   "failed_at": "2026-12-03T00:30:59+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "0eb976d29739d2c5436d640dae23b19acd56fa65",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "0eb976d29739d2c5436d640dae23b19acd56fa65",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47001360961,
    "status": "dispatched",
