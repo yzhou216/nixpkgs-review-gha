@@ -3275,8 +3275,17 @@
   },
   "536356": {
    "head": "81a018a002a66cf6cf0d35590f6f4ff3ad3f3fec",
+   "on_success": "nothing",
    "previous_run_id": 41654458822,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47090181091,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:51:17+00:00",
    "title": "highs: 1.16.0 -> 1.16.1"
   },
   "536371": {
@@ -51928,12 +51937,32 @@
   },
   "596852": {
    "head": "a140378719a8cd26dba199edb119bab9bb09dcb6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47090058419,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:50:32+00:00",
    "title": "traccar: 6.17.0 -> 6.18.0"
   },
   "596863": {
    "head": "a0358ed7d08152799f2c746d91f9ff44eeb507a7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47089938763,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:49:50+00:00",
    "title": "perplexity-mcp: 0-unstable-2026-10-21 -> 0-unstable-2026-11-25"
   },
   "596870": {
@@ -52000,6 +52029,8 @@
    "title": "randomx: 1.2.3 -> 2.0.1"
   },
   "596887": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "cc140b2b79f1efb5abd78ab43cc68669b6dc26b5",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -52045,10 +52076,14 @@
    "title": "materialx: 1.39.5 -> 1.39.6"
   },
   "596892": {
+   "examined": 1,
    "head": "90304823162b0681f9108957b45755ee72220ccd",
+   "no_runner_at": "2026-12-03T10:47:35+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-03T11:17:35+00:00",
    "run_id": 47081773763,
    "status": "dispatched",
    "systems": [
@@ -52111,8 +52146,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-03T10:48:44+00:00",
+   "reran": "no runner",
    "run_id": 47079670467,
    "status": "dispatched",
    "systems": [
@@ -52139,9 +52173,19 @@
    "title": "croaring: 5.5.5 -> 5.6.0"
   },
   "596904": {
+   "examined": 1,
+   "failed_at": "2026-12-03T10:28:39+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "369c0cb1cf71a922ed0289c650e034e50332bbf4",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "369c0cb1cf71a922ed0289c650e034e50332bbf4",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47079061526,
    "status": "dispatched",
