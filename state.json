@@ -52058,6 +52058,7 @@
    "title": "directx-shader-compiler: 1.10.2605.37 -> 1.10.2611"
   },
   "596888": {
+   "final": "cancelled after 4 hours",
    "head": "d3c7c30003b27f5c4201f318fa209451a5c0e666",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -52073,6 +52074,7 @@
    "title": "wasm-tools: 1.263.0 -> 1.264.0"
   },
   "596890": {
+   "final": "cancelled after 4 hours",
    "head": "08308afc4b0bcb2d5e1a2ea2530d2ac61d46c1b2",
    "on_success": "nothing",
    "previous_run_id": null,
