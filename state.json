@@ -51002,6 +51002,8 @@
    "title": "trealla: 3.15.27 -> 3.15.62"
   },
   "596426": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "f703b80aafcd8a228270be99e0006dffe8cb3d59",
    "on_success": "nothing",
    "previous_run_id": null,
