@@ -51138,17 +51138,47 @@
   },
   "596636": {
    "head": "d0cc7f0d8e15010aa74d346f261d0aa50583629f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47001758498,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:15:29+00:00",
    "title": "rocqPackages.rocqnavi: 0.6.0 -> 1.0.0"
   },
   "596638": {
    "head": "875cf95b3e4881503635fe6cca5301110f001513",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47001651983,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:14:45+00:00",
    "title": "rustfetch: 0.3.0 -> 0.3.1"
   },
   "596666": {
    "head": "d5136b7cd61aac6655cd2f5babfa24435d320710",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47001556306,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:14:04+00:00",
    "title": "fromager: 0.104.0 -> 0.105.0"
   },
   "596672": {
@@ -51167,12 +51197,32 @@
   },
   "596676": {
    "head": "a450831635677743a55d8514f1571a4dedd0a752",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47001456726,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:13:21+00:00",
    "title": "leetcode-cli: 0.5.5 -> 0.5.6"
   },
   "596677": {
    "head": "0eb976d29739d2c5436d640dae23b19acd56fa65",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47001360961,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:12:40+00:00",
    "title": "liquid-dsp: 1.8.3 -> 1.8.4"
   },
   "596681": {
@@ -51190,8 +51240,27 @@
    "title": "libdnet: 1.18.2 -> 1.18.3"
   },
   "596684": {
+   "examined": 1,
+   "failed_at": "2026-12-03T00:21:42+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "e564b0705c446fc370afe0650c3980820d3d22fd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "e564b0705c446fc370afe0650c3980820d3d22fd",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 46999817774,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T00:01:47+00:00",
    "title": "kotlin-native: 2.4.21 -> 2.5.0"
   },
   "596687": {
@@ -51253,9 +51322,19 @@
    "title": "vita3k: 4437 -> 4501"
   },
   "596703": {
+   "examined": 1,
+   "failed_at": "2026-12-03T00:18:29+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "3d4ad8b62b543f1844da4a6f446512a68fa0b774",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "3d4ad8b62b543f1844da4a6f446512a68fa0b774",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 46993604454,
    "status": "dispatched",
@@ -51282,9 +51361,19 @@
    "title": "libretro.bsnes: 0-unstable-2026-11-06 -> 0-unstable-2026-11-25"
   },
   "596724": {
+   "examined": 1,
+   "failed_at": "2026-12-03T00:00:38+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "df3a11d6d7417a08cb82ed371c5fe2ab5f72d256",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "df3a11d6d7417a08cb82ed371c5fe2ab5f72d256",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 46993499185,
    "status": "dispatched",
@@ -51348,8 +51437,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-03T00:11:08+00:00",
+   "reran": "no runner",
    "run_id": 46991661400,
    "status": "dispatched",
    "systems": [
