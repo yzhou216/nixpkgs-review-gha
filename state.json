@@ -52082,8 +52082,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-03T11:17:35+00:00",
+   "reran": "no runner",
    "run_id": 47081773763,
    "status": "dispatched",
    "systems": [
@@ -52198,6 +52197,8 @@
    "title": "wireshark: 4.6.10 -> 5.0.0"
   },
   "596905": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "8d18fa5d4495a9c0dea375bef3a25e36a7b7604c",
    "on_success": "nothing",
    "previous_run_id": null,
