@@ -50936,27 +50936,77 @@
   },
   "596399": {
    "head": "f3bcd09e51e6634a1ef80bbbcde9750970f6f83d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47015667650,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:56:32+00:00",
    "title": "vscode-extensions.rangav.vscode-thunder-client: 3.2.6 -> 3.2.7"
   },
   "596407": {
    "head": "b8db73181c1c04db66d25668d733baafc437b384",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47015588469,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:55:56+00:00",
    "title": "lemminx: 0.31.2 -> 0.40.0"
   },
   "596421": {
    "head": "9246d1db0f810de67d9bc89db68229e8c25e562b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47015061632,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:52:00+00:00",
    "title": "trealla: 3.15.27 -> 3.15.62"
   },
   "596426": {
    "head": "f703b80aafcd8a228270be99e0006dffe8cb3d59",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47014689530,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:49:14+00:00",
    "title": "python3Packages.llama-cpp-python: 0.3.37 -> 0.3.38"
   },
   "596430": {
    "head": "21d254093c1da944d491f9f5428e8e62bb5ca024",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47014166358,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:45:15+00:00",
    "title": "oxyromon: 0.25.0 -> 0.26.0"
   },
   "596432": {
@@ -50977,7 +51027,17 @@
   },
   "596439": {
    "head": "0745b0f6d5caf437d44f23ea9e8bfb129d0bc4c8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47014072835,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T01:44:33+00:00",
    "title": "google-alloydb-auth-proxy: 1.17.2 -> 1.18.0"
   },
   "596446": {
@@ -51025,6 +51085,8 @@
    "title": "gvisor: 20261116.0 -> 20261123.2"
   },
   "596473": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "27725168b93168f939be73fc247cd8b89311c9ad",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -51069,6 +51131,8 @@
    "title": "clouddrive2: 1.1.3 -> 1.2.1"
   },
   "596515": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "c148bdfdfa10506bcc58b8a0c2c4a4e7eb09b2d7",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -51114,6 +51178,8 @@
    "title": "oci-cli: 3.96.3 -> 3.97.1"
   },
   "596534": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "dacbe9fe8adf3d90cc97b324c9b2a08b0ecd9b05",
    "on_success": "nothing",
    "previous_run_id": null,
