@@ -51986,32 +51986,92 @@
   },
   "596886": {
    "head": "cc7de040c8ff599d21912bf6428a6b11815a0edf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47084921895,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:19:42+00:00",
    "title": "randomx: 1.2.3 -> 2.0.1"
   },
   "596887": {
    "head": "cc140b2b79f1efb5abd78ab43cc68669b6dc26b5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47082689598,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:06:16+00:00",
    "title": "directx-shader-compiler: 1.10.2605.37 -> 1.10.2611"
   },
   "596888": {
    "head": "d3c7c30003b27f5c4201f318fa209451a5c0e666",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47082565341,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:05:31+00:00",
    "title": "wasm-tools: 1.263.0 -> 1.264.0"
   },
   "596890": {
    "head": "08308afc4b0bcb2d5e1a2ea2530d2ac61d46c1b2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47082441956,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:04:49+00:00",
    "title": "materialx: 1.39.5 -> 1.39.6"
   },
   "596892": {
    "head": "90304823162b0681f9108957b45755ee72220ccd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47081773763,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T10:00:52+00:00",
    "title": "bluemap: 5.29 -> 5.30"
   },
   "596893": {
    "head": "1ede3e4ae7b0ad2303fa2b459df07230780a952b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47080760899,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-03T09:54:50+00:00",
    "title": "ejson: 1.6.0 -> 1.6.1"
   },
   "596894": {
@@ -52045,10 +52105,14 @@
    "title": "python3Packages.gftools: 0.10.8 -> 0.10.9"
   },
   "596899": {
+   "examined": 1,
    "head": "18aa4e989d0e0e8b4e836632ad523fa3d2f3e246",
+   "no_runner_at": "2026-12-03T10:18:44+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-03T10:48:44+00:00",
    "run_id": 47079670467,
    "status": "dispatched",
    "systems": [
