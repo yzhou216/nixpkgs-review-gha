@@ -53552,9 +53552,19 @@
    "title": "python3Packages.qbittorrent-api: 2026.10.1 -> 2026.11.0"
   },
   "597372": {
+   "examined": 1,
+   "failed_at": "2026-12-04T10:10:46+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "6047ed1c2bdb3968a6897728fd1c4bbc8f91a69d",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "6047ed1c2bdb3968a6897728fd1c4bbc8f91a69d",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47294311396,
    "status": "dispatched",
