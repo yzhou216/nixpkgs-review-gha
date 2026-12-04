@@ -53646,8 +53646,8 @@
    "title": "ctx7: 0.12.2 -> 0.13.1"
   },
   "597391": {
-   "head": "8eabad4205a470afa2f3044c9970575be11b073b",
-   "status": "requeue",
+   "reason": "not open",
+   "status": "skipped",
    "title": "ejson2env: 2.0.9 -> 2.0.10",
    "tries": 1
   },
@@ -53692,9 +53692,19 @@
    "title": "brutespray: 2.7.9 -> 2.7.10"
   },
   "597433": {
+   "examined": 1,
+   "failed_at": "2026-12-04T20:58:05+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "fbfd467403b087b4567080a0478cf6380738d1b1",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "fbfd467403b087b4567080a0478cf6380738d1b1",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47415797056,
    "status": "dispatched",
@@ -53811,8 +53821,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-04T20:59:41+00:00",
+   "reran": "no runner",
    "run_id": 47405607080,
    "status": "dispatched",
    "systems": [
