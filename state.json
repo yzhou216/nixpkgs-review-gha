@@ -3162,9 +3162,6 @@
   "535132": {
    "examined": 1,
    "failed_at": "2026-12-04T02:44:19+00:00",
-   "failed_systems": [
-    "aarch64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "37c0dee5b75e4bea39ed51cf54c783f99ce952c6",
    "on_success": "nothing",
@@ -53130,13 +53127,43 @@
    "title": "python3Packages.pygls: 2.1.1 -> 3.0.0"
   },
   "597301": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:49:30+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "27f7847b83ea96a611e75ad2edd1c0ea92e93406",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "27f7847b83ea96a611e75ad2edd1c0ea92e93406",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 47299565301,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T08:40:17+00:00",
    "title": "matterircd: 0.35.0 -> 0.36.0"
   },
   "597302": {
    "head": "6209cfa3a900e2961517593c70938bb217693df1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47299316091,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T08:38:33+00:00",
    "title": "home-assistant-custom-lovelace-modules.light-entity-card: 6.4.1 -> 7.0.0"
   },
   "597304": {
@@ -53154,13 +53181,33 @@
   },
   "597313": {
    "head": "68fcf5def19f907476de2e0a535211eeed099a4f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47299218048,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T08:37:54+00:00",
    "title": "home-assistant-custom-lovelace-modules.sonos-card: 10.11.0 -> 10.11.2"
   },
   "597315": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:58:07+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d6ddfbb7355fceed06db2b5e55fcce804bf009c5",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "d6ddfbb7355fceed06db2b5e55fcce804bf009c5",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47297564635,
    "status": "dispatched",
@@ -53188,9 +53235,19 @@
    "title": "buf: 1.75.0 -> 1.76.0"
   },
   "597320": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:42:30+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "93ac75f281f7dec145e234e6dfccae0063b3f02a",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "93ac75f281f7dec145e234e6dfccae0063b3f02a",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47297064780,
    "status": "dispatched",
@@ -53203,9 +53260,19 @@
    "title": "regctl: 0.11.7 -> 0.12.0"
   },
   "597321": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:39:58+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "f08fb46b949e5191ed3e9a00d941e342f35dca77",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "f08fb46b949e5191ed3e9a00d941e342f35dca77",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47296967158,
    "status": "dispatched",
@@ -53218,9 +53285,19 @@
    "title": "regclient: 0.11.7 -> 0.12.0"
   },
   "597322": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:38:08+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "703dbe1afa198b07df6ab372043da18f603792af",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "703dbe1afa198b07df6ab372043da18f603792af",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47296613630,
    "status": "dispatched",
@@ -53341,9 +53418,19 @@
    "title": "cargo-sort-derives: 0.15.0 -> 0.16.0"
   },
   "597335": {
+   "examined": 1,
+   "failed_at": "2026-12-04T08:56:15+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "045eb6ba28b04f26a8b08b91dbe63d96e6ecb190",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "045eb6ba28b04f26a8b08b91dbe63d96e6ecb190",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47295810074,
    "status": "dispatched",
