@@ -53732,9 +53732,19 @@
    "title": "vscode-extensions.ms-ceintl.vscode-language-pack-fr: 1.131.2026090407 -> 1.148.2026120321"
   },
   "597438": {
+   "examined": 1,
+   "failed_at": "2026-12-04T21:30:03+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "94d6f3a2283d9b292455612f416929ff24860056",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "94d6f3a2283d9b292455612f416929ff24860056",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47414997420,
    "status": "dispatched",
@@ -53815,13 +53825,15 @@
    "title": "vhs: 0.12.1 -> 2.0.0"
   },
   "597453": {
-   "examined": 1,
+   "examined": 2,
    "head": "4957ee0b9f3759db4819b9e343c9012d52a30fbf",
-   "no_runner_at": "2026-12-04T20:29:41+00:00",
+   "no_runner_at": "2026-12-04T21:15:19+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
    "reran": "no runner",
+   "rerun": "no runner",
+   "rerun_after": "2026-12-04T22:15:19+00:00",
    "run_id": 47405607080,
    "status": "dispatched",
    "systems": [
