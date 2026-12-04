@@ -53648,31 +53648,92 @@
   "597391": {
    "head": "8eabad4205a470afa2f3044c9970575be11b073b",
    "status": "requeue",
-   "title": "ejson2env: 2.0.9 -> 2.0.10"
+   "title": "ejson2env: 2.0.9 -> 2.0.10",
+   "tries": 1
   },
   "597425": {
    "head": "79b8f7bca95b0a4d5a8afc1a38c6dfec8c15a988",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47416784780,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:15:47+00:00",
    "title": "python3Packages.multi-demangle: 2.1.1 -> 2.1.2"
   },
   "597426": {
+   "examined": 1,
+   "failed_at": "2026-12-04T20:28:26+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d514b0220243098ec6b07d47b1616647b5509a54",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "d514b0220243098ec6b07d47b1616647b5509a54",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 47415917102,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:10:48+00:00",
    "title": "brutespray: 2.7.9 -> 2.7.10"
   },
   "597433": {
    "head": "fbfd467403b087b4567080a0478cf6380738d1b1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47415797056,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:10:07+00:00",
    "title": "python3Packages.microsoft-kiota-serialization-multipart: 1.18.0 -> 1.19.0"
   },
   "597437": {
    "head": "a57bf31103a594bb13b0c13168565e9b1716f885",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47415298952,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:07:13+00:00",
    "title": "vscode-extensions.ms-ceintl.vscode-language-pack-fr: 1.131.2026090407 -> 1.148.2026120321"
   },
   "597438": {
    "head": "94d6f3a2283d9b292455612f416929ff24860056",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47414997420,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:05:29+00:00",
    "title": "python3Packages.microsoft-kiota-serialization-text: 1.18.0 -> 1.19.0"
   },
   "597442": {
@@ -53715,7 +53776,17 @@
   },
   "597447": {
    "head": "14e8c18cae744b18c135f38e37f06064ac508ecd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47414873322,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T20:04:48+00:00",
    "title": "tektoncd-cli: 0.47.0 -> 0.47.1"
   },
   "597449": {
@@ -53734,10 +53805,14 @@
    "title": "vhs: 0.12.1 -> 2.0.0"
   },
   "597453": {
+   "examined": 1,
    "head": "4957ee0b9f3759db4819b9e343c9012d52a30fbf",
+   "no_runner_at": "2026-12-04T20:29:41+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-04T20:59:41+00:00",
    "run_id": 47405607080,
    "status": "dispatched",
    "systems": [
@@ -53769,9 +53844,19 @@
    "title": "bichon: 2.4.4 -> 2.4.6"
   },
   "597487": {
+   "examined": 1,
+   "failed_at": "2026-12-04T20:10:28+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "27b0955f4d0594030b8f855a7a977d0b77663eb3",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "27b0955f4d0594030b8f855a7a977d0b77663eb3",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47400127493,
    "status": "dispatched",
