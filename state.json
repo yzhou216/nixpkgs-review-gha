@@ -53193,9 +53193,6 @@
   "597315": {
    "examined": 1,
    "failed_at": "2026-12-04T08:58:07+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "d6ddfbb7355fceed06db2b5e55fcce804bf009c5",
    "on_success": "nothing",
@@ -53409,9 +53406,6 @@
   "597335": {
    "examined": 1,
    "failed_at": "2026-12-04T08:56:15+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "045eb6ba28b04f26a8b08b91dbe63d96e6ecb190",
    "on_success": "nothing",
@@ -53543,9 +53537,6 @@
   "597372": {
    "examined": 1,
    "failed_at": "2026-12-04T10:10:46+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "6047ed1c2bdb3968a6897728fd1c4bbc8f91a69d",
    "on_success": "nothing",
@@ -53654,12 +53645,30 @@
   },
   "597442": {
    "head": "94effc4eb43046fd2b6b10854441983a8ae5c249",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47400594895,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:42:35+00:00",
    "title": "codeql: 2.27.4 -> 2.27.6"
   },
   "597444": {
    "head": "19b98a9aee53e1cca8f235b5ccaa75d61a85c253",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47400464899,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:41:51+00:00",
    "title": "descent3-unwrapped: 1.5.0-beta-unstable-2026-11-10 -> 1.5.0-beta-unstable-2026-11-24"
   },
   "597447": {
@@ -53678,68 +53687,185 @@
    "title": "screen: 5.0.2 -> 5.0.3"
   },
   "597454": {
-   "head": "4faac9bbe91a6347d6725ef59c4cce8c2f003e59",
-   "status": "requeue",
-   "title": "lefthook: 2.2.3 -> 2.2.4"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "lefthook: 2.2.3 -> 2.2.4",
+   "tries": 0
   },
   "597481": {
    "head": "ceba2a23eff6b072662c8f17580ff0bf47f2d7db",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47400253851,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:40:38+00:00",
    "title": "bichon: 2.4.4 -> 2.4.6"
   },
   "597487": {
    "head": "27b0955f4d0594030b8f855a7a977d0b77663eb3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47400127493,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:39:56+00:00",
    "title": "seq-cli: 2026.2.02674 -> 2026.2.02708"
   },
   "597495": {
    "head": "52787f7ec97b29f5bc2275c53cfc750f4e08af3c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47400000195,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:39:12+00:00",
    "title": "ipcalc: 1.2.0 -> 1.2.1"
   },
   "597497": {
    "head": "6331bd61c8a02ca163c7891c5fdd8158a5e71cda",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399896999,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:38:35+00:00",
    "title": "release-plz: 0.4.3 -> 0.5.0"
   },
   "597504": {
    "head": "880d141f89f63db8f6f38ebe5210bd2fc06db3ca",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399760235,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:37:49+00:00",
    "title": "uptime-kuma: 2.5.12 -> 2.5.13"
   },
   "597515": {
    "head": "adfc14697d961d8d24bf055e19684e9e44283ce4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399653018,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:37:12+00:00",
    "title": "render-cli: 2.38.0 -> 2.41.1"
   },
   "597563": {
    "head": "ae8b9de641608c030655bfa059cf709131f665f1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399542597,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:36:33+00:00",
    "title": "nezha: 2.8.2 -> 2.8.4"
   },
   "597567": {
    "head": "357ecf7fef46f60ad3663b5fa37aeae76cbd15b5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399438922,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:35:57+00:00",
    "title": "libretro.gambatte: 0-unstable-2026-11-20 -> 0-unstable-2026-11-27"
   },
   "597576": {
    "head": "4a10aad67e0a091fee6b2e735f7bdd64e98f2a2b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399323285,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:35:18+00:00",
    "title": "phrase-cli: 2.76.0 -> 2.79.0"
   },
   "597592": {
    "head": "e63e350f9bc9a0f23a97509dc147625d3172c26e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399211029,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:34:41+00:00",
    "title": "sioyek: 2.0.0-unstable-2026-11-04 -> 2.0.0-unstable-2026-12-03"
   },
   "597593": {
    "head": "0dc8fc9a6ce8785e5acebf856493470af03b5e18",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47399095123,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-04T18:34:03+00:00",
    "title": "dart: 3.14.1 -> 3.14.2"
   },
   "597594": {
    "head": "80a097c6a37a1102df9b22733976ca5cc3bf10c2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47398989180,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-04T18:33:27+00:00",
    "title": "claude-agent-acp: 0.112.0 -> 0.114.0"
   }
  }
