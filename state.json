@@ -52691,6 +52691,7 @@
    "title": "libdnf: 0.76.0 -> 0.77.0"
   },
   "597076": {
+   "final": "cancelled after 4 hours",
    "head": "97ea372d441ff2c46e0ab9de7f89b49c98a0ab63",
    "on_success": "nothing",
    "previous_run_id": null,
