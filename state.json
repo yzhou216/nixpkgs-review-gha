@@ -53250,6 +53250,8 @@
    "title": "regsync: 0.11.7 -> 0.12.0"
   },
   "597318": {
+   "examined": 1,
+   "final": "review (aarch64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ; review (x86_64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "8eac1d03429ae6e8fc16fe265a0497723a1f21a4",
    "on_success": "nothing",
    "previous_run_id": null,
