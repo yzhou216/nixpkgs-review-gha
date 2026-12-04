@@ -53832,8 +53832,6 @@
    "previous_run_id": null,
    "requeued": true,
    "reran": "no runner",
-   "rerun": "no runner",
-   "rerun_after": "2026-12-04T22:15:19+00:00",
    "run_id": 47405607080,
    "status": "dispatched",
    "systems": [
@@ -54018,6 +54016,7 @@
    "title": "sioyek: 2.0.0-unstable-2026-11-04 -> 2.0.0-unstable-2026-12-03"
   },
   "597593": {
+   "final": "cancelled after 4 hours",
    "head": "0dc8fc9a6ce8785e5acebf856493470af03b5e18",
    "on_success": "nothing",
    "previous_run_id": null,
