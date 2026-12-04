@@ -53142,6 +53142,7 @@
    "title": "crawl: 0.34.1 -> 0.35.0"
   },
   "597294": {
+   "final": "cancelled after 4 hours",
    "head": "c09937ccd7b780f207ede7258c801cdc61685e96",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -53159,9 +53160,6 @@
   "597301": {
    "examined": 1,
    "failed_at": "2026-12-04T08:49:30+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "27f7847b83ea96a611e75ad2edd1c0ea92e93406",
    "on_success": "nothing",
@@ -53269,9 +53267,6 @@
   "597320": {
    "examined": 1,
    "failed_at": "2026-12-04T08:42:30+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "93ac75f281f7dec145e234e6dfccae0063b3f02a",
    "on_success": "nothing",
@@ -53294,9 +53289,6 @@
   "597321": {
    "examined": 1,
    "failed_at": "2026-12-04T08:39:58+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "f08fb46b949e5191ed3e9a00d941e342f35dca77",
    "on_success": "nothing",
@@ -53319,9 +53311,6 @@
   "597322": {
    "examined": 1,
    "failed_at": "2026-12-04T08:38:08+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "703dbe1afa198b07df6ab372043da18f603792af",
    "on_success": "nothing",
