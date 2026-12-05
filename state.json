@@ -54686,6 +54686,7 @@
    "title": "pgmodeler: 2.0.0 -> 2.0.1"
   },
   "597769": {
+   "final": "cancelled after 4 hours",
    "head": "615ed0471967474fdfa08b5c2ab574bd39418cf7",
    "on_success": "nothing",
    "previous_run_id": null,
