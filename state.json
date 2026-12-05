@@ -55742,12 +55742,32 @@
   },
   "597972": {
    "head": "98f97f2b89970ad5ac7ca350f4c43c4c4a6f6639",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47560313601,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T19:33:53+00:00",
    "title": "biblatex-check: 1.0.2 -> 1.1.0"
   },
   "597973": {
    "head": "83a96ef5f13464d04f36b094fe388b49cfa44322",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47560251819,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T19:33:14+00:00",
    "title": "cargo-update: 22.1.5 -> 22.1.6"
   },
   "597976": {
