@@ -54269,9 +54269,6 @@
   "597685": {
    "examined": 1,
    "failed_at": "2026-12-05T05:50:37+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "7820522f64e825eca23bf5476c21d22cb5e0062b",
    "on_success": "nothing",
@@ -54506,10 +54503,6 @@
   "597752": {
    "examined": 1,
    "failed_at": "2026-12-05T05:46:54+00:00",
-   "failed_systems": [
-    "aarch64-linux",
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "679265b5b65795451e59341f773e04e23ca9836f",
    "on_success": "nothing",
@@ -55171,9 +55164,19 @@
    "title": "peazip: 11.4.0 -> 11.5.0"
   },
   "597849": {
+   "examined": 1,
+   "failed_at": "2026-12-05T11:41:30+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "b19bf3056b691353446be685deab7115deb827db",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "b19bf3056b691353446be685deab7115deb827db",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47510668845,
    "status": "dispatched",
