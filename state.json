@@ -55597,6 +55597,7 @@
    "title": "xremap: 0.15.19 -> 0.15.20"
   },
   "597914": {
+   "final": "cancelled after 4 hours",
    "head": "7a04c4248f010a24b8b8a25c6ef34e5e6f6d56cd",
    "on_success": "nothing",
    "previous_run_id": null,
