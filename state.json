@@ -54028,9 +54028,19 @@
    "title": "claude-agent-acp: 0.112.0 -> 0.114.0"
   },
   "597608": {
+   "examined": 1,
+   "failed_at": "2026-12-05T07:33:11+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "69d15f15065521547925d7e8b6046e8f55ed898e",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "69d15f15065521547925d7e8b6046e8f55ed898e",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47489720796,
    "status": "dispatched",
@@ -54629,6 +54639,8 @@
    "title": "context7-mcp: 4.8.0 -> 4.9.4"
   },
   "597766": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "b9cab2a4bed645b6799a54c9b6eefa2d5875ce5b",
    "on_success": "nothing",
    "previous_run_id": null,
