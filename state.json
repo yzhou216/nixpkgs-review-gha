@@ -55943,9 +55943,19 @@
    "title": "python3Packages.staticmap3: 0.2.0 -> 0.2.1"
   },
   "598032": {
+   "examined": 1,
+   "failed_at": "2026-12-05T21:39:28+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "e4af611a3df72f0dc1b62432277e1c8306aec845",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "e4af611a3df72f0dc1b62432277e1c8306aec845",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47557367946,
    "status": "dispatched",
