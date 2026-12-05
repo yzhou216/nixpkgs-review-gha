@@ -54049,7 +54049,17 @@
   },
   "597634": {
    "head": "bba6d5b7e6aed2173cca63ac4dddf141eaaf308f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47486742066,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:01:15+00:00",
    "title": "terragrunt: 1.2.1 -> 1.2.4"
   },
   "597637": {
@@ -54082,17 +54092,47 @@
   },
   "597641": {
    "head": "b2e0bfc2f1aebb942c18d6a38358eb00e940dea8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47486671566,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:00:34+00:00",
    "title": "openshadinglanguage: 1.15.8.0 -> 1.15.9.0"
   },
   "597644": {
    "head": "c1281c6f0af24f60f09e081ed2552f3f83d5210d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47486445735,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:57:47+00:00",
    "title": "home-assistant-custom-lovelace-modules.apexcharts-card: 2.2.3 -> 2.2.4"
   },
   "597645": {
    "head": "13d4194449551747fa73643447c6bf655dacbe74",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47485608210,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:47:27+00:00",
    "title": "home-assistant-custom-lovelace-modules.mushroom: 5.3.0 -> 5.4.0"
   },
   "597652": {
@@ -54111,22 +54151,53 @@
   },
   "597669": {
    "head": "66e7a9247999ba01e1c5b57bfa1b4ff1fe0d0e2e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47485553245,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:46:46+00:00",
    "title": "efm-langserver: 0.0.57 -> 0.0.58"
   },
   "597680": {
    "head": "a4f58e0f131589a7c36a5fd5ecbf64f1fcbe059f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47485138267,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:41:48+00:00",
    "title": "aws-iam-authenticator: 0.7.24 -> 0.7.25"
   },
   "597681": {
-   "head": "19ca5ea3db994a67014e17073fd749cdc6cad6ed",
-   "status": "requeue",
-   "title": "dolphin-emu-primehack: 1.0.9 -> 1.0.9-pre"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "dolphin-emu-primehack: 1.0.9 -> 1.0.9-pre",
+   "tries": 0
   },
   "597683": {
    "head": "c3c9d7fc87af63a07320a246011ee8c6331f4e63",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47485076940,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:41:05+00:00",
    "title": "gemini-cli-bin: 0.71.1 -> 0.72.0"
   },
   "597684": {
@@ -54144,13 +54215,43 @@
    "title": "igsc: 1.3.2 -> 1.4.2"
   },
   "597685": {
+   "examined": 1,
+   "failed_at": "2026-12-05T05:50:37+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "7820522f64e825eca23bf5476c21d22cb5e0062b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "7820522f64e825eca23bf5476c21d22cb5e0062b",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 47484664044,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:36:08+00:00",
    "title": "python3Packages.aioautomower: 3.1.0 -> 3.2.0"
   },
   "597689": {
    "head": "4b02e8b5e98d3e235739a1ea6325e08d1f705b39",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47484513790,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:34:24+00:00",
    "title": "python3Packages.fedora-messaging: 3.9.1 -> 3.10.0"
   },
   "597690": {
@@ -54168,6 +54269,8 @@
    "title": "gvm-libs: 23.17.0 -> 23.20.1"
   },
   "597696": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "bcbdffd95489d85370fcc91d6d13cdb21ce66e65",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -54355,9 +54458,21 @@
    "title": "python3Packages.victron-ble: 0.9.3 -> 0.9.4"
   },
   "597752": {
+   "examined": 1,
+   "failed_at": "2026-12-05T05:46:54+00:00",
+   "failed_systems": [
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "679265b5b65795451e59341f773e04e23ca9836f",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "679265b5b65795451e59341f773e04e23ca9836f",
+   "reported_systems": [
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
    "requeued": true,
    "run_id": 47479123623,
    "status": "dispatched",
