@@ -54879,9 +54879,6 @@
   "597808": {
    "examined": 1,
    "failed_at": "2026-12-05T11:19:46+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "1e0da9efab55220ccdfa6bfcfe1859dd67df4fee",
    "on_success": "nothing",
@@ -54919,10 +54916,6 @@
   "597810": {
    "examined": 1,
    "failed_at": "2026-12-05T10:59:34+00:00",
-   "failed_systems": [
-    "aarch64-linux",
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "04b1f0c244e496f391c1d07edfbe4454421ebaa6",
    "on_success": "nothing",
