@@ -54029,7 +54029,17 @@
   },
   "597608": {
    "head": "69d15f15065521547925d7e8b6046e8f55ed898e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47489720796,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:35:29+00:00",
    "title": "meshstack-cli: 0.10.0 -> 0.12.0"
   },
   "597612": {
