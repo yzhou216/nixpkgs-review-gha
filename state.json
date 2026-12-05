@@ -54169,7 +54169,17 @@
   },
   "597696": {
    "head": "bcbdffd95489d85370fcc91d6d13cdb21ce66e65",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47483549767,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:23:06+00:00",
    "title": "python3Packages.midea-local: 15.2.1 -> 15.4.0"
   },
   "597716": {
@@ -54187,12 +54197,32 @@
   },
   "597725": {
    "head": "2b7fd8a7ee0a949b51fd94ac4683e5aea6189b10",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47482658079,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:12:52+00:00",
    "title": "hindsight-cli: 1.3.0 -> 1.3.1"
   },
   "597731": {
    "head": "60ea400ab22980d11e8676285315b4e38bbabebb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47482141428,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T05:06:58+00:00",
    "title": "nelm: 2.2.0 -> 2.4.0"
   },
   "597734": {
@@ -54226,9 +54256,19 @@
    "title": "blocky: 0.37.0 -> 0.38.0"
   },
   "597738": {
+   "examined": 1,
+   "failed_at": "2026-12-05T05:12:33+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "eaf5ad3bb9a56a03fd96d56a63e113317247bc2b",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "eaf5ad3bb9a56a03fd96d56a63e113317247bc2b",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47480788913,
    "status": "dispatched",
@@ -54241,9 +54281,21 @@
    "title": "python3Packages.nexusformat: 2.1.0 -> 2.2.0"
   },
   "597740": {
+   "examined": 1,
+   "failed_at": "2026-12-05T05:06:03+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "11b7a93ad180fc7fc170169eafeeb7424c8163c1",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "11b7a93ad180fc7fc170169eafeeb7424c8163c1",
+   "reported_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
    "requeued": true,
    "run_id": 47480459078,
    "status": "dispatched",
