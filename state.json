@@ -54414,9 +54414,6 @@
   "597738": {
    "examined": 1,
    "failed_at": "2026-12-05T05:12:33+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "eaf5ad3bb9a56a03fd96d56a63e113317247bc2b",
    "on_success": "nothing",
@@ -54439,10 +54436,6 @@
   "597740": {
    "examined": 1,
    "failed_at": "2026-12-05T05:06:03+00:00",
-   "failed_systems": [
-    "aarch64-darwin",
-    "aarch64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "11b7a93ad180fc7fc170169eafeeb7424c8163c1",
    "on_success": "nothing",
@@ -54824,7 +54817,17 @@
   },
   "597791": {
    "head": "74f3bf22bc29ac08a16774fbe56bad679dc45afd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47513357207,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T11:13:24+00:00",
    "title": "tmuxai: 2.5.0 -> 2.6.0"
   },
   "597794": {
@@ -54835,7 +54838,17 @@
   },
   "597796": {
    "head": "d58c049ad9c54ef727fe30fb8674b4c5522c9502",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47513207802,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T11:11:42+00:00",
    "title": "infisical: 0.45.14 -> 0.45.19"
   },
   "597801": {
@@ -54854,7 +54867,17 @@
   },
   "597803": {
    "head": "16966d46ef08527f2a8a7424653818f071587e59",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47513143652,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T11:11:00+00:00",
    "title": "zaparoo: 2.23.1 -> 2.24.0"
   },
   "597804": {
@@ -54864,13 +54887,43 @@
    "tries": 0
   },
   "597808": {
+   "examined": 1,
+   "failed_at": "2026-12-05T11:19:46+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "1e0da9efab55220ccdfa6bfcfe1859dd67df4fee",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "1e0da9efab55220ccdfa6bfcfe1859dd67df4fee",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 47513083851,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T11:10:20+00:00",
    "title": "koffan: 2.17.0 -> 2.18.1"
   },
   "597809": {
    "head": "e91ee716771a72419ccc08a0467e78e5e688a408",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47512835174,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T11:07:26+00:00",
    "title": "devin-cli: 3000.14.30821 -> 3000.16.16"
   },
   "597810": {
@@ -54972,6 +55025,8 @@
    "title": "altus: 5.8.4 -> 5.8.5"
   },
   "597821": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "cfac5c2a0ce1597d83a0a13b5647d3c1796f55a5",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55009,8 +55064,8 @@
    "tries": 0
   },
   "597825": {
-   "head": "afec0a149272036de4c249c196daa3902101db83",
-   "status": "requeue",
+   "reason": "not open",
+   "status": "skipped",
    "title": "terraform-providers.aminueza_minio: 3.47.0 -> 3.48.1",
    "tries": 1
   },
