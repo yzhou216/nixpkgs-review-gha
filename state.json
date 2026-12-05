@@ -54034,17 +54034,47 @@
   },
   "597612": {
    "head": "b3d4b119f2e44f1bbaa29c9d12e91c61c3d411b6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47489415122,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:31:57+00:00",
    "title": "rubash: 1.5.1 -> 1.5.3"
   },
   "597619": {
    "head": "478cf9f9d70da6914e63a1970f897728b94c7519",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47487061572,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:04:55+00:00",
    "title": "prometheus-nginx-exporter: 1.5.3 -> 1.5.4"
   },
   "597633": {
    "head": "b4e8648ae731b2856ed17369cebad5a68ca2c513",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47486913373,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T06:03:11+00:00",
    "title": "far2l: 2.9.1-unstable-2026-10-27 -> 2.9.1-unstable-2026-11-29"
   },
   "597634": {
