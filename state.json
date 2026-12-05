@@ -54141,6 +54141,8 @@
    "title": "hyprlandPlugins.hypr-dynamic-cursors: 0-unstable-2026-10-05 -> 0-unstable-2026-11-30"
   },
   "597641": {
+   "examined": 1,
+   "final": "review (x86_64-linux): The operation was canceled.; review (aarch64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "b2e0bfc2f1aebb942c18d6a38358eb00e940dea8",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -54379,6 +54381,7 @@
    "title": "nelm: 2.2.0 -> 2.4.0"
   },
   "597734": {
+   "final": "cancelled after 4 hours",
    "head": "403e97234d1e3a7d0c057cdad6d50c9a000a6e77",
    "on_success": "nothing",
    "previous_run_id": null,
