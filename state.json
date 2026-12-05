@@ -55304,7 +55304,17 @@
   },
   "597878": {
    "head": "ba9eabadd3403bfd4b4c58287310f93286e3523c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47531182916,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T14:33:16+00:00",
    "title": "python3Packages.async-tkinter-loop: 0.10.4 -> 0.10.5"
   },
   "597880": {
@@ -55335,19 +55345,40 @@
    "title": "lunar-client: 3.8.2 -> 3.8.4"
   },
   "597882": {
-   "head": "8f344113d7be58688c0267ffb9d4707b6ad87e7d",
-   "status": "requeue",
-   "title": "python3Packages.switchbot-api: 2.14.0 -> 3.0.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.switchbot-api: 2.14.0 -> 3.0.0",
+   "tries": 1
   },
   "597883": {
    "head": "9f91e5f1e785bcbd8bcb1db1698f01b8fa9f78ee",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47531054490,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T14:31:56+00:00",
    "title": "aravis: 0.8.36 -> 0.8.37"
   },
   "597886": {
+   "examined": 1,
+   "failed_at": "2026-12-05T14:37:48+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "c359b83af0a713417f9d37cb8b6b0c8db63594a4",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "c359b83af0a713417f9d37cb8b6b0c8db63594a4",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47530493330,
    "status": "dispatched",
@@ -55389,9 +55420,19 @@
    "title": "librelp: 1.12.0 -> 1.15.0"
   },
   "597897": {
+   "examined": 1,
+   "failed_at": "2026-12-05T14:30:42+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "bd80f06a9bb8070cc8fc344f17e1bc92ecf0b10f",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "bd80f06a9bb8070cc8fc344f17e1bc92ecf0b10f",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47528847666,
    "status": "dispatched",
@@ -55419,9 +55460,19 @@
    "title": "sbomit: 0.3.0 -> 0.3.1"
   },
   "597900": {
+   "examined": 1,
+   "failed_at": "2026-12-05T14:32:07+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "78a58e3870850e0b37c50411e45e63e4b19d320d",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "78a58e3870850e0b37c50411e45e63e4b19d320d",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47528648103,
    "status": "dispatched",
