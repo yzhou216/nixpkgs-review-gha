@@ -55358,9 +55358,6 @@
   "597886": {
    "examined": 1,
    "failed_at": "2026-12-05T14:37:48+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "c359b83af0a713417f9d37cb8b6b0c8db63594a4",
    "on_success": "nothing",
@@ -55412,9 +55409,6 @@
   "597897": {
    "examined": 1,
    "failed_at": "2026-12-05T14:30:42+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "bd80f06a9bb8070cc8fc344f17e1bc92ecf0b10f",
    "on_success": "nothing",
@@ -55452,9 +55446,6 @@
   "597900": {
    "examined": 1,
    "failed_at": "2026-12-05T14:32:07+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "78a58e3870850e0b37c50411e45e63e4b19d320d",
    "on_success": "nothing",
@@ -55718,17 +55709,47 @@
   },
   "597951": {
    "head": "3f5372d184eb60cf45eb87f470f58d929bec0d2b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47566915451,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T20:41:50+00:00",
    "title": "greenmask: 0.2.27 -> 0.3.0"
   },
   "597952": {
    "head": "b87b79f61e3e30a4b758d6ff485cebdbb1f031c9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47566551175,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T20:38:05+00:00",
    "title": "holos: 0.106.0 -> 0.107.0"
   },
   "597964": {
    "head": "608729cd121840fb68fc39c86f4dac0da01e9f4b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47566184809,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-05T20:34:20+00:00",
    "title": "python3Packages.cloudflare: 5.10.0 -> 5.11.0"
   },
   "597972": {
