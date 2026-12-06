@@ -55723,7 +55723,7 @@
    "title": "greenmask: 0.2.27 -> 0.3.0"
   },
   "597952": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "b87b79f61e3e30a4b758d6ff485cebdbb1f031c9",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55739,7 +55739,7 @@
    "title": "holos: 0.106.0 -> 0.107.0"
   },
   "597964": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "608729cd121840fb68fc39c86f4dac0da01e9f4b",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55755,7 +55755,7 @@
    "title": "python3Packages.cloudflare: 5.10.0 -> 5.11.0"
   },
   "597972": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "98f97f2b89970ad5ac7ca350f4c43c4c4a6f6639",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55771,7 +55771,7 @@
    "title": "biblatex-check: 1.0.2 -> 1.1.0"
   },
   "597973": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "83a96ef5f13464d04f36b094fe388b49cfa44322",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55787,7 +55787,7 @@
    "title": "cargo-update: 22.1.5 -> 22.1.6"
   },
   "597976": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "086c1e32b871e1a00938b3242cbf243d10fa73dc",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55817,7 +55817,7 @@
    "title": "gpu-viewer: 4.05 -> 4.10"
   },
   "597979": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "63a358578c58d798e2e20afe365a9546d5b41fec",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55833,7 +55833,7 @@
    "title": "librevenge: 0.0.6 -> 0.0.7"
   },
   "597985": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "494e486c34baf077fe87fdf0535b6ce11688decb",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55863,7 +55863,7 @@
    "title": "cobang: 2.11.1 -> 2.13.0"
   },
   "597995": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "8bf90eaa286c698c679b7224d84cd103108f901c",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -55879,7 +55879,7 @@
    "title": "oh-my-zsh: 2026-11-25 -> 2026-12-04"
   },
   "597999": {
-   "final": "cancelled after 4 hours",
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "5bdd3e1deecd6cd8fca5c0b2fa81dddb58309db7",
    "on_success": "nothing",
    "previous_run_id": null,

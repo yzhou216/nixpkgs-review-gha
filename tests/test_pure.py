@@ -56,5 +56,15 @@ d.dispatch(5, "nothing", ("x86_64-linux",), post_result=True)
 inputs = dict(a.split("=", 1) for a in sent[2][sent[2].index("-f") + 1 :: 2])
 assert inputs["post-result"] == "true" and inputs["post-result-on-failure"] == "true", inputs
 assert inputs["x86_64-linux"] == "true" and inputs["aarch64-linux"] == "false", inputs
+# waited_for_runner: a cutoff while a review job waits for a runner, or just got one, is no sign of a heavy build
+now = 1_800_000_000.0
+done = {"name": "review (x86_64-linux)", "status": "completed", "steps": [{"started_at": d.iso(now - 14000)}]}
+queued = {"name": "review (aarch64-darwin)", "status": "queued", "steps": []}
+late = {"name": "review (aarch64-darwin)", "status": "in_progress", "steps": [{"started_at": d.iso(now - 600)}]}
+building = {"name": "review (aarch64-darwin)", "status": "in_progress", "steps": [{"started_at": d.iso(now - 13000)}]}
+assert d.waited_for_runner([done, queued], now)
+assert d.waited_for_runner([done, late], now)
+assert not d.waited_for_runner([done, building], now)
+assert not d.waited_for_runner([{"name": "report", "status": "queued", "steps": []}], now)
 print("pure helpers ok")
 assert d.APPROVE is False, "the batch must not approve while approvals are off"

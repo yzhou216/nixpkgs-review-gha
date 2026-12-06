@@ -542,6 +542,26 @@ def dispatch(n, on_success="approve", systems=SYSTEMS, extra_args=None, post_res
     return None
 
 
+def waited_for_runner(jobs, now):
+    """Tell whether a review job of a run still going at the cutoff spent it waiting for a runner.
+
+    That is the case when an unfinished review job never got a runner, or got
+    one less than LONG_RUN seconds before now, too late to finish a build.
+    The cutoff then says nothing about the size of the build, so the review
+    must not count as heavy.
+    """
+    def build_start(job):
+        starts = [epoch(s["started_at"]) for s in job.get("steps") or [] if s.get("started_at")]
+        return min(starts, default=None)
+
+    return any(
+        j["name"].startswith("review")
+        and j["status"] != "completed"
+        and (build_start(j) is None or now - build_start(j) < LONG_RUN)
+        for j in jobs
+    )
+
+
 def failure_kind(run_id):
     """Classify why the latest attempt of a failed review run failed.
 
@@ -979,8 +999,17 @@ def run(start):
                         log(f"#{n} could not cancel run {r['id']}: {e}")
                         continue
                 cancelled.add(r["id"])
-                records[n]["final"] = f"cancelled after {MAX_RUNTIME // 3600} hours"
-                log(f"#{n} run {r['id']} cancelled after {MAX_RUNTIME // 3600} hours: {records[n]['title']}")
+                try:
+                    waited = waited_for_runner(api(f"repos/{REPO}/actions/runs/{r['id']}/jobs?per_page=50")["jobs"], now)
+                except (RuntimeError, LookupError):
+                    waited = False
+                # The "no runner," prefix makes the next round queue the review again
+                records[n]["final"] = (
+                    f"no runner, a review job waited for one until the {MAX_RUNTIME // 3600}-hour cutoff"
+                    if waited
+                    else f"cancelled after {MAX_RUNTIME // 3600} hours"
+                )
+                log(f"#{n} run {r['id']} {records[n]['final']}: {records[n]['title']}")
                 save()
         constrained = now - no_runner_at < CAPACITY_WINDOW
         reruns = [] if constrained else due_reruns(now)
