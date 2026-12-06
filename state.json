@@ -4549,7 +4549,17 @@
   },
   "548273": {
    "head": "9bcc5a11f82ae2b66183a1d12065e0b93f19ec3c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47683906480,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T18:13:29+00:00",
    "title": "python3Packages.python-gitlab: 8.5.0 -> 9.0.1"
   },
   "548627": {
@@ -57225,9 +57235,21 @@
    "title": "uefitool: A76 -> A77"
   },
   "598315": {
+   "examined": 1,
+   "failed_at": "2026-12-06T18:34:59+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "28476299943bb637a3e33af5b0ce377efabae2ca",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "28476299943bb637a3e33af5b0ce377efabae2ca",
+   "reported_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
    "requeued": true,
    "run_id": 47678636167,
    "status": "dispatched",
