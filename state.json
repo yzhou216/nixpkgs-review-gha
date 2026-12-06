@@ -55828,6 +55828,8 @@
    "title": "librevenge: 0.0.6 -> 0.0.7"
   },
   "597985": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "494e486c34baf077fe87fdf0535b6ce11688decb",
    "on_success": "nothing",
    "previous_run_id": 47558127912,
@@ -55872,9 +55874,19 @@
    "title": "oh-my-zsh: 2026-11-25 -> 2026-12-04"
   },
   "597999": {
+   "examined": 1,
+   "failed_at": "2026-12-06T06:00:04+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "5bdd3e1deecd6cd8fca5c0b2fa81dddb58309db7",
    "on_success": "nothing",
    "previous_run_id": 47557746986,
+   "reported_head": "5bdd3e1deecd6cd8fca5c0b2fa81dddb58309db7",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47614588737,
    "status": "dispatched",
