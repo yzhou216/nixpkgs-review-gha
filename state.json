@@ -55724,8 +55724,17 @@
   },
   "597952": {
    "head": "b87b79f61e3e30a4b758d6ff485cebdbb1f031c9",
+   "on_success": "nothing",
    "previous_run_id": 47566551175,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615780931,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T06:00:50+00:00",
    "title": "holos: 0.106.0 -> 0.107.0"
   },
   "597964": {
@@ -55746,20 +55755,47 @@
   },
   "597972": {
    "head": "98f97f2b89970ad5ac7ca350f4c43c4c4a6f6639",
+   "on_success": "nothing",
    "previous_run_id": 47560313601,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615625143,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:58:58+00:00",
    "title": "biblatex-check: 1.0.2 -> 1.1.0"
   },
   "597973": {
    "head": "83a96ef5f13464d04f36b094fe388b49cfa44322",
+   "on_success": "nothing",
    "previous_run_id": 47560251819,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615502191,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:57:17+00:00",
    "title": "cargo-update: 22.1.5 -> 22.1.6"
   },
   "597976": {
    "head": "086c1e32b871e1a00938b3242cbf243d10fa73dc",
+   "on_success": "nothing",
    "previous_run_id": 47559488132,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615374819,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:55:34+00:00",
    "title": "rmux: 0.10.0 -> 0.11.0"
   },
   "597977": {
@@ -55778,14 +55814,32 @@
   },
   "597979": {
    "head": "63a358578c58d798e2e20afe365a9546d5b41fec",
+   "on_success": "nothing",
    "previous_run_id": 47558485229,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615080348,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:51:41+00:00",
    "title": "librevenge: 0.0.6 -> 0.0.7"
   },
   "597985": {
    "head": "494e486c34baf077fe87fdf0535b6ce11688decb",
+   "on_success": "nothing",
    "previous_run_id": 47558127912,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47615030121,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:51:02+00:00",
    "title": "ocamlPackages.cascade: 1.2.1 -> 1.3.0"
   },
   "597987": {
@@ -55804,14 +55858,32 @@
   },
   "597995": {
    "head": "8bf90eaa286c698c679b7224d84cd103108f901c",
+   "on_success": "nothing",
    "previous_run_id": 47558063986,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47614724355,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:47:09+00:00",
    "title": "oh-my-zsh: 2026-11-25 -> 2026-12-04"
   },
   "597999": {
    "head": "5bdd3e1deecd6cd8fca5c0b2fa81dddb58309db7",
+   "on_success": "nothing",
    "previous_run_id": 47557746986,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47614588737,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:45:26+00:00",
    "title": "python3Packages.pyatmo: 9.9.1 -> 9.9.4"
   },
   "598005": {
@@ -56041,18 +56113,49 @@
    "title": "necesse-server: 1.4.0-27036130 -> 1.4.0-27112537"
   },
   "598071": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "7a01e2b19083ff2dfc51f5acfffdd24285e17182",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47614366253,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:42:34+00:00",
    "title": "python3Packages.citeproc-py: 0.12.3 -> 0.13.0"
   },
   "598083": {
    "head": "a5ef324609ceba816445038f19da08a3193215fa",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47614317506,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:41:58+00:00",
    "title": "lens: 2026.11.91422 -> 2026.11.261430"
   },
   "598085": {
    "head": "dc56524e6e31e4af72c866024aeaac081818e8e0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47614267701,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:41:18+00:00",
    "title": "grok-build: 1.0.92 -> 1.0.104"
   },
   "598086": {
@@ -56085,7 +56188,17 @@
   },
   "598115": {
    "head": "58cfb625438fce897485c856b27137914c72ed61",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47613969321,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:37:25+00:00",
    "title": "python3Packages.customtkinter: 5.2.2 -> 6.0.0"
   },
   "598127": {
@@ -56104,12 +56217,34 @@
   },
   "598131": {
    "head": "ea262fb7c9efbd9eaf13347b38a69a7a2257203a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47613582584,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:32:39+00:00",
    "title": "docfx: 2.81.0 -> 2.82.0"
   },
   "598133": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "6b98aa537d85d7332c3bfd0f5fd6ede04aa8310f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47613531199,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T05:32:00+00:00",
    "title": "tinyobjloader: 1.0.7 -> 2.0.1"
   },
   "598135": {
