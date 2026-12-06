@@ -57381,6 +57381,7 @@
    "title": "klipper: 0.14.0-unstable-2026-11-24 -> 0.14.0-unstable-2026-12-03"
   },
   "598351": {
+   "final": "cancelled after 4 hours",
    "head": "d897c284c42dcbeb80f744071eb54c04f684ddd5",
    "on_success": "nothing",
    "previous_run_id": null,
