@@ -57062,9 +57062,19 @@
    "title": "oh-my-posh: 33.4.1 -> 33.4.2"
   },
   "598273": {
+   "examined": 1,
+   "failed_at": "2026-12-06T18:40:03+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "24058a75475ebfbfe7d75ae6c5b6588be5186d6e",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "24058a75475ebfbfe7d75ae6c5b6588be5186d6e",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47681917774,
    "status": "dispatched",
