@@ -4548,9 +4548,19 @@
    "title": "python3Packages.envisage: 7.0.4-unstable-2026-07-07 -> 7.0.4"
   },
   "548273": {
+   "examined": 1,
+   "failed_at": "2026-12-06T19:51:28+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "9bcc5a11f82ae2b66183a1d12065e0b93f19ec3c",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "9bcc5a11f82ae2b66183a1d12065e0b93f19ec3c",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47683906480,
    "status": "dispatched",
