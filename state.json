@@ -56702,6 +56702,7 @@
    "title": "python3Packages.automate-home: 0.9.1-unstable-2026-11-15 -> 0.9.1"
   },
   "598224": {
+   "final": "cancelled after 4 hours",
    "head": "728bb2528ef5da7b5d3372fd3fc30d37511dd43e",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -56717,6 +56718,7 @@
    "title": "koboldcpp-vulkan: 1.125.1 -> 1.126.1"
   },
   "598225": {
+   "final": "cancelled after 4 hours",
    "head": "fd1b1196d4f2153e5265e2afa76390ed5a1af4a6",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -56747,6 +56749,7 @@
    "title": "yggdrasil-jumper: 0.4.2 -> 0.4.3"
   },
   "598228": {
+   "final": "cancelled after 4 hours",
    "head": "96ef962487352072c6d7eaa58947fd4a3eb48715",
    "on_success": "nothing",
    "previous_run_id": null,
