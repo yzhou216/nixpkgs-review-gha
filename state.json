@@ -56318,6 +56318,7 @@
    "title": "blowfish-tools: 3.2.0 -> 3.12.0"
   },
   "598149": {
+   "final": "cancelled after 4 hours",
    "head": "a9cee089ef12b87a885c0b5815cab8c9c2e0f5b3",
    "on_success": "nothing",
    "previous_run_id": null,
