@@ -55813,6 +55813,7 @@
    "title": "gpu-viewer: 4.05 -> 4.10"
   },
   "597979": {
+   "final": "cancelled after 4 hours",
    "head": "63a358578c58d798e2e20afe365a9546d5b41fec",
    "on_success": "nothing",
    "previous_run_id": 47558485229,
@@ -56199,6 +56200,7 @@
    "title": "whisp: 1.7.0 -> 1.8.0"
   },
   "598115": {
+   "final": "cancelled after 4 hours",
    "head": "58cfb625438fce897485c856b27137914c72ed61",
    "on_success": "nothing",
    "previous_run_id": null,
