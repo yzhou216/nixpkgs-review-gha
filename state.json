@@ -6431,8 +6431,17 @@
   },
   "558227": {
    "head": "ee6e239991bb5f6a478d23eb69b624f5e54bc2e4",
+   "on_success": "nothing",
    "previous_run_id": 41645252505,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47641395984,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-06T11:00:01+00:00",
    "title": "python3Packages.petsc4py: 3.25.5 -> 3.26.2"
   },
   "558286": {
@@ -56419,9 +56428,6 @@
   "598160": {
    "examined": 1,
    "failed_at": "2026-12-06T05:18:55+00:00",
-   "failed_systems": [
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "6c94af583031ec7310b200d338d979898958e8f3",
    "on_success": "nothing",
@@ -56518,9 +56524,6 @@
   "598167": {
    "examined": 1,
    "failed_at": "2026-12-06T05:20:46+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "a6e61a93de6a1d235d48b63a825360b3d41a4083",
    "on_success": "nothing",
