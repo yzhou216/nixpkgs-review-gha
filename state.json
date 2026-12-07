@@ -58158,12 +58158,32 @@
   },
   "598598": {
    "head": "0432209a58926bbff7e7376f9a86ffaf77661ff9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47842956456,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:31:41+00:00",
    "title": "clive: 0.12.17 -> 0.12.18"
   },
   "598601": {
    "head": "acc27110ff7aede752e26086e1edfe08b592477a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47842386944,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:28:52+00:00",
    "title": "pat: 1.0.1 -> 1.1.0"
   },
   "598602": {
@@ -58196,17 +58216,38 @@
   },
   "598611": {
    "head": "7493f65019ef631d32c1aa93c251dc353ce6c810",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47840702932,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:20:26+00:00",
    "title": "doujinshi-dl: 2.1.0 -> 2.2.0"
   },
   "598612": {
-   "head": "a352de4383aeeba244d5c660b22db3b28df50668",
-   "status": "requeue",
-   "title": "vicinae: 0.30.1 -> 0.31.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "vicinae: 0.30.1 -> 0.31.0",
+   "tries": 0
   },
   "598616": {
    "head": "b45fd6b227eccbd0dc50ee3161c3d07172a01e4a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47840143632,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:17:37+00:00",
    "title": "phpExtensions.event: 3.2.0 -> 4.0.2"
   },
   "598617": {
@@ -58225,7 +58266,17 @@
   },
   "598620": {
    "head": "d1829e75b08c521224859cd5e8dfe4a7ba041ec5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47839434671,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:14:05+00:00",
    "title": "cspell: 10.5.2 -> 10.7.0"
   },
   "598626": {
@@ -58259,9 +58310,19 @@
    "title": "pulumiPackages.pulumi-java: 1.40.4 -> 1.40.5"
   },
   "598640": {
+   "examined": 1,
+   "failed_at": "2026-12-07T14:31:20+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "bcd7a028dfdc2df8e4b42890b0b3b3d9e090e60e",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "bcd7a028dfdc2df8e4b42890b0b3b3d9e090e60e",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47821559152,
    "status": "dispatched",
@@ -58388,6 +58449,8 @@
    "title": "python3Packages.publicsuffixlist: 1.1.2.20261204 -> 1.1.2.20261206"
   },
   "598656": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "a5d05d7a867a32b7cf6748a70cf01c16192725f1",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -58424,6 +58487,7 @@
    "tries": 1
   },
   "598662": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "15befed7830e90aeb12677793cf6fbd254cb96ef",
    "on_success": "nothing",
    "previous_run_id": null,
