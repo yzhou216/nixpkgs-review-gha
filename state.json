@@ -58138,8 +58138,6 @@
    "previous_run_id": null,
    "requeued": true,
    "reran": "no runner",
-   "rerun": "no runner",
-   "rerun_after": "2026-12-07T20:22:02+00:00",
    "run_id": 47859077744,
    "status": "dispatched",
    "systems": [
@@ -58602,9 +58600,6 @@
   "598655": {
    "examined": 1,
    "failed_at": "2026-12-07T14:02:13+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "922dd79a37b16e9bc38a404f61e246f4bbc705ae",
    "on_success": "nothing",
