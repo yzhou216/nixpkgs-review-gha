@@ -58936,7 +58936,17 @@
   },
   "598894": {
    "head": "aab126d2aea208e62d6bd14cf4235a5099851118",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47944192307,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T23:25:18+00:00",
    "title": "strongswanNM: 6.1.0 -> 6.2.0"
   },
   "598895": {
@@ -59064,9 +59074,19 @@
    "title": "libretro.dolphin: 0-unstable-2026-11-25 -> 0-unstable-2026-12-03"
   },
   "598947": {
+   "examined": 1,
+   "failed_at": "2026-12-07T22:56:16+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "782d86e3d2929ab76bbb38ca41fdb4f3fb39f3f6",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "782d86e3d2929ab76bbb38ca41fdb4f3fb39f3f6",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47934862524,
    "status": "dispatched",
