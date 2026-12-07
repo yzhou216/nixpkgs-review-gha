@@ -57639,6 +57639,7 @@
    "title": "libretro.opera: 0-unstable-2026-11-17 -> 0-unstable-2026-11-30"
   },
   "598448": {
+   "final": "cancelled after 4 hours",
    "head": "b82aa1d35c462bfe00ebd90f4f78669e9b3bc82e",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -57705,6 +57706,7 @@
    "title": "ripwire: 0.7.0 -> 0.7.1"
   },
   "598470": {
+   "final": "cancelled after 4 hours",
    "head": "4b35f18197a9ce1003df8111da30fbf74423c22b",
    "on_success": "nothing",
    "previous_run_id": null,
