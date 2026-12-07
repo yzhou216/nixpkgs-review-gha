@@ -58230,7 +58230,17 @@
   },
   "598626": {
    "head": "912982d9584676e6c4eb3ebee1c63ce0ab55b00f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47837184423,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:02:29+00:00",
    "title": "python3Packages.nitypes: 1.1.0 -> 1.2.0.dev0"
   },
   "598632": {
@@ -58353,9 +58363,19 @@
    "title": "python3Packages.kagglehub: 1.0.2 -> 1.0.3"
   },
   "598655": {
+   "examined": 1,
+   "failed_at": "2026-12-07T14:02:13+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "922dd79a37b16e9bc38a404f61e246f4bbc705ae",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "922dd79a37b16e9bc38a404f61e246f4bbc705ae",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47803740415,
    "status": "dispatched",
