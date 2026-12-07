@@ -58138,8 +58138,8 @@
    "title": "jpegoptim: 1.5.6 -> 1.5.7"
   },
   "598591": {
-   "head": "c815dcc95dacfa04a9090d7b94cd909b405ba000",
-   "status": "requeue",
+   "reason": "not open",
+   "status": "skipped",
    "title": "kubernetes-helm: 4.3.2 -> 4.3.3",
    "tries": 1
   },
@@ -58246,10 +58246,14 @@
    "title": "kftray: 0.36.0 -> 0.37.0"
   },
   "598611": {
+   "examined": 1,
    "head": "7493f65019ef631d32c1aa93c251dc353ce6c810",
+   "no_runner_at": "2026-12-07T15:20:57+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T15:50:57+00:00",
    "run_id": 47840702932,
    "status": "dispatched",
    "systems": [
@@ -58296,10 +58300,14 @@
    "title": "ripplerx: 1.5.19 -> 1.5.20"
   },
   "598620": {
+   "examined": 1,
    "head": "d1829e75b08c521224859cd5e8dfe4a7ba041ec5",
+   "no_runner_at": "2026-12-07T15:20:07+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T15:50:07+00:00",
    "run_id": 47839434671,
    "status": "dispatched",
    "systems": [
