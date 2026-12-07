@@ -58134,8 +58134,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-07T16:50:35+00:00",
+   "reran": "no runner",
    "run_id": 47859077744,
    "status": "dispatched",
    "systems": [
@@ -58417,11 +58416,20 @@
    "title": "ripplerx: 1.5.19 -> 1.5.20"
   },
   "598620": {
-   "examined": 1,
+   "examined": 2,
+   "failed_at": "2026-12-07T16:27:41+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d1829e75b08c521224859cd5e8dfe4a7ba041ec5",
    "no_runner_at": "2026-12-07T15:20:07+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "d1829e75b08c521224859cd5e8dfe4a7ba041ec5",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "reran": "no runner",
    "run_id": 47839434671,
