@@ -2131,7 +2131,17 @@
   },
   "519666": {
    "head": "93428629b4e3cc28fa92ca992f05eb533b875f26",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47768010305,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T06:58:10+00:00",
    "title": "python3Packages.verilogae: 24.0.0mob-unstable-2026-08-01 -> 24.0.2mob-unstable-2026-12-02"
   },
   "520013": {
@@ -57460,13 +57470,24 @@
   },
   "598377": {
    "head": "d41e8c341aa34039251d5be0b6c8be701d9aad31",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47767652152,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T06:55:31+00:00",
    "title": "marmite: 0.4.2 -> 0.4.3"
   },
   "598378": {
-   "head": "a571edc534f110bf144988e9637f2b1fb7ec8c5b",
-   "status": "requeue",
-   "title": "werf: 3.12.2 -> 3.14.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "werf: 3.12.2 -> 3.14.0",
+   "tries": 0
   },
   "598382": {
    "reason": "not open",
@@ -57490,6 +57511,8 @@
    "title": "dbeaver-bin: 26.2.5.2 -> 26.3.0"
   },
   "598394": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "91aff227f75acae3073a014fb1ab1d2c870f78b7",
    "on_success": "nothing",
    "previous_run_id": null,
