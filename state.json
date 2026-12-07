@@ -58080,17 +58080,47 @@
   },
   "598564": {
    "head": "b6f1c42ec828a6977f76987b7f47c2f252f5db3d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47859077744,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T15:50:56+00:00",
    "title": "google-fonts: 0-unstable-2026-11-26 -> 0-unstable-2026-12-04"
   },
   "598569": {
    "head": "b30f89cb95d1686527b3f8df74c28d3377c6981a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47858930904,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T15:50:13+00:00",
    "title": "fishPlugins.exercism-cli-fish-wrapper: 0-unstable-2026-11-26 -> 0-unstable-2026-11-29"
   },
   "598571": {
    "head": "ca22b28e54122cb5c9563ec7c800333e34281263",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47858788496,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T15:49:31+00:00",
    "title": "atmos: 1.235.0 -> 1.235.1"
   },
   "598572": {
@@ -58109,18 +58139,39 @@
   },
   "598575": {
    "head": "e383d8f46c07cbac89b936d0c72aab3df09650bc",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47856031976,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T15:35:58+00:00",
    "title": "yo: 7.0.1 -> 8.1.0"
   },
   "598576": {
    "head": "d635634d92908cdc6f70b454aa304b7762ef29d9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47855043136,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T15:31:09+00:00",
    "title": "opendht: 4.4.1 -> 4.4.104"
   },
   "598580": {
-   "head": "87fd994f1c7ec9f173f4537d4d658a9feddb2049",
-   "status": "requeue",
-   "title": "git-credential-gopass: 1.17.5 -> 1.17.6"
+   "reason": "has a result for the current head",
+   "status": "skipped",
+   "title": "git-credential-gopass: 1.17.5 -> 1.17.6",
+   "tries": 0
   },
   "598588": {
    "head": "ee35729748284440d34c883d7aca30ce42d12967",
@@ -58144,6 +58195,8 @@
    "tries": 1
   },
   "598592": {
+   "examined": 1,
+   "final": "review (x86_64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "13c8256d97f029c7019a47bf98b14572e0587686",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -58203,10 +58256,14 @@
    "title": "clive: 0.12.17 -> 0.12.18"
   },
   "598601": {
+   "examined": 1,
    "head": "acc27110ff7aede752e26086e1edfe08b592477a",
+   "no_runner_at": "2026-12-07T15:25:07+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T15:55:07+00:00",
    "run_id": 47842386944,
    "status": "dispatched",
    "systems": [
@@ -58395,8 +58452,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-07T15:31:10+00:00",
+   "reran": "no runner",
    "run_id": 47814987098,
    "status": "dispatched",
    "systems": [
@@ -58455,13 +58511,12 @@
   },
   "598652": {
    "examined": 1,
+   "final": "closed before the re-run",
    "head": "526f62552c0101f3095aee84dd90bacdaab17893",
    "no_runner_at": "2026-12-07T14:55:41+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-07T15:25:41+00:00",
    "run_id": 47812241032,
    "status": "dispatched",
    "systems": [
