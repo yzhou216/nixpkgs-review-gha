@@ -4535,9 +4535,6 @@
   "548273": {
    "examined": 1,
    "failed_at": "2026-12-06T19:51:28+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "9bcc5a11f82ae2b66183a1d12065e0b93f19ec3c",
    "on_success": "nothing",
@@ -57061,9 +57058,6 @@
   "598273": {
    "examined": 1,
    "failed_at": "2026-12-06T18:40:03+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "24058a75475ebfbfe7d75ae6c5b6588be5186d6e",
    "on_success": "nothing",
@@ -57116,9 +57110,6 @@
   "598277": {
    "examined": 1,
    "failed_at": "2026-12-06T18:02:36+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "656687aa0141d72c215d6d7f42b0288a2aac3762",
    "on_success": "nothing",
@@ -57246,10 +57237,6 @@
   "598315": {
    "examined": 1,
    "failed_at": "2026-12-06T18:34:59+00:00",
-   "failed_systems": [
-    "aarch64-darwin",
-    "aarch64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "28476299943bb637a3e33af5b0ce377efabae2ca",
    "on_success": "nothing",
@@ -57508,7 +57495,16 @@
   },
   "598442": {
    "head": "ab1bf6b024548f033013f8c1383f899c99538dd8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732744779,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-07T02:01:12+00:00",
    "title": "libretro.opera: 0-unstable-2026-11-17 -> 0-unstable-2026-11-30"
   },
   "598448": {
@@ -57517,9 +57513,10 @@
    "title": "stable-diffusion-cpp: 1141-e637c7b -> 1203-da1c031"
   },
   "598449": {
-   "head": "8eb21ca8ffa27b3f9a42de945b0651b1bcd390ec",
-   "status": "requeue",
-   "title": "starlark: 0-unstable-2026-10-21 -> 0-unstable-2026-12-04"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "starlark: 0-unstable-2026-10-21 -> 0-unstable-2026-12-04",
+   "tries": 0
   },
   "598463": {
    "head": "46ed73c90455bbc47a4b9999d4af9ec47a66d265",
@@ -57528,7 +57525,16 @@
   },
   "598467": {
    "head": "e540890da04ad57cd58faca077fc135bf42eb8ac",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732545566,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-07T01:59:30+00:00",
    "title": "linuxPackages.rtl88x2bu: 0-unstable-2026-10-27 -> 0-unstable-2026-12-04"
   },
   "598469": {
@@ -57578,67 +57584,183 @@
   },
   "598491": {
    "head": "385aa0088d04344b647397545232248f56903e92",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732604486,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T02:00:05+00:00",
    "title": "sdl_gamecontrollerdb: 0-unstable-2026-11-26 -> 0-unstable-2026-12-03"
   },
   "598492": {
    "head": "b26fab51dac2c0a0e53efba12e605578593b44d1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732352255,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:57:32+00:00",
    "title": "npm-groovy-lint: 19.0.1 -> 19.0.2"
   },
   "598495": {
    "head": "1bbdb826d1690d8d6501372d2c5018d53685bee6",
    "status": "requeue",
-   "title": "mirrord: 3.292.0 -> 3.294.0"
+   "title": "mirrord: 3.292.0 -> 3.294.0",
+   "tries": 1
   },
   "598504": {
    "head": "3f4684a9f8915d50015a18942f0a0dee54d0a6d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732220482,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-07T01:56:15+00:00",
    "title": "dwproton-bin: dwproton-11.0-17 -> dwproton-11.0-18"
   },
   "598507": {
    "head": "93257134a07985a6d347102c8c42a49e8a55949f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732151018,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:55:35+00:00",
    "title": "python3Packages.django-vcache: 3.2.0 -> 3.3.0"
   },
   "598512": {
    "head": "7f3e0bb5903a15e66af3f50b74d8621cb6680de0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47732056247,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:54:44+00:00",
    "title": "qgis-ltr: 3.44.15 -> 3.44.16"
   },
   "598515": {
    "head": "a5f6a8c912f2e28987595e206800d60883912033",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731986377,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:54:05+00:00",
    "title": "autoprefixer: 10.7.0 -> 10.7.1"
   },
   "598524": {
    "head": "2a885d11346805049d51100cc50a857b95c8daf1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731914166,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:53:23+00:00",
    "title": "air: 1.67.4 -> 1.67.5"
   },
   "598532": {
    "head": "2ff5451f61bf7d4bb0a70267d990df6a30616e19",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731847642,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:52:44+00:00",
    "title": "cargo-tally: 1.0.82 -> 1.0.83"
   },
   "598537": {
    "head": "a8b06330d72238c296b8da518cd49a7d95d2ec19",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731783861,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:52:07+00:00",
    "title": "lbdb: 0.57 -> 0.58"
   },
   "598538": {
    "head": "2bf509847175cbddfab80ff585c2f2982cd94229",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731722342,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-07T01:51:32+00:00",
    "title": "deadbeef: 1.10.3 -> 1.10.4"
   },
   "598539": {
    "head": "05014ac021ad8a9c359f594b6a92ed51face9459",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731649982,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T01:50:50+00:00",
    "title": "ecpdap: 0.3.0 -> 0.4.0"
   },
   "598540": {
    "head": "c81809243600f5c26891f3c6f855e9791857c810",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47731578541,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-07T01:50:11+00:00",
    "title": "framework-tool-tui: 0.8.6 -> 0.9.0"
   }
  }
