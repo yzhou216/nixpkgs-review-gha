@@ -57469,9 +57469,19 @@
    "title": "surge-downloader: 0.13.0 -> 0.13.1"
   },
   "598377": {
+   "examined": 1,
+   "failed_at": "2026-12-07T07:23:37+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d41e8c341aa34039251d5be0b6c8be701d9aad31",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "d41e8c341aa34039251d5be0b6c8be701d9aad31",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47767652152,
    "status": "dispatched",
