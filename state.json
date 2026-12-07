@@ -58916,22 +58916,62 @@
   },
   "598875": {
    "head": "156ed52dfffdccd204c5e4b656ea048184a50eef",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47949024735,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T23:55:47+00:00",
    "title": "ersatztv: 26.14.0 -> 26.15.0"
   },
   "598876": {
    "head": "d7cfde3cb23013c073ef265c6f46dc6802bb058c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47948092487,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T23:49:48+00:00",
    "title": "linecast: 2.9.2 -> 2.14.1"
   },
   "598892": {
    "head": "5a7ecfccd88abd280515737e7a2145138b0c841d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47946488060,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T23:39:33+00:00",
    "title": "strongswanTPM: 6.1.0 -> 6.2.0"
   },
   "598893": {
    "head": "1cdbf8cbbccadbc7eb46ca629a3298cad44ca443",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47945691807,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T23:34:37+00:00",
    "title": "strongswanTNC: 6.1.0 -> 6.2.0"
   },
   "598894": {
