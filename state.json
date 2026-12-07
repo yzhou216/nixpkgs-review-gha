@@ -58253,17 +58253,47 @@
   },
   "598644": {
    "head": "f3199def335cf11adbb930a305ece7339d10ba77",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47814987098,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T11:56:18+00:00",
    "title": "john: 1.9.0-Jumbo-1-unstable-2026-11-04 -> 1.9.0-Jumbo-1-unstable-2026-12-02"
   },
   "598647": {
    "head": "375ba8dde3fea2cbf81d2519af76f04192212680",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47812469773,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T11:40:47+00:00",
    "title": "enc: 1.1.5 -> 1.2.0"
   },
   "598648": {
    "head": "712b401ce92cb2f6a0ffccbe970f1c49959d41d9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47812347543,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T11:40:05+00:00",
    "title": "python3Packages.yolink-api: 0.6.6 -> 0.7.2"
   },
   "598651": {
@@ -58282,7 +58312,17 @@
   },
   "598652": {
    "head": "526f62552c0101f3095aee84dd90bacdaab17893",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47812241032,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T11:39:24+00:00",
    "title": "python3Packages.kagglehub: 1.0.2 -> 1.0.3"
   },
   "598655": {
