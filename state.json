@@ -57508,7 +57508,17 @@
   },
   "598429": {
    "head": "ce8a0d1dde21fd417d1993561e59c4a850e2feff",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47760486083,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T06:00:49+00:00",
    "title": "python3Packages.serializable: 1.8.3 -> 1.8.4"
   },
   "598442": {
@@ -57562,6 +57572,7 @@
    "title": "v2ray-domain-list-community: 20261202041647 -> 20261205032744"
   },
   "598467": {
+   "final": "cancelled after 4 hours",
    "head": "e540890da04ad57cd58faca077fc135bf42eb8ac",
    "on_success": "nothing",
    "previous_run_id": null,
