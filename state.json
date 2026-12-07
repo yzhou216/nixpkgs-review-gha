@@ -51723,9 +51723,6 @@
   "596729": {
    "examined": 1,
    "failed_at": "2026-12-06T20:45:53+00:00",
-   "failed_systems": [
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "a31e847c0025688104a7051a7d3f0ce3727060c3",
    "on_success": "nothing",
