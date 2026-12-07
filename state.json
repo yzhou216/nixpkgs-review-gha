@@ -58124,17 +58124,38 @@
   },
   "598588": {
    "head": "ee35729748284440d34c883d7aca30ce42d12967",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47848172127,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:57:56+00:00",
    "title": "jpegoptim: 1.5.6 -> 1.5.7"
   },
   "598591": {
    "head": "c815dcc95dacfa04a9090d7b94cd909b405ba000",
    "status": "requeue",
-   "title": "kubernetes-helm: 4.3.2 -> 4.3.3"
+   "title": "kubernetes-helm: 4.3.2 -> 4.3.3",
+   "tries": 1
   },
   "598592": {
    "head": "13c8256d97f029c7019a47bf98b14572e0587686",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47846625617,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:50:10+00:00",
    "title": "python3Packages.attn-gym: 0.0.20 -> 0.0.21"
   },
   "598594": {
@@ -58153,7 +58174,17 @@
   },
   "598596": {
    "head": "5ebf71cde5c6bfa1591b02227d86474bfb8d1bd7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47844837719,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-07T14:41:11+00:00",
    "title": "alistral: 0.6.10 -> 0.7.0"
   },
   "598598": {
@@ -58350,10 +58381,14 @@
    "title": "obelisk: 0.8.1 -> 0.9.1"
   },
   "598644": {
+   "examined": 1,
    "head": "f3199def335cf11adbb930a305ece7339d10ba77",
+   "no_runner_at": "2026-12-07T15:01:10+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T15:31:10+00:00",
    "run_id": 47814987098,
    "status": "dispatched",
    "systems": [
@@ -58380,6 +58415,8 @@
    "title": "enc: 1.1.5 -> 1.2.0"
   },
   "598648": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "712b401ce92cb2f6a0ffccbe970f1c49959d41d9",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -58409,10 +58446,14 @@
    "title": "noctalia-greeter: 1.7.1 -> 1.7.2"
   },
   "598652": {
+   "examined": 1,
    "head": "526f62552c0101f3095aee84dd90bacdaab17893",
+   "no_runner_at": "2026-12-07T14:55:41+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T15:25:41+00:00",
    "run_id": 47812241032,
    "status": "dispatched",
    "systems": [
@@ -58466,6 +58507,7 @@
    "title": "python3Packages.ase: 3.29.0 -> 3.30.0"
   },
   "598657": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "f049175ca75011ff901e067eb3454905ae473e3f",
    "on_success": "nothing",
    "previous_run_id": null,
