@@ -57477,7 +57477,16 @@
   },
   "598413": {
    "head": "50f33dfb4730a162c7415c5bd7a1e74a451114be",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47739539226,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-07T03:01:55+00:00",
    "title": "fcitx5-m17n: 5.1.8 -> 5.1.9"
   },
   "598428": {
@@ -57610,8 +57619,8 @@
    "title": "npm-groovy-lint: 19.0.1 -> 19.0.2"
   },
   "598495": {
-   "head": "1bbdb826d1690d8d6501372d2c5018d53685bee6",
-   "status": "requeue",
+   "reason": "not open",
+   "status": "skipped",
    "title": "mirrord: 3.292.0 -> 3.294.0",
    "tries": 1
   },
