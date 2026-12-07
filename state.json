@@ -58128,13 +58128,15 @@
    "title": "python3Packages.bump-my-version: 1.8.4 -> 1.8.7"
   },
   "598564": {
-   "examined": 1,
+   "examined": 2,
    "head": "b6f1c42ec828a6977f76987b7f47c2f252f5db3d",
-   "no_runner_at": "2026-12-07T16:20:35+00:00",
+   "no_runner_at": "2026-12-07T17:06:50+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
    "reran": "no runner",
+   "rerun": "no runner",
+   "rerun_after": "2026-12-07T18:06:50+00:00",
    "run_id": 47859077744,
    "status": "dispatched",
    "systems": [
