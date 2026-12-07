@@ -57810,6 +57810,7 @@
    "title": "matcha: 1.5.0 -> 1.7.0"
   },
   "598490": {
+   "final": "cancelled after 4 hours",
    "head": "39bc4e222ea25da651d748c1dd64b1e551896b19",
    "on_success": "nothing",
    "previous_run_id": null,
