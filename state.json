@@ -43507,8 +43507,17 @@
   },
   "594266": {
    "head": "ea8008c25a7ee5e6fbb899e989f3e5c3f9888604",
+   "on_success": "nothing",
    "previous_run_id": 46077482113,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 47957888726,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:54:00+00:00",
    "title": "python3Packages.google-cloud-logging: 3.17.0 -> 3.17.2"
   },
   "594267": {
@@ -58239,10 +58248,10 @@
    "tries": 1
   },
   "598592": {
-   "head": "5b6a9a92bcfc15a81d7cbde1aa6fcc4c2e45c92c",
-   "previous_run_id": 47846625617,
-   "status": "requeue",
-   "title": "python3Packages.attn-gym: 0.0.20 -> 0.0.21"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.attn-gym: 0.0.20 -> 0.0.21",
+   "tries": 0
   },
   "598594": {
    "head": "13aec1de11980352910d66190e9ae4b929a4fc53",
@@ -58785,7 +58794,17 @@
   },
   "598701": {
    "head": "69adb3fd26f41f6d8f3f9a97fb563b6d3b3a6cbd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47956984840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:47:57+00:00",
    "title": "python3Packages.weaviate-client: 4.24.1 -> 4.25.1"
   },
   "598732": {
@@ -58831,22 +58850,62 @@
   },
   "598750": {
    "head": "e300ed912126666107045be80f42ae2afb9d680c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47956076294,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:41:59+00:00",
    "title": "goaccess: 1.12 -> 1.13"
   },
   "598752": {
    "head": "d472aef013b38d0ca3a8f2279761d01da4f7cfcb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47955813135,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:40:15+00:00",
    "title": "python3Packages.phart: 2.1.0 -> 2.3.1"
   },
   "598774": {
    "head": "88435ccbfc21238627b45ffa1fc76e9269cd0c22",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47954919554,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:34:16+00:00",
    "title": "grafana-loki: 3.7.10 -> 3.7.11"
   },
   "598779": {
    "head": "a4e7867faf5c30672be1c7dd9bb4eeabb291e38a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47954656298,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T00:32:32+00:00",
    "title": "reticulum-group-chat: 1.19.1 -> 1.20.0"
   },
   "598785": {
@@ -58973,9 +59032,19 @@
    "title": "hayabusa-sec: 4.5.0 -> 4.5.1"
   },
   "598855": {
+   "examined": 1,
+   "failed_at": "2026-12-08T00:47:49+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "5e03e3a6704f1e05a4cc73663f89bf2b2c5656bb",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "5e03e3a6704f1e05a4cc73663f89bf2b2c5656bb",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47950315714,
    "status": "dispatched",
