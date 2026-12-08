@@ -60379,7 +60379,17 @@
   },
   "599514": {
    "head": "e18b9d41576c23812299d75fc2fed8aa366f271d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48167760146,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T21:39:58+00:00",
    "title": "jactionlint: 2.7.0 -> 2.7.1"
   },
   "599516": {
@@ -60389,7 +60399,17 @@
   },
   "599520": {
    "head": "321c6d318bb86f23fe2a8bbead5c164a31519b39",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48167015939,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T21:35:56+00:00",
    "title": "terraform-providers.splunk-terraform_signalfx: 9.36.0 -> 9.37.0"
   },
   "599525": {
