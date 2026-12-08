@@ -59447,9 +59447,6 @@
   "598991": {
    "examined": 1,
    "failed_at": "2026-12-08T06:39:15+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "c9fbe43d603b000bd0f6251c7d4d7f7cbbde4b05",
    "on_success": "nothing",
@@ -59472,9 +59469,6 @@
   "598992": {
    "examined": 1,
    "failed_at": "2026-12-08T06:21:32+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "97e7d54d56ef4c219cfa93dd6425101be00a3953",
    "on_success": "nothing",
@@ -59511,9 +59505,6 @@
   "598997": {
    "examined": 1,
    "failed_at": "2026-12-08T06:18:27+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "d4441fcd1926dbe5b2e26a52c127f29cfa4cf381",
    "on_success": "nothing",
