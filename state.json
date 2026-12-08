@@ -59037,9 +59037,6 @@
   "598855": {
    "examined": 1,
    "failed_at": "2026-12-08T00:47:49+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "5e03e3a6704f1e05a4cc73663f89bf2b2c5656bb",
    "on_success": "nothing",
@@ -59446,9 +59443,19 @@
    "title": "augustus-go: 0.14.57 -> 0.14.68"
   },
   "598991": {
+   "examined": 1,
+   "failed_at": "2026-12-08T06:39:15+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "c9fbe43d603b000bd0f6251c7d4d7f7cbbde4b05",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "c9fbe43d603b000bd0f6251c7d4d7f7cbbde4b05",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47999952195,
    "status": "dispatched",
@@ -59461,9 +59468,19 @@
    "title": "python3Packages.mhcgnomes: 3.103.2 -> 3.103.4"
   },
   "598992": {
+   "examined": 1,
+   "failed_at": "2026-12-08T06:21:32+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "97e7d54d56ef4c219cfa93dd6425101be00a3953",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "97e7d54d56ef4c219cfa93dd6425101be00a3953",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47999267622,
    "status": "dispatched",
