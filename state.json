@@ -59077,9 +59077,6 @@
   "598870": {
    "examined": 1,
    "failed_at": "2026-12-08T00:14:08+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "e7111e47a5a62cbc4e6dbeb1d7212f53cedaf87c",
    "on_success": "nothing",
@@ -59376,12 +59373,32 @@
   },
   "598977": {
    "head": "ac6f2dc18ed3d82e93dbf402029e1b3b780d2230",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48000811474,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:16:03+00:00",
    "title": "python3Packages.renderers: 0.2.0 -> 0.3.0"
   },
   "598980": {
    "head": "9e2ca12b3133267fe862a4fbb8723baf240c6efd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48000710813,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:15:22+00:00",
    "title": "resterm: 1.18.2 -> 1.18.3"
   },
   "598981": {
@@ -59400,22 +59417,62 @@
   },
   "598983": {
    "head": "f7bea4cdaed6a8bc74d810a11e15559d7413d901",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48000157665,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:11:22+00:00",
    "title": "kimai: 2.73.0 -> 2.74.0"
   },
   "598988": {
    "head": "edeaa144b64116e3e20fc0b1fdc9f4f693df6576",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48000053976,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:10:38+00:00",
    "title": "augustus-go: 0.14.57 -> 0.14.68"
   },
   "598991": {
    "head": "c9fbe43d603b000bd0f6251c7d4d7f7cbbde4b05",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47999952195,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:09:56+00:00",
    "title": "python3Packages.mhcgnomes: 3.103.2 -> 3.103.4"
   },
   "598992": {
    "head": "97e7d54d56ef4c219cfa93dd6425101be00a3953",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47999267622,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:04:55+00:00",
    "title": "humanbound: 2.15.0 -> 2.16.0"
   },
   "598995": {
@@ -59433,13 +59490,43 @@
    "title": "python3Packages.e3dc-ess-modbus: 0.2.0 -> 0.3.0"
   },
   "598997": {
+   "examined": 1,
+   "failed_at": "2026-12-08T06:18:27+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d4441fcd1926dbe5b2e26a52c127f29cfa4cf381",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "d4441fcd1926dbe5b2e26a52c127f29cfa4cf381",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 47998733686,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T06:00:56+00:00",
    "title": "python3Packages.humanbound-firewall: 0.3.5 -> 0.4.1"
   },
   "598999": {
    "head": "b5303c9740a0d9d04fe0a33dedcfdf99b9191a8b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 47998473629,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T05:59:01+00:00",
    "title": "prime-server: 0.13.1 -> 0.13.2"
   },
   "599001": {
@@ -59547,9 +59634,19 @@
    "title": "juju: 4.0.16 -> 4.0.17"
   },
   "599028": {
+   "examined": 1,
+   "failed_at": "2026-12-08T05:51:53+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "2d7560844d52b906ba6fcef8939bdaf5a4d7bfa1",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "2d7560844d52b906ba6fcef8939bdaf5a4d7bfa1",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 47995609547,
    "status": "dispatched",
