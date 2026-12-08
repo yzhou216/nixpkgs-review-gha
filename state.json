@@ -58909,6 +58909,7 @@
    "title": "reticulum-group-chat: 1.19.1 -> 1.20.0"
   },
   "598785": {
+   "final": "cancelled after 4 hours",
    "head": "3110504b49adeaf7147fb24e4de24dce20c4b4b1",
    "on_success": "nothing",
    "previous_run_id": null,
