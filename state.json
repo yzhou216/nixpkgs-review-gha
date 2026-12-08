@@ -60302,17 +60302,47 @@
   },
   "599483": {
    "head": "c326f75fa42d556d0b31813c26a1f955e295f1d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48188938853,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:40:33+00:00",
    "title": "python3Packages.perplexityai: 0.50.0 -> 0.51.0"
   },
   "599488": {
    "head": "cc7fd4f04718ce5146e57d1c7e780cf2808c9a7a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48188821059,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:39:49+00:00",
    "title": "comrak: 1.2.0 -> 1.3.0"
   },
   "599491": {
    "head": "f6083271374bf4a6879f9fd450d4a31c0a4c4844",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48188713222,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:39:07+00:00",
    "title": "python3Packages.sphinxcontrib-spelling: 8.0.2 -> 8.0.3"
   },
   "599493": {
