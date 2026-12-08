@@ -59858,6 +59858,7 @@
    "title": "qwen-code: 0.28.7 -> 0.29.6"
   },
   "599069": {
+   "final": "cancelled after 4 hours",
    "head": "bfcf39907557d350cfd7d92005212583fb725916",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -59873,6 +59874,7 @@
    "title": "sparkle: 1.26.10 -> 1.26.11"
   },
   "599071": {
+   "final": "cancelled after 4 hours",
    "head": "59c97a6f9f0ad39b9f6cb97c97ac8be3449a2c35",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -59948,6 +59950,7 @@
    "title": "tlaplus: 1.7.4 -> 1.8.0"
   },
   "599077": {
+   "final": "cancelled after 4 hours",
    "head": "63f649d375337d0f19d67f49a495d7ebe16126fd",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60037,6 +60040,7 @@
    "title": "groovy: 6.0.0 -> 6.0.1"
   },
   "599118": {
+   "final": "cancelled after 4 hours",
    "head": "d38eb419ced1005125d8e511f764e404c17d7904",
    "on_success": "nothing",
    "previous_run_id": null,
