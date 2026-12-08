@@ -43506,6 +43506,7 @@
    "title": "tparse: 0.18.0 -> 0.20.0"
   },
   "594266": {
+   "final": "cancelled after 4 hours",
    "head": "ea8008c25a7ee5e6fbb899e989f3e5c3f9888604",
    "on_success": "nothing",
    "previous_run_id": 46077482113,
@@ -59302,9 +59303,6 @@
   "598947": {
    "examined": 1,
    "failed_at": "2026-12-07T22:56:16+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "782d86e3d2929ab76bbb38ca41fdb4f3fb39f3f6",
    "on_success": "nothing",
