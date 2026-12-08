@@ -59216,6 +59216,7 @@
    "title": "rpcs3: 0.0.43-unstable-2026-11-25 -> 0.0.44-unstable-2026-12-07"
   },
   "598912": {
+   "final": "cancelled after 4 hours",
    "head": "df52064fed3bf61e2ba44e64b58898fbddfdce38",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -59267,6 +59268,7 @@
    "title": "tandoor-recipes: 2.7.8 -> 2.7.9"
   },
   "598940": {
+   "final": "cancelled after 4 hours",
    "head": "fc0bdfe02a4424d6fc9f6b606b2c1ff5f5664d00",
    "on_success": "nothing",
    "previous_run_id": null,
