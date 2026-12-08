@@ -60345,7 +60345,17 @@
   },
   "599495": {
    "head": "bf9b89871f9a20028a8fefe9ec62e56a3c8d5728",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48183630178,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:08:08+00:00",
    "title": "libretro-shaders-slang: 0-unstable-2026-11-29 -> 0-unstable-2026-12-04"
   },
   "599496": {
