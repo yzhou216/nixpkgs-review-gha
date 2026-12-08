@@ -309,10 +309,9 @@
    "title": "python3Packages.snowflake-sqlalchemy: 1.8.2 -> 1.10.2"
   },
   "470175": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.azure-cosmos: 4.14.5 -> 4.17.1",
-   "tries": 0
+   "head": "4cc1011d367cfe71fe6f4ea1d1b22aa50e589a42",
+   "status": "requeue",
+   "title": "python3Packages.azure-cosmos: 4.14.5 -> 4.17.1"
   },
   "471482": {
    "darwin": true,
@@ -424,10 +423,9 @@
    "title": "python3Packages.optree: 0.18.0 -> 0.19.1"
   },
   "478279": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.consolekit: 1.12.0 -> 2.0.0",
-   "tries": 0
+   "head": "3f7f1223ecebe82db1af11b4e80180e02578a720",
+   "status": "requeue",
+   "title": "python3Packages.consolekit: 1.12.0 -> 2.0.0"
   },
   "479213": {
    "darwin": true,
@@ -440,10 +438,9 @@
    "title": "python3Packages.azure-storage-file-share: 12.26.0 -> 12.27.0"
   },
   "479376": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.python-constraint: 2.5.0 -> 2.6.0",
-   "tries": 0
+   "head": "eae028afc002824d7cc2c74d2940971052bb6cda",
+   "status": "requeue",
+   "title": "python3Packages.python-constraint: 2.5.0 -> 2.6.0"
   },
   "481955": {
    "darwin": true,
@@ -607,10 +604,9 @@
    "title": "python3Packages.azure-mgmt-resource: 24.0.0 -> 26.0.0"
   },
   "490292": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "kdePackages.qcoro: 0.12.0 -> 0.13.0",
-   "tries": 0
+   "head": "058b11bdd900cb6bedbf0194e117c61599ebfcae",
+   "status": "requeue",
+   "title": "kdePackages.qcoro: 0.12.0 -> 0.13.0"
   },
   "490384": {
    "darwin": true,
@@ -624,10 +620,9 @@
    "title": "python3Packages.face: 24.0.0 -> 26.0.0"
   },
   "491035": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "qt6Packages.qcoro: 0.12.0 -> 0.13.0",
-   "tries": 0
+   "head": "d5542bb7a516353bf4ba97b3b1f924b9751b27ea",
+   "status": "requeue",
+   "title": "qt6Packages.qcoro: 0.12.0 -> 0.13.0"
   },
   "491308": {
    "darwin": true,
@@ -878,10 +873,9 @@
    "title": "python3Packages.airportsdata: 20260803 -> 20261103"
   },
   "496340": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.pvlib: 0.14.0 -> 0.16.1",
-   "tries": 0
+   "head": "5bd41a359d333c363097db992e2e00107a01b228",
+   "status": "requeue",
+   "title": "python3Packages.pvlib: 0.14.0 -> 0.16.1"
   },
   "496500": {
    "darwin": true,
@@ -904,10 +898,9 @@
    "title": "python3Packages.scikit-rf: 1.9.0 -> 2.1.0"
   },
   "497108": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.dramatiq: 2.1.0 -> 2.2.1",
-   "tries": 0
+   "head": "4defee5e0caeb0e7fafd356a3c3c564400da03b5",
+   "status": "requeue",
+   "title": "python3Packages.dramatiq: 2.1.0 -> 2.2.1"
   },
   "497218": {
    "darwin": true,
@@ -1013,10 +1006,9 @@
    "title": "python3Packages.snakemake-interface-report-plugins: 1.3.0 -> 2.0.1"
   },
   "499665": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "libsForQt5.kdsoap: 2.2.0 -> 2.3.0",
-   "tries": 0
+   "head": "8ac48a085adcef489b236860e5d07e3115f09caf",
+   "status": "requeue",
+   "title": "libsForQt5.kdsoap: 2.2.0 -> 2.3.0"
   },
   "500074": {
    "darwin": true,
@@ -1357,10 +1349,9 @@
    "title": "python3Packages.python-hcl2: 7.3.1 -> 8.1.4"
   },
   "508027": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "weechatScripts.weechat-notify-send: 0.10 -> 0.11",
-   "tries": 0
+   "head": "1fb336df8e29a31b9a3e6860c76b8106081f93bf",
+   "status": "requeue",
+   "title": "weechatScripts.weechat-notify-send: 0.10 -> 0.11"
   },
   "508263": {
    "darwin": true,
@@ -1974,10 +1965,9 @@
    "title": "gpac-unstable: 26.07.0-unstable-2026-08-04 -> 26.07.0-unstable-2026-11-06"
   },
   "518174": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "ocamlPackages.unisim_archisec: 0.0.13 -> 0.0.14",
-   "tries": 0
+   "head": "e5b90cffe9215e8cf63f4e03030d04c5e0af7f93",
+   "status": "requeue",
+   "title": "ocamlPackages.unisim_archisec: 0.0.13 -> 0.0.14"
   },
   "518224": {
    "darwin": true,
@@ -2572,16 +2562,14 @@
    "title": "python3Packages.pydal: 20260313.1 -> 20260520.0"
   },
   "524597": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "libsForQt5.quazip: 1.5 -> 1.7.2",
-   "tries": 0
+   "head": "8b1665c5bbd4f8669d1e7ece84f68e9f9d7e04f8",
+   "status": "requeue",
+   "title": "libsForQt5.quazip: 1.5 -> 1.7.2"
   },
   "524598": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "kdePackages.quazip: 1.5 -> 1.7.2",
-   "tries": 0
+   "head": "653cb417b1a81395caa026f3a51f5977acf5900d",
+   "status": "requeue",
+   "title": "kdePackages.quazip: 1.5 -> 1.7.2"
   },
   "525005": {
    "darwin": true,
@@ -2592,10 +2580,9 @@
    "title": "graalvmPackages.graaljs: 25.2.4 -> 25.4.4.1.1"
   },
   "525095": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "qt6Packages.quazip: 1.5 -> 1.7.0",
-   "tries": 0
+   "head": "c6ca5040f4a272d1bf15102746435a883fe396f3",
+   "status": "requeue",
+   "title": "qt6Packages.quazip: 1.5 -> 1.7.0"
   },
   "525556": {
    "darwin": false,
@@ -2614,10 +2601,9 @@
    "title": "nvidia-modprobe: 595.71.05 -> 615.71.09"
   },
   "525654": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.cfn-flip: 1.3.0 -> dist/cfn_flip-1.3.0.tar.gz",
-   "tries": 0
+   "head": "2ca6a8c6fbf15acbdd99dec3e30422fe6864ff58",
+   "status": "requeue",
+   "title": "python3Packages.cfn-flip: 1.3.0 -> dist/cfn_flip-1.3.0.tar.gz"
   },
   "525788": {
    "darwin": true,
@@ -2819,10 +2805,9 @@
    "title": "highscore-stella: 0-unstable-2026-06-01 -> 0-unstable-2026-06-27"
   },
   "530256": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "octavePackages.doctest: 0.8.1 -> 0.8.2",
-   "tries": 0
+   "head": "677f5afa2a8e8c77b697d6f77006a94ae75da2b8",
+   "status": "requeue",
+   "title": "octavePackages.doctest: 0.8.1 -> 0.8.2"
   },
   "530383": {
    "darwin": true,
@@ -3158,10 +3143,9 @@
    "title": "kaniko: 1.25.15 -> 1.25.20"
   },
   "535100": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.translate-toolkit: 3.19.11 -> 3.20.0",
-   "tries": 0
+   "head": "2248a08a4cc3889e043ae761598a33521bf9cb21",
+   "status": "requeue",
+   "title": "python3Packages.translate-toolkit: 3.19.11 -> 3.20.0"
   },
   "535116": {
    "darwin": false,
@@ -3540,10 +3524,9 @@
    "title": "python3Packages.bracex: 3.0.1 -> 3.2.1"
   },
   "538895": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.micawber: 0.6.2 -> 0.8.0",
-   "tries": 0
+   "head": "a6037f14ab479f7ebc444581956cd0995a968a1c",
+   "status": "requeue",
+   "title": "python3Packages.micawber: 0.6.2 -> 0.8.0"
   },
   "538920": {
    "darwin": true,
@@ -3794,10 +3777,9 @@
    "tries": 0
   },
   "540785": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.editdistpy: 0.1.6 -> 0.2.0",
-   "tries": 0
+   "head": "bcc3e1df00c18dcace21eae316e3be5aaa00de69",
+   "status": "requeue",
+   "title": "python3Packages.editdistpy: 0.1.6 -> 0.2.0"
   },
   "540937": {
    "reason": "not open",
@@ -3938,10 +3920,9 @@
    "title": "kubernetes-metrics-server: 0.6.4 -> 0.9.1"
   },
   "541502": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.rollbar: 1.3.0 -> 1.5.0",
-   "tries": 0
+   "head": "4b91a05e4d4cef4fbf6043916f2fdd5aaa47e834",
+   "status": "requeue",
+   "title": "python3Packages.rollbar: 1.3.0 -> 1.5.0"
   },
   "541577": {
    "reason": "not open",
@@ -4409,10 +4390,9 @@
    "title": "ghc_filesystem: 1.5.14 -> 1.5.16"
   },
   "546682": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.types-deprecated: 1.3.1.20260520 -> 1.3.1.20260928",
-   "tries": 0
+   "head": "279d24ea25064eb94821d30c309b282639380f70",
+   "status": "requeue",
+   "title": "python3Packages.types-deprecated: 1.3.1.20260520 -> 1.3.1.20260928"
   },
   "546846": {
    "run_id": 39990305114,
@@ -4601,10 +4581,9 @@
    "title": "python3Packages.plyfile: 1.1.4 -> 1.1.5"
   },
   "549247": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.gtfs-realtime-bindings: 2.1.0 -> 3.0.0",
-   "tries": 0
+   "head": "065a4fb0be20430ac71a5ec7a6b95746230aa8cd",
+   "status": "requeue",
+   "title": "python3Packages.gtfs-realtime-bindings: 2.1.0 -> 3.0.0"
   },
   "549363": {
    "run_id": 39966944289,
@@ -4844,10 +4823,9 @@
    "title": "clusterctl: 1.13.4 -> 1.14.4"
   },
   "551643": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.pywebpush: 2.3.0 -> 2.5.0",
-   "tries": 0
+   "head": "36c48d098dae3f4c02aad567659b32d0659234a8",
+   "status": "requeue",
+   "title": "python3Packages.pywebpush: 2.3.0 -> 2.5.0"
   },
   "551703": {
    "darwin": true,
@@ -5179,10 +5157,9 @@
    "title": "syncterm: 1.6 -> 1.9"
   },
   "553452": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "ckbcomp: 1.242 -> 1.249",
-   "tries": 0
+   "head": "7e48323d1acf61aaaccde2b5edb8e2ec201f23cd",
+   "status": "requeue",
+   "title": "ckbcomp: 1.242 -> 1.249"
   },
   "553462": {
    "darwin": true,
@@ -6132,10 +6109,9 @@
    "title": "mainsail: 2.18.2 -> 2.19.0"
   },
   "557295": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.skidl: 2.2.1 -> 2.2.3",
-   "tries": 0
+   "head": "7b6edd5f7d60ad2b828bcf9e49ecb8926ddba7c8",
+   "status": "requeue",
+   "title": "python3Packages.skidl: 2.2.1 -> 2.2.3"
   },
   "557344": {
    "darwin": false,
@@ -7513,11 +7489,10 @@
    "title": "calamares: 3.4.2 -> 3.4.3"
   },
   "562107": {
-   "final": "cancelled after 4 hours",
-   "run_id": 39841845248,
-   "status": "dispatched",
-   "time": "2026-10-22T19:38:21+00:00",
-   "title": "python3Packages.bce-python-sdk: 0.9.76 -> 0.9.79"
+   "head": "cde1b69bc2a4bcb97b28c6700e5154212fee50c0",
+   "previous_run_id": 39841845248,
+   "status": "requeue",
+   "title": "python3Packages.bce-python-sdk: 0.9.76 -> 0.9.84"
   },
   "562172": {
    "darwin": false,
@@ -8884,10 +8859,9 @@
    "tries": 0
   },
   "567234": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "insulator2: 2.14.0 -> 2.14.1",
-   "tries": 0
+   "head": "fa6d520c6e15bd62ed05bd60711b2b6f48a28ef4",
+   "status": "requeue",
+   "title": "insulator2: 2.14.0 -> 2.14.1"
   },
   "567256": {
    "darwin": false,
@@ -9052,10 +9026,9 @@
    "title": "cpptest: 2.0.0 -> 2.0.1"
   },
   "567730": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "fittrackee: 1.3.5 -> 1.4.0b1",
-   "tries": 0
+   "head": "fd6ebcd97a3110b78790a5d76dad6dd53ca8469a",
+   "status": "requeue",
+   "title": "fittrackee: 1.3.5 -> 1.4.0b1"
   },
   "567743": {
    "run_id": 39686097041,
@@ -26276,10 +26249,9 @@
    "title": "sioyek: 2.0.0-unstable-2026-10-31 -> 2.0.0-unstable-2026-11-04"
   },
   "587086": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "home-assistant-custom-components.localthings: 0.35.0 -> 0.38.0",
-   "tries": 0
+   "head": "c393da787c7ce544c1683c4c8139bbb0325d4749",
+   "status": "requeue",
+   "title": "home-assistant-custom-components.localthings: 0.35.0 -> 0.38.0"
   },
   "587089": {
    "head": "9b5455122d1ca9abc09ed95fd65781839941c0bd",
@@ -31313,20 +31285,10 @@
    "title": "hyprcursor: 0.1.13 -> 0.1.14"
   },
   "589421": {
-   "final": "cancelled after 4 hours",
-   "head": "71e8d81e9b6b02c9c26e9d7648bc5bab11e04c16",
-   "on_success": "nothing",
-   "previous_run_id": null,
-   "requeued": true,
-   "run_id": 44411266504,
-   "status": "dispatched",
-   "systems": [
-    "x86_64-linux",
-    "aarch64-linux",
-    "aarch64-darwin"
-   ],
-   "time": "2026-11-18T22:24:26+00:00",
-   "title": "python3Packages.hishel: 1.4.0 -> 2.0.0"
+   "head": "3f4a4e3d28e2011febb85e7d3f9601eab5874c05",
+   "previous_run_id": 44411266504,
+   "status": "requeue",
+   "title": "python3Packages.hishel: 1.4.0 -> 2.1.0"
   },
   "589428": {
    "head": "fbcba4194712c49ab399488161e0f83aad2d64f3",
@@ -45040,21 +45002,10 @@
    "title": "libredwg: 0.14 -> 0.15"
   },
   "594674": {
-   "examined": 1,
-   "final": "review (aarch64-linux): The operation was canceled.; review (x86_64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
-   "head": "d2764c76f7a00f5e11370712bb4a461f7f6bcff9",
-   "on_success": "nothing",
-   "previous_run_id": null,
-   "requeued": true,
-   "run_id": 46207417285,
-   "status": "dispatched",
-   "systems": [
-    "x86_64-linux",
-    "aarch64-linux",
-    "aarch64-darwin"
-   ],
-   "time": "2026-11-29T00:39:15+00:00",
-   "title": "dart-bin: 3.14.0 -> 3.14.1"
+   "head": "c4164d31f9e56af63c396e6376b584ed81667c7d",
+   "previous_run_id": 46207417285,
+   "status": "requeue",
+   "title": "dart-bin: 3.14.0 -> 3.14.3"
   },
   "594676": {
    "head": "e90c88dfe10f0208d9d7a8d080959107b71f9c4d",
@@ -59014,10 +58965,9 @@
    "tries": 0
   },
   "598828": {
-   "reason": "merge conflict",
-   "status": "skipped",
-   "title": "python3Packages.airos: 0.6.14 -> 0.6.16",
-   "tries": 0
+   "head": "15bc4ae433510c70fe703ae88dc9f6b6e986fb5f",
+   "status": "requeue",
+   "title": "python3Packages.airos: 0.6.14 -> 0.6.16"
   },
   "598836": {
    "head": "a6df967df696123515b9ad7d44c183cf3d13cc37",
@@ -60127,6 +60077,266 @@
    ],
    "time": "2026-12-08T09:42:40+00:00",
    "title": "tether: 0.3.7 -> 0.3.9"
+  },
+  "599134": {
+   "head": "b223fe6991087cc8bc4cc4c22caace429391d142",
+   "status": "requeue",
+   "title": "updatecli: 0.125.0 -> 0.126.0"
+  },
+  "599149": {
+   "head": "64f4504e8043d7fb200e59f8a204d69227467754",
+   "status": "requeue",
+   "title": "komga: 1.30.2 -> 1.30.3"
+  },
+  "599153": {
+   "head": "0c930ff724fdee7bb6b7ee01d2ff6af4aa575c20",
+   "status": "requeue",
+   "title": "python3Packages.cobs: 1.2.2 -> 1.2.3"
+  },
+  "599154": {
+   "head": "06c5c6f7726fcb08e88f0566e53f200c6d04c0b4",
+   "status": "requeue",
+   "title": "nagiosPlugins.check_ssl_cert: 2.103.6 -> 2.103.8"
+  },
+  "599156": {
+   "head": "bd2923e54308ca5db14d41cada1cce6e962ede1d",
+   "status": "requeue",
+   "title": "python3Packages.evtx: 0.15.0 -> 0.17.0"
+  },
+  "599187": {
+   "head": "e6d7baac4d6e13faa43b1cf45d6a74fb86b30761",
+   "status": "requeue",
+   "title": "sensu-go-agent: 6.15.0 -> 6.16.0"
+  },
+  "599188": {
+   "head": "264bee9ec838b2289da3ac56df9b754c9f2496a3",
+   "status": "requeue",
+   "title": "sensu-go-cli: 6.15.0 -> 6.16.0"
+  },
+  "599192": {
+   "head": "a91e9e90cb0728a6b73a76e83e56c7b96bde12d1",
+   "status": "requeue",
+   "title": "tcl9Packages.pgtcl: 3.3.1 -> 3.3.2"
+  },
+  "599193": {
+   "head": "1bde6f555139fad873a5442b9263063d9b929d5c",
+   "status": "requeue",
+   "title": "tcl8Packages.pgtcl: 3.3.1 -> 3.3.2"
+  },
+  "599196": {
+   "head": "34d2b5ac9a83373133033989a6e4fa2db754b448",
+   "status": "requeue",
+   "title": "syncthing-relay: 2.1.7 -> 2.2.0"
+  },
+  "599197": {
+   "head": "867f7faef4a5bfb356f6ef72ed04bbb9878f42a1",
+   "status": "requeue",
+   "title": "syncthing-discovery: 2.1.7 -> 2.2.0"
+  },
+  "599198": {
+   "head": "3c6c901fcccc1b91b3690291ffd13ba3f70c1c92",
+   "status": "requeue",
+   "title": "python3Packages.optimum: 2.3.0 -> 2.3.1"
+  },
+  "599220": {
+   "head": "c2c8e75eb1dd62c8706b0c217fd563c0355a38b2",
+   "status": "requeue",
+   "title": "octoprint: 2.0.1 -> 2.0.3"
+  },
+  "599230": {
+   "head": "336972a46fdea7eb45cc1f2669d885acac4a07e1",
+   "status": "requeue",
+   "title": "python3Packages.pypalazzetti: 0.2.1 -> 0.3.0"
+  },
+  "599244": {
+   "head": "ae041a584b776e0b63fba2c5223e66dc39b4b20e",
+   "status": "requeue",
+   "title": "ubridge: 1.3.2 -> 1.3.3"
+  },
+  "599251": {
+   "head": "ca8e0aafb36690c58f2a91327c334330f826feb7",
+   "status": "requeue",
+   "title": "frigate: 0.18.3 -> 0.18.4"
+  },
+  "599304": {
+   "head": "5e3b9d4938e04ec37200889af00009c14e11ab3f",
+   "status": "requeue",
+   "title": "davinci-resolve: 21.2 -> 21.2.1"
+  },
+  "599345": {
+   "head": "53d63643d9676401d7d308b1dbee6556a8b3a917",
+   "status": "requeue",
+   "title": "messer-slim: 5.2 -> 6.0"
+  },
+  "599361": {
+   "head": "885eaed9088ed0b517ee0ca7db8605b3d697acce",
+   "status": "requeue",
+   "title": "gearboy: 3.8.22 -> 3.8.23"
+  },
+  "599362": {
+   "head": "f7ef233697608a32b7916f976f5c059ea87bf15c",
+   "status": "requeue",
+   "title": "lstk: 1.5.1 -> 2.0.0"
+  },
+  "599367": {
+   "head": "a01ba05b16dfc3ab0b9e92468889658e7767cbcd",
+   "status": "requeue",
+   "title": "rimgo: 1.4.2 -> 2.1.0"
+  },
+  "599379": {
+   "head": "9a5deeab4f212adfafc19391ea5f04d7afd66273",
+   "status": "requeue",
+   "title": "python3Packages.aioslimproto: 3.6.10 -> 3.6.12"
+  },
+  "599388": {
+   "head": "bc30f69a6e0c5c2af2c36a875d45a3783f1d1f71",
+   "status": "requeue",
+   "title": "minuspod: 2.102.25 -> 2.104.13"
+  },
+  "599398": {
+   "head": "72abb744a9a8d5f315e1aff50b47346bd2e5cdd7",
+   "status": "requeue",
+   "title": "trillian: 1.8.0 -> 1.8.1"
+  },
+  "599431": {
+   "head": "19417709561cd34086081d06f3a80570f69f940b",
+   "status": "requeue",
+   "title": "transmission_4: 4.1.4 -> 4.1.5"
+  },
+  "599432": {
+   "head": "1fe76595cf508d8c1edb56c6046425e9bce7e1bf",
+   "status": "requeue",
+   "title": "transmission_4-gtk: 4.1.4 -> 4.1.5"
+  },
+  "599437": {
+   "head": "2e799af03cd6b7b6cae34f8f41cf0aec88dfc301",
+   "status": "requeue",
+   "title": "transmission_4-qt: 4.1.4 -> 4.1.5"
+  },
+  "599469": {
+   "head": "61f33606bf9e4acb479631106fd55bad669423c4",
+   "status": "requeue",
+   "title": "python3Packages.dbt-snowflake: 1.12.5 -> 1.12.6"
+  },
+  "599474": {
+   "head": "0818eea2b7cdb6f208504e3e11336dcd0aaa14ba",
+   "status": "requeue",
+   "title": "swaynotificationcenter: 0.12.6 -> 0.12.7"
+  },
+  "599477": {
+   "head": "2a94b6f4a7e250dd21897e90f769c396d3aea42e",
+   "status": "requeue",
+   "title": "python3Packages.django-types: 0.24.0 -> 0.25.0"
+  },
+  "599483": {
+   "head": "c326f75fa42d556d0b31813c26a1f955e295f1d7",
+   "status": "requeue",
+   "title": "python3Packages.perplexityai: 0.50.0 -> 0.51.0"
+  },
+  "599488": {
+   "head": "cc7fd4f04718ce5146e57d1c7e780cf2808c9a7a",
+   "status": "requeue",
+   "title": "comrak: 1.2.0 -> 1.3.0"
+  },
+  "599491": {
+   "head": "f6083271374bf4a6879f9fd450d4a31c0a4c4844",
+   "status": "requeue",
+   "title": "python3Packages.sphinxcontrib-spelling: 8.0.2 -> 8.0.3"
+  },
+  "599493": {
+   "head": "815da31c81f0f75fa5dc1b167921c56db5d016c3",
+   "status": "requeue",
+   "title": "libretro.snes9x: 0-unstable-2026-12-04 -> 0-unstable-2026-12-07"
+  },
+  "599494": {
+   "head": "b56d033f85e5f610ee69faea3b9a8df79ff47a9b",
+   "status": "requeue",
+   "title": "gefyra: 2.5.10 -> 2.5.11"
+  },
+  "599495": {
+   "head": "bf9b89871f9a20028a8fefe9ec62e56a3c8d5728",
+   "status": "requeue",
+   "title": "libretro-shaders-slang: 0-unstable-2026-11-29 -> 0-unstable-2026-12-04"
+  },
+  "599496": {
+   "head": "edf20e8bfb0c3835635d973a0dcb572eb545f48d",
+   "status": "requeue",
+   "title": "gogcli: 0.48.2 -> 0.48.3"
+  },
+  "599499": {
+   "head": "8b449851803846dc6e76ee9a0fa16ad2e9d3661b",
+   "status": "requeue",
+   "title": "gokrazy: 0-unstable-2026-11-28 -> 0-unstable-2026-12-03"
+  },
+  "599509": {
+   "head": "c54edafbac861dffa4e400471e82ecebfec9544f",
+   "status": "requeue",
+   "title": "openvas-scanner: 23.52.13 -> 23.53.1"
+  },
+  "599513": {
+   "head": "32d2c78aecf36645c0b38fdb74bc2c1eb583ad69",
+   "status": "requeue",
+   "title": "muse-code: 1.4.25 -> 1.4.28"
+  },
+  "599514": {
+   "head": "e18b9d41576c23812299d75fc2fed8aa366f271d",
+   "status": "requeue",
+   "title": "jactionlint: 2.7.0 -> 2.7.1"
+  },
+  "599516": {
+   "head": "60ccca97ab3354b8bf471e6bafdde95bf8dd6d38",
+   "status": "requeue",
+   "title": "termpicker: 1.5.2 -> 1.5.3"
+  },
+  "599520": {
+   "head": "321c6d318bb86f23fe2a8bbead5c164a31519b39",
+   "status": "requeue",
+   "title": "terraform-providers.splunk-terraform_signalfx: 9.36.0 -> 9.37.0"
+  },
+  "599525": {
+   "head": "9ba674ef0f245a4a326bf7c6cc386788072e84f4",
+   "status": "requeue",
+   "title": "discord: 1.0.171 -> 1.0.173"
+  },
+  "599527": {
+   "head": "e867b5b28a5a1fdf5017da55ab4f29ab8d614903",
+   "status": "requeue",
+   "title": "whichllm: 0.6.9 -> 0.6.10"
+  },
+  "599532": {
+   "head": "6fc163d4d0b70d9a378a1496c2e6fbe2a3ee0da7",
+   "status": "requeue",
+   "title": "python3Packages.types-tabulate: 0.10.0.20261006 -> 0.10.0.20261206"
+  },
+  "599533": {
+   "head": "c5e659c719a83423ce891c79e3e28bad371e46a9",
+   "status": "requeue",
+   "title": "sdl3-shadercross: 0-unstable-2026-09-03 -> 0-unstable-2026-12-02"
+  },
+  "599534": {
+   "head": "929aff2260163c96fb9b99c1dc3f4896b7bc6d98",
+   "status": "requeue",
+   "title": "genemichaels: 0.14.0 -> 0.15.1"
+  },
+  "599537": {
+   "head": "d446a942150db41a7820b6f32d4b5c80f77a3cb0",
+   "status": "requeue",
+   "title": "grafana-kiosk: 1.0.13 -> 1.0.14"
+  },
+  "599538": {
+   "head": "37a6b027b9ea656d4de096cbadbd76b0e47c832c",
+   "status": "requeue",
+   "title": "consul: 2.1.0 -> 2.1.1"
+  },
+  "599540": {
+   "head": "829b56c8788e6160c3c5547620449cc808d321bf",
+   "status": "requeue",
+   "title": "chainctl: 0.2.416 -> 0.2.423"
+  },
+  "599546": {
+   "head": "ec56717dff8ff86f2a198fc8b7df5a73d65007e6",
+   "status": "requeue",
+   "title": "mongodb-cli: 2.0.11 -> 2.0.12"
   }
  }
 }
