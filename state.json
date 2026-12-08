@@ -59777,6 +59777,7 @@
    "title": "dnsproxy: 0.86.0 -> 0.87.1"
   },
   "599054": {
+   "final": "cancelled after 4 hours",
    "head": "9a9df525f83b6826888d42dd6af6c0ab51c7dfc6",
    "on_success": "nothing",
    "previous_run_id": null,
