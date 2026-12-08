@@ -58954,6 +58954,7 @@
    "title": "python3Packages.execnb: 0.3.4 -> 0.4.1"
   },
   "598799": {
+   "final": "cancelled after 4 hours",
    "head": "2ebf6c3d209ab525774f505a2ab97312f6406342",
    "on_success": "nothing",
    "previous_run_id": null,
