@@ -60268,17 +60268,47 @@
   },
   "599432": {
    "head": "1fe76595cf508d8c1edb56c6046425e9bce7e1bf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48192100643,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:01:02+00:00",
    "title": "transmission_4-gtk: 4.1.4 -> 4.1.5"
   },
   "599437": {
    "head": "2e799af03cd6b7b6cae34f8f41cf0aec88dfc301",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48191497583,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:57:02+00:00",
    "title": "transmission_4-qt: 4.1.4 -> 4.1.5"
   },
   "599469": {
    "head": "61f33606bf9e4acb479631106fd55bad669423c4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48191050487,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:54:03+00:00",
    "title": "python3Packages.dbt-snowflake: 1.12.5 -> 1.12.6"
   },
   "599474": {
@@ -60297,7 +60327,17 @@
   },
   "599477": {
    "head": "2a94b6f4a7e250dd21897e90f769c396d3aea42e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48189058478,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-08T23:41:18+00:00",
    "title": "python3Packages.django-types: 0.24.0 -> 0.25.0"
   },
   "599483": {
@@ -60463,9 +60503,10 @@
    "title": "jactionlint: 2.7.0 -> 2.7.1"
   },
   "599516": {
-   "head": "60ccca97ab3354b8bf471e6bafdde95bf8dd6d38",
-   "status": "requeue",
-   "title": "termpicker: 1.5.2 -> 1.5.3"
+   "reason": "has a result for the current head",
+   "status": "skipped",
+   "title": "termpicker: 1.5.2 -> 1.5.3",
+   "tries": 0
   },
   "599520": {
    "head": "321c6d318bb86f23fe2a8bbead5c164a31519b39",
@@ -60585,6 +60626,7 @@
    "title": "consul: 2.1.0 -> 2.1.1"
   },
   "599540": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "829b56c8788e6160c3c5547620449cc808d321bf",
    "on_success": "nothing",
    "previous_run_id": null,
