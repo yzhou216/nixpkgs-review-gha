@@ -60442,6 +60442,7 @@
    "title": "swaynotificationcenter: 0.12.6 -> 0.12.7"
   },
   "599477": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "2a94b6f4a7e250dd21897e90f769c396d3aea42e",
    "on_success": "nothing",
    "previous_run_id": null,
