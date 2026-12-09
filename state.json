@@ -60371,9 +60371,6 @@
   "599398": {
    "examined": 1,
    "failed_at": "2026-12-09T04:26:40+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "72abb744a9a8d5f315e1aff50b47346bd2e5cdd7",
    "on_success": "nothing",
@@ -61012,22 +61009,58 @@
   },
   "599832": {
    "head": "7f7522b760e7e1a01e2156bc37c64a07839d59e0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48362084923,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:28:38+00:00",
    "title": "tango-cpp: 10.3.4.1 -> 10.3.5"
   },
   "599833": {
    "head": "e6f6d74881abeb4498382f517eace71c710ede97",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48361627510,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:26:20+00:00",
    "title": "rsyslog: 8.2610.0 -> 8.2612.1"
   },
   "599834": {
    "head": "7ecaa46456c9000de906a16044c7f071012d11a1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48361453550,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:25:29+00:00",
    "title": "eclipses.eclipse-rcp: 4.41 -> 4.42"
   },
   "599837": {
    "head": "df450b486062cd2b69d1b2ad7ef3b8292fcd6b4a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48361302580,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:24:46+00:00",
    "title": "mcelog: 213 -> 214"
   },
   "599844": {
@@ -61047,7 +61080,16 @@
   },
   "599859": {
    "head": "f376dfc48a96ffb1e47c120e2c3e1c1b58ef6f35",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48361076389,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:23:40+00:00",
    "title": "gammu: 1.45.2 -> 1.45.3"
   },
   "599869": {
@@ -61082,52 +61124,150 @@
   },
   "599886": {
    "head": "7e0142bfccd92aef57165fa43c9c9ed84942ee3e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360760967,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:22:09+00:00",
    "title": "manifold: 3.5.5 -> 4.0.0"
   },
   "599889": {
    "head": "c905b67a079520abfd6fb64b0831f3aab03fc289",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360621268,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:21:29+00:00",
    "title": "python3Packages.plugwise: 1.18.0 -> 1.17.1"
   },
   "599891": {
    "head": "d2af9167c564c7295a2feb2fc2543aae9f350140",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360470128,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:20:46+00:00",
    "title": "badkeys: 0.0.22 -> 0.0.23"
   },
   "599893": {
    "head": "7ff23c68ac5a0e0388b04131cb2d8474e578b45a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360326577,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:20:06+00:00",
    "title": "tt-smi: 6.8.1 -> 6.8.2"
   },
   "599895": {
    "head": "728b63235ccb4ac78dc1d3c4225f42e8877247e3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360178666,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:19:23+00:00",
    "title": "android-cli: 1.1.16919734 -> 1.1.17123800"
   },
   "599896": {
    "head": "019ef7fdb9170cbc90105dcf6b2cc93ca3f5eb66",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48360058840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:18:48+00:00",
    "title": "sunxi-tools: 0-unstable-2026-11-24 -> 0-unstable-2026-12-08"
   },
   "599897": {
    "head": "d229c14dea511e0bace8930ab6235f69d033a95b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48359931525,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:18:10+00:00",
    "title": "dataform: 3.1.8 -> 3.2.1"
   },
   "599901": {
    "head": "4d56d1280df0f474c2c1be7002c386c137622d4c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48359795018,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:17:29+00:00",
    "title": "confluent-cli: 4.83.0 -> 4.84.0"
   },
   "599907": {
    "head": "3ae53775a01f99e0339bfbcd281520319d4b16c5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48359649269,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T17:16:47+00:00",
    "title": "gecode: 6.6.1 -> 6.6.2"
   },
   "599911": {
    "head": "33b8abf1d7fdd04b53ea9634491bf6d81bfc9751",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48359508818,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-09T17:16:06+00:00",
    "title": "home-assistant-custom-components.tibber_local: 2026.12.1 -> 2026.12.5"
   }
  }
