@@ -60258,12 +60258,32 @@
   },
   "599398": {
    "head": "72abb744a9a8d5f315e1aff50b47346bd2e5cdd7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48197337481,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:35:10+00:00",
    "title": "trillian: 1.8.0 -> 1.8.1"
   },
   "599431": {
    "head": "19417709561cd34086081d06f3a80570f69f940b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48196565540,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:30:08+00:00",
    "title": "transmission_4: 4.1.4 -> 4.1.5"
   },
   "599432": {
@@ -60597,6 +60617,7 @@
    "title": "genemichaels: 0.14.0 -> 0.15.1"
   },
   "599537": {
+   "final": "cancelled after 4 hours",
    "head": "d446a942150db41a7820b6f32d4b5c80f77a3cb0",
    "on_success": "nothing",
    "previous_run_id": null,
