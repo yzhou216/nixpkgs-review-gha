@@ -7514,8 +7514,17 @@
   },
   "562107": {
    "head": "cde1b69bc2a4bcb97b28c6700e5154212fee50c0",
+   "on_success": "nothing",
    "previous_run_id": 39841845248,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48235135480,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T05:19:30+00:00",
    "title": "python3Packages.bce-python-sdk: 0.9.76 -> 0.9.84"
   },
   "562172": {
@@ -60257,6 +60266,7 @@
    "title": "syncthing-relay: 2.1.7 -> 2.2.0"
   },
   "599197": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "867f7faef4a5bfb356f6ef72ed04bbb9878f42a1",
    "on_success": "nothing",
    "previous_run_id": null,
