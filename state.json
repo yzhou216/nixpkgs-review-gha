@@ -31313,8 +31313,17 @@
   },
   "589421": {
    "head": "3f4a4e3d28e2011febb85e7d3f9601eab5874c05",
+   "on_success": "nothing",
    "previous_run_id": 44411266504,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48232882840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T05:01:49+00:00",
    "title": "python3Packages.hishel: 1.4.0 -> 2.1.0"
   },
   "589428": {
@@ -45030,8 +45039,17 @@
   },
   "594674": {
    "head": "c4164d31f9e56af63c396e6376b584ed81667c7d",
+   "on_success": "nothing",
    "previous_run_id": 46207417285,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48229874530,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T04:37:29+00:00",
    "title": "dart-bin: 3.14.0 -> 3.14.3"
   },
   "594676": {
@@ -60108,7 +60126,17 @@
   },
   "599134": {
    "head": "b223fe6991087cc8bc4cc4c22caace429391d142",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48229651858,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T04:35:41+00:00",
    "title": "updatecli: 0.125.0 -> 0.126.0"
   },
   "599149": {
@@ -60265,6 +60293,8 @@
    "title": "octoprint: 2.0.1 -> 2.0.3"
   },
   "599230": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "336972a46fdea7eb45cc1f2669d885acac4a07e1",
    "on_success": "nothing",
    "previous_run_id": null,
