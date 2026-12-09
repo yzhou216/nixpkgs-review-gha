@@ -61024,18 +61024,30 @@
    "title": "sail: 0.7.3 -> 0.8.0"
   },
   "599790": {
-   "head": "34061bbdbdc9599097a0657770f081392e3b71b3",
-   "status": "requeue",
-   "title": "python3Packages.harbor-python: 1.6.0 -> 1.7.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.harbor-python: 1.6.0 -> 1.7.0",
+   "tries": 0
   },
   "599794": {
-   "head": "e5e4cbb59514e0bc74927f81758d1710c5cef277",
-   "status": "requeue",
-   "title": "kapp: 0.66.2 -> 0.66.3"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "kapp: 0.66.2 -> 0.66.3",
+   "tries": 0
   },
   "599799": {
    "head": "86327fe73dbed52551dc38fb1ad484f47a9a0072",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48424629327,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T22:51:35+00:00",
    "title": "argo-rollouts: 1.10.2 -> 1.11.0"
   },
   "599807": {
