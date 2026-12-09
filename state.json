@@ -60113,12 +60113,32 @@
   },
   "599149": {
    "head": "64f4504e8043d7fb200e59f8a204d69227467754",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48228784141,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T04:28:52+00:00",
    "title": "komga: 1.30.2 -> 1.30.3"
   },
   "599153": {
    "head": "0c930ff724fdee7bb6b7ee01d2ff6af4aa575c20",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48228694697,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T04:28:08+00:00",
    "title": "python3Packages.cobs: 1.2.2 -> 1.2.3"
   },
   "599154": {
@@ -60135,7 +60155,17 @@
   },
   "599187": {
    "head": "e6d7baac4d6e13faa43b1cf45d6a74fb86b30761",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48228610852,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T04:27:25+00:00",
    "title": "sensu-go-agent: 6.15.0 -> 6.16.0"
   },
   "599188": {
@@ -60353,9 +60383,19 @@
    "title": "minuspod: 2.102.25 -> 2.104.13"
   },
   "599398": {
+   "examined": 1,
+   "failed_at": "2026-12-09T04:26:40+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "72abb744a9a8d5f315e1aff50b47346bd2e5cdd7",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "72abb744a9a8d5f315e1aff50b47346bd2e5cdd7",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48197337481,
    "status": "dispatched",
