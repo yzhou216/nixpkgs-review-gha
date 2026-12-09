@@ -60122,14 +60122,16 @@
    "title": "python3Packages.cobs: 1.2.2 -> 1.2.3"
   },
   "599154": {
-   "head": "06c5c6f7726fcb08e88f0566e53f200c6d04c0b4",
-   "status": "requeue",
-   "title": "nagiosPlugins.check_ssl_cert: 2.103.6 -> 2.103.8"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "nagiosPlugins.check_ssl_cert: 2.103.6 -> 2.103.8",
+   "tries": 0
   },
   "599156": {
-   "head": "bd2923e54308ca5db14d41cada1cce6e962ede1d",
-   "status": "requeue",
-   "title": "python3Packages.evtx: 0.15.0 -> 0.17.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.evtx: 0.15.0 -> 0.17.0",
+   "tries": 0
   },
   "599187": {
    "head": "e6d7baac4d6e13faa43b1cf45d6a74fb86b30761",
@@ -60153,7 +60155,17 @@
   },
   "599196": {
    "head": "34d2b5ac9a83373133033989a6e4fa2db754b448",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48205509137,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T01:31:10+00:00",
    "title": "syncthing-relay: 2.1.7 -> 2.2.0"
   },
   "599197": {
