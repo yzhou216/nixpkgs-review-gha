@@ -60206,6 +60206,7 @@
    "title": "sensu-go-agent: 6.15.0 -> 6.16.0"
   },
   "599188": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "264bee9ec838b2289da3ac56df9b754c9f2496a3",
    "on_success": "nothing",
    "previous_run_id": null,
