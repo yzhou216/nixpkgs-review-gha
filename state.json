@@ -60158,13 +60158,24 @@
   },
   "599197": {
    "head": "867f7faef4a5bfb356f6ef72ed04bbb9878f42a1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48203665891,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T01:18:17+00:00",
    "title": "syncthing-discovery: 2.1.7 -> 2.2.0"
   },
   "599198": {
-   "head": "3c6c901fcccc1b91b3690291ffd13ba3f70c1c92",
-   "status": "requeue",
-   "title": "python3Packages.optimum: 2.3.0 -> 2.3.1"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.optimum: 2.3.0 -> 2.3.1",
+   "tries": 0
   },
   "599220": {
    "head": "c2c8e75eb1dd62c8706b0c217fd563c0355a38b2",
