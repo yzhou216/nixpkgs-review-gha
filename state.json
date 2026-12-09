@@ -60168,12 +60168,32 @@
   },
   "599220": {
    "head": "c2c8e75eb1dd62c8706b0c217fd563c0355a38b2",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48202771210,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T01:12:13+00:00",
    "title": "octoprint: 2.0.1 -> 2.0.3"
   },
   "599230": {
    "head": "336972a46fdea7eb45cc1f2669d885acac4a07e1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48199096776,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:47:04+00:00",
    "title": "python3Packages.pypalazzetti: 0.2.1 -> 0.3.0"
   },
   "599244": {
@@ -60219,28 +60239,51 @@
   },
   "599345": {
    "head": "53d63643d9676401d7d308b1dbee6556a8b3a917",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48198526958,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:43:15+00:00",
    "title": "messer-slim: 5.2 -> 6.0"
   },
   "599361": {
-   "head": "885eaed9088ed0b517ee0ca7db8605b3d697acce",
-   "status": "requeue",
-   "title": "gearboy: 3.8.22 -> 3.8.23"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "gearboy: 3.8.22 -> 3.8.23",
+   "tries": 0
   },
   "599362": {
-   "head": "f7ef233697608a32b7916f976f5c059ea87bf15c",
-   "status": "requeue",
-   "title": "lstk: 1.5.1 -> 2.0.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "lstk: 1.5.1 -> 2.0.0",
+   "tries": 0
   },
   "599367": {
    "head": "a01ba05b16dfc3ab0b9e92468889658e7767cbcd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48198420289,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-09T00:42:31+00:00",
    "title": "rimgo: 1.4.2 -> 2.1.0"
   },
   "599379": {
-   "head": "9a5deeab4f212adfafc19391ea5f04d7afd66273",
-   "status": "requeue",
-   "title": "python3Packages.aioslimproto: 3.6.10 -> 3.6.12"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.aioslimproto: 3.6.10 -> 3.6.12",
+   "tries": 0
   },
   "599388": {
    "head": "bc30f69a6e0c5c2af2c36a875d45a3783f1d1f71",
