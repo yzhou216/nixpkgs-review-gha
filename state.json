@@ -61242,6 +61242,7 @@
    "title": "confluent-cli: 4.83.0 -> 4.84.0"
   },
   "599907": {
+   "final": "cancelled after 4 hours",
    "head": "3ae53775a01f99e0339bfbcd281520319d4b16c5",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61257,6 +61258,7 @@
    "title": "gecode: 6.6.1 -> 6.6.2"
   },
   "599911": {
+   "final": "cancelled after 4 hours",
    "head": "33b8abf1d7fdd04b53ea9634491bf6d81bfc9751",
    "on_success": "nothing",
    "previous_run_id": null,
