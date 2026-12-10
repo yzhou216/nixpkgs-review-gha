@@ -60878,6 +60878,7 @@
    "tries": 0
   },
   "599591": {
+   "final": "cancelled after 4 hours",
    "head": "6ca7df4c8a84dff9c65aa60f77c85d9b87febd80",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60893,6 +60894,7 @@
    "title": "cnspec: 14.17.0 -> 14.18.0"
   },
   "599593": {
+   "final": "cancelled after 4 hours",
    "head": "09934efd36436f6dc0cfd66c11cbb0a879294fba",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60944,6 +60946,7 @@
    "tries": 0
   },
   "599649": {
+   "final": "cancelled after 4 hours",
    "head": "0ed6d52526fbe5c22cd05412c2536d497ed769ec",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61004,6 +61007,7 @@
    "tries": 0
   },
   "599688": {
+   "final": "cancelled after 4 hours",
    "head": "85c8def2a31fda817552fafba7bd0354b59497ea",
    "on_success": "nothing",
    "previous_run_id": null,
