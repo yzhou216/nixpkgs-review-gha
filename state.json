@@ -61613,57 +61613,169 @@
   },
   "600014": {
    "head": "dff3ee59d3d2eb733ed8d89148307372d0f51577",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48671770686,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:22:47+00:00",
    "title": "kube-state-metrics: 2.20.0 -> 2.21.0"
   },
   "600021": {
    "head": "30828e3276f4c26588062d8980d884052684e630",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48670975252,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:17:51+00:00",
    "title": "go-dnscollector: 3.3.8 -> 3.3.9"
   },
   "600024": {
    "head": "1b487f79bf8711771e287f94b0f17d20e0d3b2ac",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48670868737,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:17:11+00:00",
    "title": "cfspeedtest: 2.3.0 -> 2.3.1"
   },
   "600025": {
    "head": "d778e30e49cdef837aa07a367e3cda46d26f967d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48670556766,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:15:19+00:00",
    "title": "josh: 26.08.28 -> 26.12.04"
   },
   "600026": {
    "head": "7fee7d70f520106382c8071e28f36b2d74afe48c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48669936978,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:11:32+00:00",
    "title": "slackdump: 4.5.5 -> 4.6.0"
   },
   "600040": {
    "head": "95fd3c72ff9aa99df6eae0afc3caf33e8391cf61",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48669136542,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:06:35+00:00",
    "title": "filesender: 3.15 -> 3.16"
   },
   "600041": {
    "head": "96110486f640453ea4a68696880c24cef53e1d50",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48667921096,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:59:22+00:00",
    "title": "python3Packages.alibabacloud-gateway-pop: 0.1.7 -> 0.1.8"
   },
   "600055": {
    "head": "c40071b9786bea3d7d6b782fec2c67da1ed59086",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48667816436,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:58:42+00:00",
    "title": "boring: 0.18.2 -> 0.18.3"
   },
   "600059": {
    "head": "d5fb9643c1a2c3b614f3527c201a1441efea23e8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48667372497,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:55:58+00:00",
    "title": "python3Packages.pyngrok: 9.1.4 -> 9.1.5"
   },
   "600063": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "1d3e8d6d35188bbc2e5f662ab8798ba0ef107fde",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48667226946,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:55:07+00:00",
    "title": "python3Packages.pyvicare: 2.67.0 -> 2.68.0"
   },
   "600074": {
    "head": "5a13c4359d684c95bd3a98c5a053670fe2b132c4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48667118325,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:54:26+00:00",
    "title": "python3Packages.growattserver: 2.2.0 -> 2.3.2"
   },
   "600079": {
@@ -61974,8 +62086,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-10T22:53:24+00:00",
+   "reran": "no runner",
    "run_id": 48658407414,
    "status": "dispatched",
    "systems": [
