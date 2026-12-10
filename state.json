@@ -61835,17 +61835,57 @@
   },
   "600214": {
    "head": "fa50e797dbf63a0cb7f132170e864c29fd136fc0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48653246192,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:36:27+00:00",
    "title": "python3Packages.swifter: 1.4.0 -> 1.4.1"
   },
   "600225": {
+   "examined": 1,
+   "failed_at": "2026-12-10T21:38:24+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d18c03a11e30d43f374a77e784975ede2ef0bc9e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "d18c03a11e30d43f374a77e784975ede2ef0bc9e",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 48652538235,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:32:43+00:00",
    "title": "icloudpd: 1.35.0 -> 1.36.0"
   },
   "600234": {
    "head": "0109800dc5169b592195a86d065a4b75a4b79b3e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48652410088,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:32:02+00:00",
    "title": "python3Packages.microsoft-kiota-abstractions: 1.19.0 -> 1.19.1"
   },
   "600235": {
@@ -61878,7 +61918,17 @@
   },
   "600262": {
    "head": "864efb6c0e805168c06a1f678ae2ed43895c5345",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48651657538,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:28:07+00:00",
    "title": "openfga: 1.23.0 -> 1.23.1"
   },
   "600269": {
@@ -61897,7 +61947,17 @@
   },
   "600293": {
    "head": "d20c4e4d00e2fa42bad831bc7f1780a35a8e9761",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48650557040,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:22:14+00:00",
    "title": "grafanaPlugins.frser-sqlite-datasource: 4.0.6 -> 4.0.10"
   },
   "600295": {
@@ -61945,10 +62005,14 @@
    "title": "zvm: 0.9.5 -> 0.9.7"
   },
   "600321": {
+   "examined": 1,
    "head": "330ab16a68d3b31adcee4f4ffe054c30fc17588b",
+   "no_runner_at": "2026-12-10T21:36:43+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-10T22:06:43+00:00",
    "run_id": 48650164654,
    "status": "dispatched",
    "systems": [
@@ -61960,10 +62024,14 @@
    "title": "parlay: 0.11.0 -> 0.11.1"
   },
   "600348": {
+   "examined": 1,
    "head": "b45b0a9b1a181ddcd147105232d4c752d6651937",
+   "no_runner_at": "2026-12-10T21:32:28+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-10T22:02:28+00:00",
    "run_id": 48649034667,
    "status": "dispatched",
    "systems": [
