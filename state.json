@@ -60209,8 +60209,17 @@
   },
   "599188": {
    "head": "264bee9ec838b2289da3ac56df9b754c9f2496a3",
+   "on_success": "nothing",
    "previous_run_id": 48211307657,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48493979149,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:14:42+00:00",
    "title": "sensu-go-cli: 6.15.0 -> 6.16.0"
   },
   "599192": {
@@ -60785,10 +60794,10 @@
    "title": "consul: 2.1.0 -> 2.1.1"
   },
   "599540": {
-   "head": "829b56c8788e6160c3c5547620449cc808d321bf",
-   "previous_run_id": 48150566541,
-   "status": "requeue",
-   "title": "chainctl: 0.2.416 -> 0.2.423"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "chainctl: 0.2.416 -> 0.2.423",
+   "tries": 0
   },
   "599546": {
    "head": "ec56717dff8ff86f2a198fc8b7df5a73d65007e6",
@@ -60813,12 +60822,32 @@
   },
   "599572": {
    "head": "b979ddc1285a87008b06f465503e29886296545e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493865146,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:13:53+00:00",
    "title": "python3Packages.google-cloud-firestore: 2.34.1 -> 2.34.2"
   },
   "599574": {
    "head": "839a11527e8485255fb7636cb5428d48410db289",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493763894,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:13:11+00:00",
    "title": "python3Packages.apprise: 2.3.0 -> 2.4.0"
   },
   "599582": {
@@ -60829,7 +60858,17 @@
   },
   "599584": {
    "head": "4ba12f3a34aabd7d7bf14d874d72a0a831309784",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493670694,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:12:31+00:00",
    "title": "vscode-extensions.github.github-vscode-theme: 6.3.5 -> 6.5.0"
   },
   "599588": {
@@ -60840,12 +60879,32 @@
   },
   "599591": {
    "head": "6ca7df4c8a84dff9c65aa60f77c85d9b87febd80",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493572951,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:11:49+00:00",
    "title": "cnspec: 14.17.0 -> 14.18.0"
   },
   "599593": {
    "head": "09934efd36436f6dc0cfd66c11cbb0a879294fba",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493481187,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:11:09+00:00",
    "title": "python3Packages.ansible: 15.0.0 -> 15.1.0"
   },
   "599598": {
@@ -60886,7 +60945,17 @@
   },
   "599649": {
    "head": "0ed6d52526fbe5c22cd05412c2536d497ed769ec",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493385241,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:10:28+00:00",
    "title": "clusterctl: 1.14.4 -> 1.15.0"
   },
   "599650": {
@@ -60936,15 +61005,27 @@
   },
   "599688": {
    "head": "85c8def2a31fda817552fafba7bd0354b59497ea",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48493290191,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T07:09:49+00:00",
    "title": "python3Packages.sshfs: 2026.11.0 -> 2026.11.1"
   },
   "599689": {
-   "head": "feb93eaa50b38423b115744d390686c22fd295ac",
-   "status": "requeue",
-   "title": "terraform-providers.buildkite_buildkite: 1.49.0 -> 1.50.0"
+   "reason": "draft",
+   "status": "skipped",
+   "title": "terraform-providers.buildkite_buildkite: 1.49.0 -> 1.50.0",
+   "tries": 0
   },
   "599693": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "4a8ad0b89f5e078206c8d1d20617c22e16966ac1",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60975,6 +61056,7 @@
    "title": "dms: 1.9.0 -> 1.9.1"
   },
   "599712": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "e7d59aa793f884c2b9f4229637b2fa0df3f6e68a",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60990,6 +61072,7 @@
    "title": "coc-texlab: 0-unstable-2026-10-14 -> 0-unstable-2026-12-05"
   },
   "599713": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "b42a5addd5ca8416a93274bea7b7e7118ca22fe8",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61005,6 +61088,7 @@
    "title": "yet-another-cloudwatch-exporter: 0.68.0 -> 0.69.0"
   },
   "599715": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "ffee8d6f966fbcf8db0176c4e0084d5497a925aa",
    "on_success": "nothing",
    "previous_run_id": null,
