@@ -60946,7 +60946,17 @@
   },
   "599693": {
    "head": "4a8ad0b89f5e078206c8d1d20617c22e16966ac1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48460436464,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T02:56:02+00:00",
    "title": "terraform-providers.fastly_fastly: 10.4.0 -> 10.5.0"
   },
   "599701": {
@@ -60966,17 +60976,47 @@
   },
   "599712": {
    "head": "e7d59aa793f884c2b9f4229637b2fa0df3f6e68a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48460351429,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T02:55:23+00:00",
    "title": "coc-texlab: 0-unstable-2026-10-14 -> 0-unstable-2026-12-05"
   },
   "599713": {
    "head": "b42a5addd5ca8416a93274bea7b7e7118ca22fe8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48460259746,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T02:54:41+00:00",
    "title": "yet-another-cloudwatch-exporter: 0.68.0 -> 0.69.0"
   },
   "599715": {
    "head": "ffee8d6f966fbcf8db0176c4e0084d5497a925aa",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48460173111,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T02:54:02+00:00",
    "title": "coc-rust-analyzer: 0-unstable-2026-11-17 -> 0-unstable-2026-12-01"
   },
   "599718": {
@@ -61118,6 +61158,7 @@
    "tries": 0
   },
   "599799": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "86327fe73dbed52551dc38fb1ad484f47a9a0072",
    "on_success": "nothing",
    "previous_run_id": null,
