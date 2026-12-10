@@ -60908,6 +60908,7 @@
    "tries": 0
   },
   "599665": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "3bc21aae1d8d7247563818e8cf5238edcabbe38d",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60949,6 +60950,7 @@
    "title": "terraform-providers.fastly_fastly: 10.4.0 -> 10.5.0"
   },
   "599701": {
+   "final": "cancelled after 4 hours",
    "head": "59c0e04f1b34bfa46f60d6a0b9cdca68105e55c8",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60979,37 +60981,107 @@
   },
   "599718": {
    "head": "df5025ca92a8735dc7921c98625499578e1d7f08",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448632836,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:28:12+00:00",
    "title": "_1password-cli: 2.42.0 -> 2.43.0"
   },
   "599730": {
    "head": "67eb03971c77cf10a6103c913dad504e4b2fb4d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448540155,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:27:33+00:00",
    "title": "rehex: 0.64.0 -> 0.65.0"
   },
   "599737": {
    "head": "82ae52aeb95ba5e335b88f7410799b015eab2e40",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448446005,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:26:51+00:00",
    "title": "python3Packages.sigima: 1.4.1 -> 1.4.2"
   },
   "599746": {
    "head": "c0374b7563cbb899297205487d834df704d5ce33",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448352948,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:26:11+00:00",
    "title": "models-dev: sdk-v0.0.5-unstable-2026-11-29 -> sdk-v0.0.5-unstable-2026-12-09"
   },
   "599755": {
    "head": "e0ac2f80c316424a51df8a447291b3f5d5ff910f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448257657,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:25:30+00:00",
    "title": "quark-engine: 26.11.1 -> 26.12.1"
   },
   "599763": {
    "head": "b14b1583a29c117a37e823739a40b44f0280454a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448144514,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:24:42+00:00",
    "title": "kubectl-ktop: 0.7.9 -> 0.8.0"
   },
   "599776": {
    "head": "aa22bf3ba1282cb273e0076d4fd24cb1201311a5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48448048797,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:24:00+00:00",
    "title": "python3Packages.petl: 1.8.0 -> 1.8.1"
   },
   "599782": {
@@ -61020,7 +61092,17 @@
   },
   "599785": {
    "head": "37a936859f2b76c016872d8057aa285760461dee",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48447957608,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T01:23:21+00:00",
    "title": "sail: 0.7.3 -> 0.8.0"
   },
   "599790": {
@@ -61051,6 +61133,7 @@
    "title": "argo-rollouts: 1.10.2 -> 1.11.0"
   },
   "599807": {
+   "final": "cancelled after 4 hours",
    "head": "f460daf7a0ed7cdbbe32aaf80e62961e278bb6d0",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61065,6 +61148,7 @@
    "title": "python3Packages.hyprland-monitors: 0.9.2 -> 0.10.0"
   },
   "599820": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "3166c218e0c6900e9b9ee7eaf7bdce5769540a7d",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61080,6 +61164,7 @@
    "title": "ezstream: 1.0.2 -> 1.1.0"
   },
   "599823": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "69a090ad40b971ebbe422037d6cf3bd87b7ea01e",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61095,6 +61180,7 @@
    "title": "fping: 5.5 -> 5.6"
   },
   "599827": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "13256a374eb5a86a20c694154a21a275b7b96a2d",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61110,6 +61196,7 @@
    "title": "sslmate: 1.10.0 -> 1.10.1"
   },
   "599828": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "02c82e091f811c591fea3c4742949b3a8ff33962",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61125,6 +61212,7 @@
    "title": "ttyplot: 1.7.6 -> 1.9.1"
   },
   "599831": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "9a92085d8f9eaa8e1783d5ed92de2fbbda1aab29",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61200,6 +61288,7 @@
    "title": "mcelog: 213 -> 214"
   },
   "599844": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "0e7ba96a8e41bc344c24f93487a56e9b1f399af7",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61221,6 +61310,7 @@
    "tries": 0
   },
   "599853": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "fa819121b8c0d870313f3fb498e9abb34032bcd7",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61275,6 +61365,7 @@
    "tries": 0
   },
   "599878": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "509bf4860f5929af4b1fb9e3cd408a5c05543c2c",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -61290,6 +61381,7 @@
    "title": "terraform-providers.ibm-cloud_ibm: 2.10.0 -> 2.11.0"
   },
   "599885": {
+   "final": "cancelled after 4 hours",
    "head": "9136f3709202fae113653a4f689c3b451c0cbcc6",
    "on_success": "nothing",
    "previous_run_id": null,
