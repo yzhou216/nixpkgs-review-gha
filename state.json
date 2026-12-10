@@ -61491,14 +61491,32 @@
   },
   "599897": {
    "head": "d229c14dea511e0bace8930ab6235f69d033a95b",
+   "on_success": "nothing",
    "previous_run_id": 48359931525,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48674939375,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:42:28+00:00",
    "title": "dataform: 3.1.8 -> 3.2.1"
   },
   "599901": {
    "head": "4d56d1280df0f474c2c1be7002c386c137622d4c",
+   "on_success": "nothing",
    "previous_run_id": 48359795018,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48674668257,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:40:45+00:00",
    "title": "confluent-cli: 4.83.0 -> 4.84.0"
   },
   "599907": {
@@ -61534,12 +61552,32 @@
   },
   "599950": {
    "head": "b640af80739e84c13da8a1c8426d83dbe01a71b3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48673890561,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:35:49+00:00",
    "title": "opentrack: 2026.1.0-unstable-2026-11-25 -> 2026.1.0-unstable-2026-12-08"
   },
   "599968": {
    "head": "9c4e7c53a836ace677b0766db2e525027824459a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48673251151,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:31:53+00:00",
    "title": "talosctl: 1.14.7 -> 1.14.8"
   },
   "599975": {
@@ -61569,8 +61607,28 @@
    "title": "rogcat: 0.5.0 -> 0.5.1"
   },
   "599987": {
+   "examined": 1,
+   "failed_at": "2026-12-10T23:41:39+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "bd7f1cfe8615e274a8d9c3214fb26bbed2e00413",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "bd7f1cfe8615e274a8d9c3214fb26bbed2e00413",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 48672955401,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:30:08+00:00",
    "title": "python3Packages.renault-api: 0.6.3 -> 0.6.4"
   },
   "599995": {
@@ -61603,18 +61661,48 @@
   },
   "600001": {
    "head": "d2241df8ac7195deb59053c252fac9f11c3ed566",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48672678657,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:28:25+00:00",
    "title": "glow: 3.0.0 -> 3.1.0"
   },
   "600012": {
    "head": "3f1ccfe4420ea62c29b47e96fd490c73e6da713d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48672379029,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:26:33+00:00",
    "title": "kin-openapi: 0.153.0 -> 0.154.0"
   },
   "600014": {
+   "examined": 1,
+   "failed_at": "2026-12-10T23:40:30+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "dff3ee59d3d2eb733ed8d89148307372d0f51577",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "dff3ee59d3d2eb733ed8d89148307372d0f51577",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48671770686,
    "status": "dispatched",
@@ -61642,9 +61730,19 @@
    "title": "go-dnscollector: 3.3.8 -> 3.3.9"
   },
   "600024": {
+   "examined": 1,
+   "failed_at": "2026-12-10T23:29:52+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "1b487f79bf8711771e287f94b0f17d20e0d3b2ac",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "1b487f79bf8711771e287f94b0f17d20e0d3b2ac",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48670868737,
    "status": "dispatched",
