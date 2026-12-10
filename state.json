@@ -60208,6 +60208,7 @@
    "title": "sensu-go-agent: 6.15.0 -> 6.16.0"
   },
   "599188": {
+   "final": "cancelled after 4 hours",
    "head": "264bee9ec838b2289da3ac56df9b754c9f2496a3",
    "on_success": "nothing",
    "previous_run_id": 48211307657,
@@ -60821,6 +60822,7 @@
    "tries": 0
   },
   "599572": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "b979ddc1285a87008b06f465503e29886296545e",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60836,6 +60838,7 @@
    "title": "python3Packages.google-cloud-firestore: 2.34.1 -> 2.34.2"
   },
   "599574": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "839a11527e8485255fb7636cb5428d48410db289",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -60857,6 +60860,7 @@
    "tries": 0
   },
   "599584": {
+   "final": "cancelled after 4 hours",
    "head": "4ba12f3a34aabd7d7bf14d874d72a0a831309784",
    "on_success": "nothing",
    "previous_run_id": null,
