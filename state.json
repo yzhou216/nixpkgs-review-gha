@@ -61668,7 +61668,17 @@
   },
   "600079": {
    "head": "7b905898a2b31f7ba48255eb85281c567bf8c8d3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48664938526,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:41:19+00:00",
    "title": "python3Packages.python-gvm: 27.10.1 -> 27.11.0"
   },
   "600085": {
@@ -61715,9 +61725,19 @@
    "title": "qt6Packages.fcitx5-configtool: 5.1.16 -> 5.1.18"
   },
   "600104": {
+   "examined": 1,
+   "failed_at": "2026-12-10T22:40:57+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "66e0bc330392d0878f58b38a9e22b16c58714311",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "66e0bc330392d0878f58b38a9e22b16c58714311",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48661368012,
    "status": "dispatched",
@@ -61745,9 +61765,19 @@
    "title": "dasel: 3.11.2 -> 3.12.0"
   },
   "600123": {
+   "examined": 1,
+   "failed_at": "2026-12-10T22:38:55+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "58212e468644d6922adc8382046f2b077f14709d",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "58212e468644d6922adc8382046f2b077f14709d",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48660540878,
    "status": "dispatched",
@@ -61868,9 +61898,23 @@
    "title": "ghidra-extensions.findcrypt: 3.1.11 -> 3.2.0"
   },
   "600166": {
+   "examined": 1,
+   "failed_at": "2026-12-10T22:41:08+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "cc879976de26d3d90839b08ef3c0b435a6b93033",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "cc879976de26d3d90839b08ef3c0b435a6b93033",
+   "reported_systems": [
+    "aarch64-darwin",
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
    "requeued": true,
    "run_id": 48659158707,
    "status": "dispatched",
@@ -61924,10 +61968,14 @@
    "title": "cudatext: 1.240.0.6 -> 1.241.1.0"
   },
   "600180": {
+   "examined": 1,
    "head": "00e51731af095ba6b3b6d60e86d5892d5172384e",
+   "no_runner_at": "2026-12-10T22:23:24+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-10T22:53:24+00:00",
    "run_id": 48658407414,
    "status": "dispatched",
    "systems": [
@@ -62135,11 +62183,20 @@
    "title": "zvm: 0.9.5 -> 0.9.7"
   },
   "600321": {
-   "examined": 1,
+   "examined": 2,
+   "failed_at": "2026-12-10T22:20:25+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "330ab16a68d3b31adcee4f4ffe054c30fc17588b",
    "no_runner_at": "2026-12-10T21:36:43+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "330ab16a68d3b31adcee4f4ffe054c30fc17588b",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "reran": "no runner",
    "run_id": 48650164654,
