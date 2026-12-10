@@ -61673,7 +61673,17 @@
   },
   "600085": {
    "head": "2d700baa913b2af8c3761eb74de16ac7ae557fc7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48661676463,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:22:32+00:00",
    "title": "python3Packages.xmlschema: 4.3.1 -> 4.3.2"
   },
   "600091": {
@@ -61706,22 +61716,62 @@
   },
   "600104": {
    "head": "66e0bc330392d0878f58b38a9e22b16c58714311",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48661368012,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:20:50+00:00",
    "title": "ocm-cli: 0.55.0 -> 0.56.0"
   },
   "600122": {
    "head": "db344adbbbcd8f2c4e3a36f137f191d7978bd9d6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48661058149,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:19:06+00:00",
    "title": "dasel: 3.11.2 -> 3.12.0"
   },
   "600123": {
    "head": "58212e468644d6922adc8382046f2b077f14709d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48660540878,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:16:11+00:00",
    "title": "qucsator-rf: 1.0.7 -> 1.0.8"
   },
   "600139": {
    "head": "033bfba0bc2f92466d52a8500ca9a5c2a3897215",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48660039142,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:13:26+00:00",
    "title": "dokuwiki: 2026-07-14c -> 2026-07-14d"
   },
   "600149": {
@@ -61740,12 +61790,42 @@
   },
   "600152": {
    "head": "40f2c03e169737f73a2277cafd34665f9e35774b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48659727340,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:11:43+00:00",
    "title": "acme-sh: 3.1.7 -> 3.1.8"
   },
   "600156": {
+   "examined": 1,
+   "failed_at": "2026-12-10T22:16:40+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "b285c92255c98d179ca3a670eb689ef344eeb096",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "b285c92255c98d179ca3a670eb689ef344eeb096",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 48659402760,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:09:59+00:00",
    "title": "nfpm: 2.49.0 -> 2.49.1"
   },
   "600162": {
@@ -61774,12 +61854,32 @@
   },
   "600163": {
    "head": "87561a2febbe9a2c118f21535498e6e29a05242c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48659279139,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:09:18+00:00",
    "title": "ghidra-extensions.findcrypt: 3.1.11 -> 3.2.0"
   },
   "600166": {
    "head": "cc879976de26d3d90839b08ef3c0b435a6b93033",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48659158707,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:08:37+00:00",
    "title": "python3Packages.nexusrpc: 1.5.0 -> 1.6.0"
   },
   "600171": {
@@ -61825,12 +61925,32 @@
   },
   "600180": {
    "head": "00e51731af095ba6b3b6d60e86d5892d5172384e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48658407414,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T22:04:32+00:00",
    "title": "prometheus-snowflake-exporter: 0-unstable-2026-11-12 -> 0-unstable-2026-12-07"
   },
   "600201": {
    "head": "8b1a33d5b896adaa7c1f1fec50e92ec1e3801695",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48656367562,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T21:53:21+00:00",
    "title": "python3Packages.types-pytz: 2026.6.0.20261122 -> 2026.6.0.20261206"
   },
   "600214": {
@@ -61874,9 +61994,19 @@
    "title": "icloudpd: 1.35.0 -> 1.36.0"
   },
   "600234": {
+   "examined": 1,
+   "failed_at": "2026-12-10T21:50:24+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "0109800dc5169b592195a86d065a4b75a4b79b3e",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "0109800dc5169b592195a86d065a4b75a4b79b3e",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48652410088,
    "status": "dispatched",
@@ -62011,8 +62141,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-10T22:06:43+00:00",
+   "reran": "no runner",
    "run_id": 48650164654,
    "status": "dispatched",
    "systems": [
@@ -62030,8 +62159,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "no runner",
-   "rerun_after": "2026-12-10T22:02:28+00:00",
+   "reran": "no runner",
    "run_id": 48649034667,
    "status": "dispatched",
    "systems": [
