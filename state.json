@@ -61722,10 +61722,6 @@
   "599975": {
    "examined": 1,
    "failed_at": "2026-12-10T20:57:50+00:00",
-   "failed_systems": [
-    "aarch64-linux",
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "42226fc08cc76e8c5f1e58a6eba6c412b9bbe79c",
    "on_success": "nothing",
@@ -61979,6 +61975,7 @@
    "title": "boring: 0.18.2 -> 0.18.3"
   },
   "600059": {
+   "final": "cancelled after 4 hours",
    "head": "d5fb9643c1a2c3b614f3527c201a1441efea23e8",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -62220,9 +62217,6 @@
   "600162": {
    "examined": 1,
    "failed_at": "2026-12-10T20:46:37+00:00",
-   "failed_systems": [
-    "aarch64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "1d2ae12810881f907c90af66fcd7006d7c8135db",
    "on_success": "nothing",
@@ -62854,9 +62848,6 @@
   "600445": {
    "examined": 1,
    "failed_at": "2026-12-10T21:01:57+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "b430be4100d64e4b07ae71f777dfe6fb616ca877",
    "on_success": "nothing",
