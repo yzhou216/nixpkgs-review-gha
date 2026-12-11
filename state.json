@@ -60823,14 +60823,32 @@
   },
   "599572": {
    "head": "b979ddc1285a87008b06f465503e29886296545e",
+   "on_success": "nothing",
    "previous_run_id": 48493865146,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48681568297,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:26:26+00:00",
    "title": "python3Packages.google-cloud-firestore: 2.34.1 -> 2.34.2"
   },
   "599574": {
    "head": "839a11527e8485255fb7636cb5428d48410db289",
+   "on_success": "nothing",
    "previous_run_id": 48493763894,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48681473031,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:25:46+00:00",
    "title": "python3Packages.apprise: 2.3.0 -> 2.4.0"
   },
   "599582": {
@@ -61257,9 +61275,19 @@
    "title": "python3Packages.hyprland-monitors: 0.9.2 -> 0.10.0"
   },
   "599820": {
+   "examined": 1,
+   "failed_at": "2026-12-11T00:34:20+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "3166c218e0c6900e9b9ee7eaf7bdce5769540a7d",
    "on_success": "nothing",
    "previous_run_id": 48411725637,
+   "reported_head": "3166c218e0c6900e9b9ee7eaf7bdce5769540a7d",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48679476996,
    "status": "dispatched",
