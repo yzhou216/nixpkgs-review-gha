@@ -61289,9 +61289,6 @@
   "599820": {
    "examined": 1,
    "failed_at": "2026-12-11T00:34:20+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "3166c218e0c6900e9b9ee7eaf7bdce5769540a7d",
    "on_success": "nothing",
