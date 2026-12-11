@@ -61539,6 +61539,8 @@
    "title": "odamex: 12.3.0 -> 12.4.0"
   },
   "599886": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "7e0142bfccd92aef57165fa43c9c9ed84942ee3e",
    "on_success": "nothing",
    "previous_run_id": 48360760967,
