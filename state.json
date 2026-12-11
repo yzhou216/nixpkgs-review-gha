@@ -61746,9 +61746,6 @@
   "599987": {
    "examined": 1,
    "failed_at": "2026-12-10T23:41:39+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "bd7f1cfe8615e274a8d9c3214fb26bbed2e00413",
    "on_success": "nothing",
@@ -61829,9 +61826,6 @@
   "600014": {
    "examined": 1,
    "failed_at": "2026-12-10T23:40:30+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "dff3ee59d3d2eb733ed8d89148307372d0f51577",
    "on_success": "nothing",
@@ -61869,9 +61863,6 @@
   "600024": {
    "examined": 1,
    "failed_at": "2026-12-10T23:29:52+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "1b487f79bf8711771e287f94b0f17d20e0d3b2ac",
    "on_success": "nothing",
@@ -62978,32 +62969,102 @@
   },
   "600491": {
    "head": "06f60638efa30935de567538c518a63193396484",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48723655909,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:50:13+00:00",
    "title": "kubazip: 0.3.15 -> 0.3.16"
   },
   "600505": {
    "head": "c0b999ef5c2150e1e3a14ff8381c10062fbcadaa",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48723416942,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:48:18+00:00",
    "title": "src-cli: 8.2.0 -> 8.3.0"
   },
   "600506": {
    "head": "1d8020b77b181149f78210bc61e0d9dd3a973031",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48723077491,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:45:33+00:00",
    "title": "octodns-providers.desec: 1.3.0 -> 1.4.0"
   },
   "600508": {
    "head": "741549bd09caea0804bc4a7f057447429b00289b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48722450274,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:40:35+00:00",
    "title": "rsop: 0.12.0 -> 0.13.0"
   },
   "600510": {
+   "examined": 1,
+   "failed_at": "2026-12-11T05:45:03+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "5bbf178ebb3881e991945bd7c489fd8ba1f88b80",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "5bbf178ebb3881e991945bd7c489fd8ba1f88b80",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 48722083136,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:37:40+00:00",
    "title": "ziggity: 0.70.0 -> 0.75.0"
   },
   "600516": {
    "head": "3c0eea4cdd1061f97db6667c3c3131cc0c2e4573",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48721486093,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:32:51+00:00",
    "title": "ergogen: 4.2.1 -> 4.3.0"
   },
   "600518": {
@@ -63021,13 +63082,36 @@
    "title": "fna3d: 26.11 -> 26.12"
   },
   "600520": {
+   "examined": 1,
    "head": "4154b57fda7403a57b3d35522bec8c36e016e50c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "rerun": "setup",
+   "rerun_after": "2026-12-11T06:06:35+00:00",
+   "run_id": 48720997541,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:29:04+00:00",
    "title": "azure-cli: 2.93.0 -> 2.94.1"
   },
   "600527": {
    "head": "24f7fef30dd3bd2168fca4aa7d7ef9c89c4b8716",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48720768747,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T05:27:12+00:00",
    "title": "python3Packages.microsoft-kiota-serialization-form: 1.19.0 -> 1.19.1"
   },
   "600528": {
@@ -63118,9 +63202,19 @@
    "title": "home-assistant-custom-components.lednetwf_ble: 3.0.0 -> 3.0.1"
   },
   "600551": {
+   "examined": 1,
+   "failed_at": "2026-12-11T05:27:53+00:00",
+   "failed_systems": [
+    "aarch64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "143039ccd299812cadd8d0e6fa2d7f7b89ec194e",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "143039ccd299812cadd8d0e6fa2d7f7b89ec194e",
+   "reported_systems": [
+    "aarch64-linux"
+   ],
    "requeued": true,
    "run_id": 48720042592,
    "status": "dispatched",
