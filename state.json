@@ -64256,6 +64256,7 @@
    "title": "cinnamon-screensaver: 6.8.1 -> 6.8.2"
   },
   "600959": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "aa12daf841986d904e95892d8e569f0c48c274bf",
    "on_success": "nothing",
    "previous_run_id": null,
