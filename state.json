@@ -63528,6 +63528,7 @@
    "title": "prometheus-cloudflare-exporter: 0.3.0 -> 0.5.0"
   },
   "600607": {
+   "final": "cancelled after 4 hours",
    "head": "a6afba875324fa80c7881ee74da9d705a12e099a",
    "on_success": "nothing",
    "previous_run_id": null,
