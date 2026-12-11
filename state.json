@@ -60822,6 +60822,8 @@
    "tries": 0
   },
   "599572": {
+   "examined": 1,
+   "final": "review (aarch64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ; review (x86_64-linux): Process completed with exit code 137.",
    "head": "b979ddc1285a87008b06f465503e29886296545e",
    "on_success": "nothing",
    "previous_run_id": 48493865146,
@@ -60837,9 +60839,19 @@
    "title": "python3Packages.google-cloud-firestore: 2.34.1 -> 2.34.2"
   },
   "599574": {
+   "examined": 1,
+   "failed_at": "2026-12-11T01:07:31+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "839a11527e8485255fb7636cb5428d48410db289",
    "on_success": "nothing",
    "previous_run_id": 48493763894,
+   "reported_head": "839a11527e8485255fb7636cb5428d48410db289",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48681473031,
    "status": "dispatched",
@@ -62648,6 +62660,7 @@
    "title": "routedns: 1.0.4 -> 1.0.8"
   },
   "600371": {
+   "final": "cancelled after 4 hours",
    "head": "e6d80491953784abdce105ed1b56ea6444f803c4",
    "on_success": "nothing",
    "previous_run_id": null,
