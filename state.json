@@ -4145,8 +4145,17 @@
   },
   "543188": {
    "head": "ff962c1c168590c9db40964df54f1a70fca63eb3",
+   "on_success": "nothing",
    "previous_run_id": 44847594391,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48783628007,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T12:34:29+00:00",
    "title": "primesieve: 12.14 -> 13.0"
   },
   "543211": {
@@ -49177,8 +49186,17 @@
   },
   "595834": {
    "head": "ee86a488f3af2408e8f923e62bce370cc93155db",
+   "on_success": "nothing",
    "previous_run_id": 46614253656,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48783520299,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T12:33:47+00:00",
    "title": "proton-cli: 5.5.0 -> 5.8.0"
   },
   "595835": {
@@ -49323,8 +49341,17 @@
   },
   "595856": {
    "head": "1c20390660c899459bf55447e91c03e68af3c060",
+   "on_success": "nothing",
    "previous_run_id": 46610884694,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48783411710,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T12:33:05+00:00",
    "title": "pitchfork: 2.35.0 -> 2.38.0"
   },
   "595858": {
@@ -63598,7 +63625,17 @@
   },
   "600625": {
    "head": "9c593c4346e96f10a3dd79e866b30fffe6ebfdcf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48783307046,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T12:32:25+00:00",
    "title": "gsoap: 2.8.147 -> 2.8.148"
   },
   "600627": {
@@ -63617,13 +63654,24 @@
   },
   "600629": {
    "head": "ca68740090fe49eb791de5d99d3a60f569b87288",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48782680813,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T12:28:26+00:00",
    "title": "jolt-physics: 5.6.0 -> 5.7.0"
   },
   "600632": {
-   "head": "a95da7dfcf0d3ea32dd43229107c0c689358b535",
-   "status": "requeue",
-   "title": "pangolin-cli: 0.23.0 -> 0.24.2"
+   "reason": "has a result for the current head",
+   "status": "skipped",
+   "title": "pangolin-cli: 0.23.0 -> 0.24.2",
+   "tries": 0
   },
   "600634": {
    "head": "e9779895ac1dda084bfbcebca32eb7d6cc823241",
@@ -63757,9 +63805,19 @@
    "title": "python3Packages.pyghmi: 1.6.19 -> 1.6.20"
   },
   "600663": {
+   "examined": 1,
+   "failed_at": "2026-12-11T12:40:28+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "548baf3a7de64c2613c7c1d438bb8a47ea631195",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "548baf3a7de64c2613c7c1d438bb8a47ea631195",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48769165966,
    "status": "dispatched",
@@ -63916,10 +63974,14 @@
    "title": "rime-wanxiang: 18.2.1 -> 18.2.4"
   },
   "600693": {
+   "examined": 1,
    "head": "d9bab067b974597810ec58b3a343fa311be15590",
+   "no_runner_at": "2026-12-11T12:32:55+00:00",
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
+   "rerun": "no runner",
+   "rerun_after": "2026-12-11T13:02:55+00:00",
    "run_id": 48757470212,
    "status": "dispatched",
    "systems": [
