@@ -63615,12 +63615,30 @@
   },
   "600641": {
    "head": "4335c94ef5bd12aef753ad39f1d0c2ddae2770bb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758687137,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T09:55:22+00:00",
    "title": "simplebluez: 1.4.0 -> 1.5.0"
   },
   "600642": {
    "head": "cf18858bb2bc8f86345ed5fc71209be35ab61e60",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758578527,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T09:54:42+00:00",
    "title": "simpledbus: 1.4.0 -> 1.5.0"
   },
   "600643": {
@@ -63635,7 +63653,16 @@
   },
   "600646": {
    "head": "8e75760e0bc9b83d880aa57c6cd7a1b8eed545c0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758426463,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T09:53:45+00:00",
    "title": "vg: 1.78.0 -> 1.79.0"
   },
   "600657": {
@@ -63650,7 +63677,15 @@
   },
   "600664": {
    "head": "5228be4b03bab38d10dde577f97bba17b8628a45",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758277023,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux"
+   ],
+   "time": "2026-12-11T09:52:49+00:00",
    "title": "intel-vaapi-driver: 2.4.5 -> 2.4.6"
   },
   "600666": {
@@ -63665,47 +63700,136 @@
   },
   "600676": {
    "head": "62c24be088744eb391a14bcf1a8fa11f4c02fb71",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758118652,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:51:50+00:00",
    "title": "aver: 0.38.0 -> 0.39.0"
   },
   "600677": {
    "head": "dd36094d9fb486b40f28d397db5ae2cce6935561",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48758007935,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:51:08+00:00",
    "title": "python3Packages.python-sat: 1.9.dev15 -> 1.9.dev27"
   },
   "600680": {
    "head": "9c9364c7909213782388bb820e74fe380a71c7b7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757901689,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:50:28+00:00",
    "title": "phpExtensions.tideways: 5.48.0 -> 5.49.0"
   },
   "600684": {
    "head": "0430ac54c580980da4a3aa5473f0002892df1b61",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757786680,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T09:49:47+00:00",
    "title": "python3Packages.highdicom: 0.29.0 -> 0.29.1"
   },
   "600685": {
    "head": "ad5ba8f848662e158713a42eccdea7bf6178d326",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757683852,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:49:07+00:00",
    "title": "xmake: 3.1.2 -> 3.1.3"
   },
   "600689": {
    "head": "22e79e307702dc981639feb156750e8db2a84693",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757576463,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:48:25+00:00",
    "title": "rime-wanxiang: 18.2.1 -> 18.2.4"
   },
   "600693": {
    "head": "d9bab067b974597810ec58b3a343fa311be15590",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757470212,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:47:45+00:00",
    "title": "circleci-cli: 1.20.0 -> 1.23.0"
   },
   "600697": {
    "head": "a644280510241c91f05b3a0999293ed57c75c1be",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757350126,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:47:00+00:00",
    "title": "invoice2data: 1.0.1 -> 1.3.0"
   },
   "600700": {
    "head": "1ebf341cafb7c58d7edc27903b728d8e2c047bad",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48757249646,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T09:46:20+00:00",
    "title": "sketchybar-app-font: 3.0.37 -> 3.0.46"
   }
  }
