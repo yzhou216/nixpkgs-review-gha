@@ -63767,9 +63767,6 @@
   "600663": {
    "examined": 1,
    "failed_at": "2026-12-11T12:40:28+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "548baf3a7de64c2613c7c1d438bb8a47ea631195",
    "on_success": "nothing",
@@ -63850,10 +63847,6 @@
   "600677": {
    "examined": 1,
    "failed_at": "2026-12-11T11:00:50+00:00",
-   "failed_systems": [
-    "aarch64-linux",
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "dd36094d9fb486b40f28d397db5ae2cce6935561",
    "on_success": "nothing",
@@ -64168,13 +64161,23 @@
   },
   "600932": {
    "head": "50b2bf1d99c48f58da408dc589bcff08bb38c079",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48863273125,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T19:55:13+00:00",
    "title": "libretro.parallel-n64: 0-unstable-2026-12-01 -> 0-unstable-2026-12-10"
   },
   "600937": {
-   "head": "7099096d2b469870a72ac8dc88093435d3cad9e5",
-   "status": "requeue",
-   "title": "prusa-slicer: 2.9.7 -> 2.9.8"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "prusa-slicer: 2.9.7 -> 2.9.8",
+   "tries": 0
   },
   "600943": {
    "head": "38b32f1d7dd665ef9b8a5966ab6bacc7ec24edb6",
@@ -64183,37 +64186,87 @@
   },
   "600949": {
    "head": "93a9b0324164a5e78328d6b05cc4b27d22fe3c17",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48867826420,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T20:20:51+00:00",
    "title": "zsh-vi-mode: 0.12.0 -> 0.13.0"
   },
   "600952": {
    "head": "6e7182e77b832101bfb5981bab30c74e7d966efc",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48867305598,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T20:17:55+00:00",
    "title": "ymuse: 0.22 -> 0.23"
   },
   "600954": {
    "head": "eab010192a9b9355c4fb01d1b9dfedd7bdd3d818",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48863075162,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T19:54:05+00:00",
    "title": "wtp: 2.11.1 -> 2.11.2"
   },
   "600955": {
-   "head": "3ad228acaa1d6f85818bd221648fa714e8cca1cf",
-   "status": "requeue",
-   "title": "wowup-cf: 2.25.5 -> 2.26.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "wowup-cf: 2.25.5 -> 2.26.0",
+   "tries": 0
   },
   "600957": {
-   "head": "c68a4557c635b506ba410cb72ec2ead0ed507213",
-   "status": "requeue",
-   "title": "werf-bin: 3.14.0 -> 1.2.340"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "werf-bin: 3.14.0 -> 1.2.340",
+   "tries": 0
   },
   "600958": {
    "head": "1cc89f177738561a9c1c128ad4243832d7883630",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48862944010,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T19:53:20+00:00",
    "title": "cinnamon-screensaver: 6.8.1 -> 6.8.2"
   },
   "600959": {
    "head": "aa12daf841986d904e95892d8e569f0c48c274bf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48862824697,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-11T19:52:39+00:00",
    "title": "xapp: 3.4.3 -> 3.4.4"
   }
  }
