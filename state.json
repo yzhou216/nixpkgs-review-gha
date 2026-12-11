@@ -61044,8 +61044,17 @@
   },
   "599712": {
    "head": "e7d59aa793f884c2b9f4229637b2fa0df3f6e68a",
+   "on_success": "nothing",
    "previous_run_id": 48460351429,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48680581474,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:19:48+00:00",
    "title": "coc-texlab: 0-unstable-2026-10-14 -> 0-unstable-2026-12-05"
   },
   "599713": {
@@ -61066,8 +61075,17 @@
   },
   "599715": {
    "head": "ffee8d6f966fbcf8db0176c4e0084d5497a925aa",
+   "on_success": "nothing",
    "previous_run_id": 48460173111,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48679841145,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:14:52+00:00",
    "title": "coc-rust-analyzer: 0-unstable-2026-11-17 -> 0-unstable-2026-12-01"
   },
   "599718": {
@@ -61210,8 +61228,17 @@
   },
   "599799": {
    "head": "86327fe73dbed52551dc38fb1ad484f47a9a0072",
+   "on_success": "nothing",
    "previous_run_id": 48424629327,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48679583881,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:13:07+00:00",
    "title": "argo-rollouts: 1.10.2 -> 1.11.0"
   },
   "599807": {
@@ -61231,20 +61258,47 @@
   },
   "599820": {
    "head": "3166c218e0c6900e9b9ee7eaf7bdce5769540a7d",
+   "on_success": "nothing",
    "previous_run_id": 48411725637,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48679476996,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:12:25+00:00",
    "title": "ezstream: 1.0.2 -> 1.1.0"
   },
   "599823": {
    "head": "69a090ad40b971ebbe422037d6cf3bd87b7ea01e",
+   "on_success": "nothing",
    "previous_run_id": 48408927541,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48679350143,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:11:34+00:00",
    "title": "fping: 5.5 -> 5.6"
   },
   "599827": {
    "head": "13256a374eb5a86a20c694154a21a275b7b96a2d",
+   "on_success": "nothing",
    "previous_run_id": 48408796657,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48678935370,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:08:50+00:00",
    "title": "sslmate: 1.10.0 -> 1.10.1"
   },
   "599828": {
@@ -61360,8 +61414,17 @@
   },
   "599853": {
    "head": "fa819121b8c0d870313f3fb498e9abb34032bcd7",
+   "on_success": "nothing",
    "previous_run_id": 48408217859,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48678673620,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:07:06+00:00",
    "title": "libmsquic: 2.6.4 -> 2.6.5"
   },
   "599859": {
@@ -61437,20 +61500,47 @@
   },
   "599886": {
    "head": "7e0142bfccd92aef57165fa43c9c9ed84942ee3e",
+   "on_success": "nothing",
    "previous_run_id": 48360760967,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48678036537,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:03:08+00:00",
    "title": "manifold: 3.5.5 -> 4.0.0"
   },
   "599889": {
    "head": "c905b67a079520abfd6fb64b0831f3aab03fc289",
+   "on_success": "nothing",
    "previous_run_id": 48360621268,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48677779616,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:01:25+00:00",
    "title": "python3Packages.plugwise: 1.18.0 -> 1.17.1"
   },
   "599891": {
    "head": "d2af9167c564c7295a2feb2fc2543aae9f350140",
+   "on_success": "nothing",
    "previous_run_id": 48360470128,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48677676624,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-11T00:00:45+00:00",
    "title": "badkeys: 0.0.22 -> 0.0.23"
   },
   "599893": {
@@ -61485,8 +61575,17 @@
   },
   "599896": {
    "head": "019ef7fdb9170cbc90105dcf6b2cc93ca3f5eb66",
+   "on_success": "nothing",
    "previous_run_id": 48360058840,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 48677426041,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-10T23:59:02+00:00",
    "title": "sunxi-tools: 0-unstable-2026-11-24 -> 0-unstable-2026-12-08"
   },
   "599897": {
@@ -61755,9 +61854,19 @@
    "title": "cfspeedtest: 2.3.0 -> 2.3.1"
   },
   "600025": {
+   "examined": 1,
+   "failed_at": "2026-12-11T00:01:08+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "d778e30e49cdef837aa07a367e3cda46d26f967d",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "d778e30e49cdef837aa07a367e3cda46d26f967d",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48670556766,
    "status": "dispatched",
