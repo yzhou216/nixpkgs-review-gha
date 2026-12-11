@@ -61885,9 +61885,6 @@
   "600025": {
    "examined": 1,
    "failed_at": "2026-12-11T00:01:08+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "d778e30e49cdef837aa07a367e3cda46d26f967d",
    "on_success": "nothing",
@@ -62983,9 +62980,19 @@
    "title": "kubazip: 0.3.15 -> 0.3.16"
   },
   "600505": {
+   "examined": 1,
+   "failed_at": "2026-12-11T05:58:39+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "c0b999ef5c2150e1e3a14ff8381c10062fbcadaa",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "c0b999ef5c2150e1e3a14ff8381c10062fbcadaa",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48723416942,
    "status": "dispatched",
@@ -63087,8 +63094,7 @@
    "on_success": "nothing",
    "previous_run_id": null,
    "requeued": true,
-   "rerun": "setup",
-   "rerun_after": "2026-12-11T06:06:35+00:00",
+   "reran": "setup",
    "run_id": 48720997541,
    "status": "dispatched",
    "systems": [
@@ -63100,9 +63106,19 @@
    "title": "azure-cli: 2.93.0 -> 2.94.1"
   },
   "600527": {
+   "examined": 1,
+   "failed_at": "2026-12-11T06:06:48+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "24f7fef30dd3bd2168fca4aa7d7ef9c89c4b8716",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "24f7fef30dd3bd2168fca4aa7d7ef9c89c4b8716",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 48720768747,
    "status": "dispatched",
@@ -63129,6 +63145,8 @@
    "title": "pa-notify: 1.6.3 -> 1.7.0"
   },
   "600531": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "44200be485ac8103122462eb6a66cd9dd31d2143",
    "on_success": "nothing",
    "previous_run_id": null,
