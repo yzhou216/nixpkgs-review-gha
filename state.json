@@ -4144,6 +4144,7 @@
    "title": "python3Packages.pyghmi: 1.6.18 -> 1.6.19"
   },
   "543188": {
+   "final": "cancelled after 4 hours",
    "head": "ff962c1c168590c9db40964df54f1a70fca63eb3",
    "on_success": "nothing",
    "previous_run_id": 44847594391,
@@ -63624,6 +63625,8 @@
    "title": "havn: 0.3.10 -> 0.3.11"
   },
   "600625": {
+   "examined": 1,
+   "final": "review (aarch64-linux): Process completed with exit code 143.; review (x86_64-linux): Process completed with exit code 143.",
    "head": "9c593c4346e96f10a3dd79e866b30fffe6ebfdcf",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -63653,6 +63656,7 @@
    "title": "hyprshell: 4.10.10 -> 4.10.11"
   },
   "600629": {
+   "final": "cancelled after 4 hours",
    "head": "ca68740090fe49eb791de5d99d3a60f569b87288",
    "on_success": "nothing",
    "previous_run_id": null,
