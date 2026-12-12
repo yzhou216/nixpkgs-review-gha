@@ -64086,78 +64086,164 @@
   },
   "600832": {
    "head": "4ceb505398a3dcb1ec88132171e6ed0946f595f5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48940956077,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:19:56+00:00",
    "title": "kubectl-node-shell: 1.11.0 -> 1.12.0"
   },
   "600836": {
-   "head": "0fd39e61f62d4b33c008cb14d6274cc1c2598752",
-   "status": "requeue",
-   "title": "jwtinfo: 0.7.0 -> 0.8.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "jwtinfo: 0.7.0 -> 0.8.0",
+   "tries": 0
   },
   "600843": {
    "head": "11fe83708160c3310caf349d56653c42581881c5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48940837568,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:18:32+00:00",
    "title": "jdt-language-server: 1.63.0 -> 1.64.0"
   },
   "600856": {
    "head": "eeaa07309b97b7f1d1d3ba24f3fd5e11bf7106eb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48940775028,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:17:49+00:00",
    "title": "libwpg: 0.3.4 -> 0.3.5"
   },
   "600857": {
-   "head": "80878d7ccb6ae4630f1d8677b742f71385f5f039",
-   "status": "requeue",
-   "title": "cargo-clean-recursive: 1.1.1 -> 1.2.1"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "cargo-clean-recursive: 1.1.1 -> 1.2.1",
+   "tries": 0
   },
   "600889": {
    "head": "fec543fcab0974a6677ac46a4989e48bf9c963a7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48940712700,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:17:08+00:00",
    "title": "python3Packages.oci: 2.192.0 -> 2.194.0"
   },
   "600895": {
    "head": "c912affeb576d542a11e52bb2039c73cd1cbd501",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48940464068,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:14:19+00:00",
    "title": "fence: 0.1.67 -> 0.1.69"
   },
   "600900": {
    "head": "2d19665cced4b2068a89996a84e52f91a353be4e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48939921739,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux"
+   ],
+   "time": "2026-12-12T06:08:07+00:00",
    "title": "unsloth-desktop: 0.1.926-beta -> 0.1.933-beta"
   },
   "600902": {
    "head": "e423e507e6ffec65ded3fe63d7662e106fe4ccef",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48939628931,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:04:54+00:00",
    "title": "musescore-evolution: 3.7.0-unstable-2026-11-24 -> 3.7.0-unstable-2026-12-11"
   },
   "600905": {
-   "head": "25ef34e8dda4dbfc9ffb7d876487b12d8f7c2b5e",
-   "status": "requeue",
-   "title": "mdschema: 0.16.0 -> 0.17.0"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "mdschema: 0.16.0 -> 0.17.0",
+   "tries": 0
   },
   "600908": {
-   "head": "7650e77414561690cf2f84a7adee1b7721e43c88",
-   "status": "requeue",
-   "title": "cgtcalc: 0.1.0-unstable-2026-11-26 -> 0.1.0-unstable-2026-12-03"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "cgtcalc: 0.1.0-unstable-2026-11-26 -> 0.1.0-unstable-2026-12-03",
+   "tries": 0
   },
   "600910": {
-   "head": "2ed79d7a34bddd6b50979c84a8871a9ac5251bd8",
-   "status": "requeue",
-   "title": "ultimate-doom-builder: 4348 -> 4350"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "ultimate-doom-builder: 4348 -> 4350",
+   "tries": 0
   },
   "600912": {
-   "head": "4058aa1a7e2c32cd29528bf294f377e871a2dfbd",
-   "status": "requeue",
-   "title": "terraform-providers.opentelekomcloud_opentelekomcloud: 1.37.14 -> 1.37.15"
+   "reason": "draft",
+   "status": "skipped",
+   "title": "terraform-providers.opentelekomcloud_opentelekomcloud: 1.37.14 -> 1.37.15",
+   "tries": 0
   },
   "600930": {
    "head": "f4a75355e9b56c655cff94e4e081062dc573b6cf",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48939570627,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:04:14+00:00",
    "title": "python3Packages.openai-agents: 0.26.1 -> 0.27.0"
   },
   "600931": {
-   "head": "4dda38f7a0361e5b9b775610d610e0ab3714244f",
-   "status": "requeue",
-   "title": "terraform-providers.newrelic_newrelic: 3.102.2 -> 3.102.4"
+   "reason": "draft",
+   "status": "skipped",
+   "title": "terraform-providers.newrelic_newrelic: 3.102.2 -> 3.102.4",
+   "tries": 0
   },
   "600932": {
    "final": "no runner, a review job waited for one until the 4-hour cutoff",
@@ -64181,8 +64267,18 @@
    "tries": 0
   },
   "600943": {
-   "head": "38b32f1d7dd665ef9b8a5966ab6bacc7ec24edb6",
-   "status": "requeue",
+   "head": "cc562dd6fdea3b2e18dcbc64e73d7d100c4e93c8",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 48939514774,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-12T06:03:37+00:00",
    "title": "shelfmark: 1.7.2 -> 1.8.0"
   },
   "600949": {
