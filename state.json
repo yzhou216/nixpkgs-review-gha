@@ -64157,6 +64157,7 @@
    "title": "python3Packages.oci: 2.192.0 -> 2.194.0"
   },
   "600895": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "c912affeb576d542a11e52bb2039c73cd1cbd501",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64186,6 +64187,7 @@
    "title": "unsloth-desktop: 0.1.926-beta -> 0.1.933-beta"
   },
   "600902": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "e423e507e6ffec65ded3fe63d7662e106fe4ccef",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64225,6 +64227,7 @@
    "tries": 0
   },
   "600930": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "f4a75355e9b56c655cff94e4e081062dc573b6cf",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64267,6 +64270,7 @@
    "tries": 0
   },
   "600943": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "cc562dd6fdea3b2e18dcbc64e73d7d100c4e93c8",
    "on_success": "nothing",
    "previous_run_id": null,
