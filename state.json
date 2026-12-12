@@ -64160,6 +64160,7 @@
    "title": "terraform-providers.newrelic_newrelic: 3.102.2 -> 3.102.4"
   },
   "600932": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "50b2bf1d99c48f58da408dc589bcff08bb38c079",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64185,6 +64186,7 @@
    "title": "shelfmark: 1.7.2 -> 1.8.0"
   },
   "600949": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "93a9b0324164a5e78328d6b05cc4b27d22fe3c17",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64200,6 +64202,7 @@
    "title": "zsh-vi-mode: 0.12.0 -> 0.13.0"
   },
   "600952": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "6e7182e77b832101bfb5981bab30c74e7d966efc",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64215,6 +64218,7 @@
    "title": "ymuse: 0.22 -> 0.23"
   },
   "600954": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "eab010192a9b9355c4fb01d1b9dfedd7bdd3d818",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64242,6 +64246,7 @@
    "tries": 0
   },
   "600958": {
+   "final": "no runner, a review job waited for one until the 4-hour cutoff",
    "head": "1cc89f177738561a9c1c128ad4243832d7883630",
    "on_success": "nothing",
    "previous_run_id": null,
