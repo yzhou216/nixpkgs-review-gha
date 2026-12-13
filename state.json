@@ -65012,27 +65012,77 @@
   },
   "601655": {
    "head": "d0a0c52f80f5f3b0387603f6235f41b1e4981d22",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49169253453,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-13T21:57:08+00:00",
    "title": "rust-rover: 2026.3.1.1 -> 2026.3.2"
   },
   "601656": {
    "head": "ea726546399df7571945bdbdc3431d70d9cb7ec5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49169080470,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-13T21:55:25+00:00",
    "title": "ruby-mine: 2026.3.0.1 -> 2026.3.1"
   },
   "601657": {
    "head": "0c937b727de0189bc891f4088b935aafbb66640c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49168728479,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-13T21:51:59+00:00",
    "title": "pycharm: 2026.3.0.2 -> 2026.3.1"
   },
   "601662": {
    "head": "d4cc4d3e7c8bad42775fa63b43e1befd2829b0dc",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49168661283,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-13T21:51:20+00:00",
    "title": "sub-store: 2.44.37 -> 2.44.51"
   },
   "601665": {
    "head": "628edf3bfb46942d884efa6df53d68162a2347c5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49168532655,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-13T21:50:08+00:00",
    "title": "python3Packages.galois: 0.4.12 -> 0.4.13"
   },
   "601667": {
