@@ -49573,9 +49573,19 @@
    "title": "rofi-unwrapped: 2.1.1 -> 2.1.2"
   },
   "595894": {
+   "examined": 1,
+   "failed_at": "2026-12-13T14:00:22+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "efc7140ee8c3fe415237cd1440b6394ec800d4a1",
    "on_success": "nothing",
    "previous_run_id": 46604726931,
+   "reported_head": "efc7140ee8c3fe415237cd1440b6394ec800d4a1",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49117086139,
    "status": "dispatched",
@@ -64199,9 +64209,19 @@
    "tries": 0
   },
   "600805": {
+   "examined": 1,
+   "failed_at": "2026-12-13T13:57:05+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "33d3a86c384bad8c37defb69bb9aed42dc3ce2cf",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "33d3a86c384bad8c37defb69bb9aed42dc3ce2cf",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49115889266,
    "status": "dispatched",
