@@ -64699,12 +64699,32 @@
   },
   "601318": {
    "head": "1474867e7e8d3463f9aec6f650aed0993073333f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49202531437,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:02:36+00:00",
    "title": "clj-kondo: 2026.12.01 -> 2026.12.07"
   },
   "601320": {
    "head": "c90472c2b6d5d457fbfe395b0fb2037c80078c40",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49201856183,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:56:39+00:00",
    "title": "grafanaPlugins.grafana-pyroscope-app: 3.2.0 -> 3.2.2"
   },
   "601325": {
@@ -64723,17 +64743,47 @@
   },
   "601328": {
    "head": "15994d5f75c2606b73913f34aadd9865e4cb7e85",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49201179231,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:50:42+00:00",
    "title": "uftp: 5.0.4 -> 5.0.5"
   },
   "601367": {
    "head": "e922bd455515bcde816518a2084826377ad8a830",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49200500979,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:44:45+00:00",
    "title": "mihomo: 1.19.34 -> 1.19.35"
   },
   "601370": {
    "head": "a4cca8ab3f87da20f955290dd4b2c058047a8e05",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49199945617,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:39:50+00:00",
    "title": "quarkus: 3.40.1.1 -> 4.0.2"
   },
   "601376": {
@@ -64752,9 +64802,19 @@
    "title": "mongodb-ce: 8.3.17 -> 8.3.18"
   },
   "601379": {
+   "examined": 1,
+   "failed_at": "2026-12-14T03:01:56+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "64ccb8fe64850e7721c098811dd951f7aefa9753",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "64ccb8fe64850e7721c098811dd951f7aefa9753",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49198132006,
    "status": "dispatched",
@@ -64796,6 +64856,8 @@
    "title": "art: 1.26.11 -> 1.26.12"
   },
   "601407": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "eb60b13c0969961e0353cf2a315c5c738cb2b07d",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -65810,10 +65872,6 @@
   "601805": {
    "examined": 1,
    "failed_at": "2026-12-13T21:02:00+00:00",
-   "failed_systems": [
-    "aarch64-linux",
-    "x86_64-linux"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "0c586e212db567fb2631be4e7857218d8c9fd446",
    "on_success": "nothing",
@@ -65881,9 +65939,6 @@
   "601822": {
    "examined": 1,
    "failed_at": "2026-12-13T20:57:05+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "177eeb03e851a57dcc6fc64f60cae71cb9b99339",
    "on_success": "nothing",
@@ -65950,9 +66005,6 @@
   "601847": {
    "examined": 1,
    "failed_at": "2026-12-13T20:43:31+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "91c837e7e27e52c21745efb228fa7b02d51139dd",
    "on_success": "nothing",
@@ -66035,9 +66087,6 @@
   "601908": {
    "examined": 1,
    "failed_at": "2026-12-13T20:37:52+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "d31212be753e391693da96e235a07237d004f34d",
    "on_success": "nothing",
