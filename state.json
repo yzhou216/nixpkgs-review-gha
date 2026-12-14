@@ -64515,17 +64515,47 @@
   },
   "601109": {
    "head": "2d8de5e287e548af47f3e0df3ae2b7ea68751a59",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49213059894,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:32:51+00:00",
    "title": "fdupes: 2.4.0 -> 2.5.2"
   },
   "601124": {
    "head": "c8218e312158386cd3832261d0999abe1edc3113",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49212985360,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:32:11+00:00",
    "title": "python3Packages.pyannote-metrics: 4.2.0 -> 4.3.0"
   },
   "601130": {
    "head": "9d0510bd1eb917842121e1a66aa70e83720c9fb4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49212535776,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:28:27+00:00",
    "title": "python3Packages.libknot: 3.6.2 -> 3.6.3"
   },
   "601147": {
@@ -64558,27 +64588,87 @@
   },
   "601162": {
    "head": "056f08286d73cafc9c742e9769b105f31f0ef74b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49212322136,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:26:34+00:00",
    "title": "alembic: 1.8.12 -> 1.8.13"
   },
   "601163": {
    "head": "f3a5d6099c7de13466cfabaf2430bdb909de76ff",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49211878206,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:22:49+00:00",
    "title": "jqp: 0.8.0 -> 0.9.0"
   },
   "601169": {
    "head": "ee3a8e452594f9913df2ec9c5cec412265f330d7",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49211546588,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:20:06+00:00",
    "title": "nbxplorer: 2.6.25 -> 2.6.26"
   },
   "601172": {
    "head": "d8b9e876687d0438dce6439fbebad1c776bc0fe9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49211082313,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:16:13+00:00",
    "title": "sonoscli: 0.3.6 -> 0.4.0"
   },
   "601173": {
+   "examined": 1,
+   "failed_at": "2026-12-14T04:28:10+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "775025418803584c22d32d90879739df1f50eca4",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "reported_head": "775025418803584c22d32d90879739df1f50eca4",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
+   "requeued": true,
+   "run_id": 49210869333,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:14:30+00:00",
    "title": "secrethound: 1.3.3 -> 1.3.4"
   },
   "601178": {
@@ -64610,7 +64700,17 @@
   },
   "601189": {
    "head": "ab4ea9c39d2395ea878e3ca7decdf285d56a7843",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49210401379,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:10:35+00:00",
    "title": "krep: 3.1.0 -> 4.0.0"
   },
   "601208": {
@@ -64629,9 +64729,19 @@
    "title": "famistudio: 4.5.4 -> 4.5.5"
   },
   "601215": {
+   "examined": 1,
+   "failed_at": "2026-12-14T04:19:46+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "5cdb032e0a17b30d4e4278ddfa18415771b36b7f",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "5cdb032e0a17b30d4e4278ddfa18415771b36b7f",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49209535071,
    "status": "dispatched",
