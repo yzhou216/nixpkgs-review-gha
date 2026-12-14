@@ -64825,22 +64825,62 @@
   },
   "601502": {
    "head": "d8bb093434fd071c4b16d81a258c0da101572e88",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49192478944,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:33:25+00:00",
    "title": "exhaustive: 0.17.1 -> 0.18.0"
   },
   "601504": {
    "head": "e8cb05b79cd35bef26ff2fc4738eef3374518d73",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49192179459,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:30:42+00:00",
    "title": "eigenmath: 351 -> 352"
   },
   "601517": {
    "head": "97e2adf7a7d53f81926872e1d189587b5ab08975",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49191646700,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:25:49+00:00",
    "title": "positron-bin: 2026.11.1-4 -> 2026.12.0-353"
   },
   "601535": {
    "head": "7b7c0ab9160d6ff4e0d2f1d8f2d8ed7f5cbf53e5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49191092557,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:20:51+00:00",
    "title": "temporal-ui-server: 2.58.1 -> 2.60.1"
   },
   "601545": {
