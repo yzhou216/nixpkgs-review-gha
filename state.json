@@ -64996,6 +64996,7 @@
    "title": "xpraWithNvenc: 7.0 -> 7.0.2"
   },
   "601162": {
+   "final": "cancelled after 4 hours",
    "head": "056f08286d73cafc9c742e9769b105f31f0ef74b",
    "on_success": "nothing",
    "previous_run_id": null,
