@@ -50420,9 +50420,21 @@
    "title": "cine: 1.8.8 -> 1.9.3"
   },
   "596201": {
+   "examined": 1,
+   "failed_at": "2026-12-14T09:21:17+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "x86_64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "93c42c2e8f42a0cf31c2baad1eddc2062de2e308",
    "on_success": "nothing",
    "previous_run_id": 46790348895,
+   "reported_head": "93c42c2e8f42a0cf31c2baad1eddc2062de2e308",
+   "reported_systems": [
+    "aarch64-darwin",
+    "x86_64-linux"
+   ],
    "requeued": true,
    "run_id": 49231432123,
    "status": "dispatched",
@@ -65465,9 +65477,6 @@
   "601379": {
    "examined": 1,
    "failed_at": "2026-12-14T03:01:56+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "64ccb8fe64850e7721c098811dd951f7aefa9753",
    "on_success": "nothing",
