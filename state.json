@@ -64738,17 +64738,47 @@
   },
   "601376": {
    "head": "cfe1804daa8bb694e6999ed07df6ca5bc2ff0259",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49199045840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:31:50+00:00",
    "title": "mongodb-ce: 8.3.17 -> 8.3.18"
   },
   "601379": {
    "head": "64ccb8fe64850e7721c098811dd951f7aefa9753",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49198132006,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:23:56+00:00",
    "title": "python3Packages.nrf-ota: 0.4.0 -> 0.6.0"
   },
   "601380": {
    "head": "7c9b42333a18b9b214e53d8ec19a13d808ec777f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49197572976,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:19:00+00:00",
    "title": "elinks: 0.20.0 -> 0.20.1"
   },
   "601397": {
@@ -64767,7 +64797,17 @@
   },
   "601407": {
    "head": "eb60b13c0969961e0353cf2a315c5c738cb2b07d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49196891736,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:13:05+00:00",
    "title": "ocamlPackages.charon: 2026.12.06 -> 2026.12.11"
   },
   "601408": {
@@ -64786,12 +64826,32 @@
   },
   "601412": {
    "head": "671c3d0c09bef18d7568cc4fd0299db3ac338311",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49196816742,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:12:25+00:00",
    "title": "python3Packages.pysigma-backend-splunk: 3.1.0 -> 3.2.0"
   },
   "601414": {
    "head": "f3f2c34c9c417fca18a506d8dd07bbcae5186f69",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49196383519,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:08:41+00:00",
    "title": "statix: 0.6.0-unstable-2026-11-20 -> push-unstable-2026-12-11"
   },
   "601416": {
@@ -66219,9 +66279,6 @@
   "601976": {
    "examined": 1,
    "failed_at": "2026-12-13T20:23:41+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "642056daee89e4cb5c0908a33a78bcce2afeac93",
    "on_success": "nothing",
