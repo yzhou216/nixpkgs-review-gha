@@ -64428,12 +64428,32 @@
   },
   "601047": {
    "head": "16638a203b5cd9df8cdb608ecf3d79248f9a7de8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49216926926,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:06:25+00:00",
    "title": "emmet-language-server: 2.8.0 -> 2.8.1"
   },
   "601058": {
    "head": "320510a33f42cf2ad4c0119b716afa1f844ed5fd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49216849723,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:05:45+00:00",
    "title": "python3Packages.pynmeagps: 1.2.0 -> 1.2.1"
   },
   "601059": {
@@ -64452,12 +64472,32 @@
   },
   "601069": {
    "head": "9cd3b9a080bb30e7e43e72b03002b77642cd3d70",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49216649663,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:04:02+00:00",
    "title": "python3Packages.python-engineio: 4.15.1 -> 4.15.3"
   },
   "601076": {
    "head": "bda03e2ed77b575e03295b9a490aa21c1486b0de",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49216174510,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:00:07+00:00",
    "title": "python3Packages.hstspreload: 2026.11.1 -> 2026.12.1"
   },
   "601087": {
@@ -64476,7 +64516,17 @@
   },
   "601089": {
    "head": "4027b527ab8b4d16e4c9502638369084edc061f5",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49215640050,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:55:21+00:00",
    "title": "irust: 1.77.1 -> 1.77.2"
   },
   "601090": {
@@ -64495,22 +64545,62 @@
   },
   "601091": {
    "head": "7963ce2d1d5107d0ec72a4c8bd515bdcb6e55458",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49215209640,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:51:36+00:00",
    "title": "otel-desktop-viewer: 0.9.0 -> 0.9.1"
   },
   "601101": {
    "head": "154ede2750a96f35451fc8b280beec2b7449a323",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49214417535,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:44:39+00:00",
    "title": "grafana-alloy: 1.22.0 -> 1.22.1"
   },
   "601103": {
    "head": "975b93bf51796a04c81d34b8332ef53cc796266c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49214205253,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:42:47+00:00",
    "title": "grafanaPlugins.yesoreyeram-infinity-datasource: 4.1.8 -> 4.1.9"
   },
   "601108": {
    "head": "1cb37f4942f8d0443a773209eaa6f61c5674c8a8",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49214009279,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:41:04+00:00",
    "title": "asciidoctorj: 3.0.1 -> 3.1.0"
   },
   "601109": {
