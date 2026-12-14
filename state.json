@@ -64650,22 +64650,62 @@
   },
   "601235": {
    "head": "6ebd9ce5ea45b18e6261ee9217dd72ffac3a88f1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49206282463,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:34:41+00:00",
    "title": "ccache: 4.14.3 -> 4.14.4"
   },
   "601237": {
    "head": "4e603a8e167868c0529d8a4f328cb1f33536d2aa",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49206097219,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:33:03+00:00",
    "title": "webpack-cli: 7.3.1 -> 7.3.3"
   },
   "601239": {
    "head": "c78069e993675ee6ea02131b31c8520568e3842d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49205661556,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:29:19+00:00",
    "title": "grafanaPlugins.marcusolsson-json-datasource: 1.4.5 -> 1.4.6"
   },
   "601268": {
    "head": "66fb91134bbdfd9e57ab06f51563d2387fbac846",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49205226126,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:25:24+00:00",
    "title": "jackett: 0.25.72 -> 0.25.143"
   },
   "601277": {
@@ -64684,17 +64724,47 @@
   },
   "601284": {
    "head": "3e4da6e598a94e931ebe9e1aabba77e2d4954241",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49204904483,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:22:41+00:00",
    "title": "gogup: 1.11.0 -> 1.12.2"
   },
   "601285": {
    "head": "419317abf9dc3c84da9e45122f1d9c0b595ceef6",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49204684792,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:20:49+00:00",
    "title": "ginkgo: 2.35.0 -> 2.36.0"
   },
   "601293": {
    "head": "51aea69399f755ff84f96fbd10a3c35554531db1",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49203621919,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:11:50+00:00",
    "title": "python3Packages.marko: 2.2.5 -> 2.2.6"
   },
   "601318": {
@@ -65803,9 +65873,6 @@
   "601786": {
    "examined": 1,
    "failed_at": "2026-12-13T21:31:57+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "ed096b2b99b2812554c541bd3cc4bb7fa45f936c",
    "on_success": "nothing",
