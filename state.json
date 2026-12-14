@@ -64615,37 +64615,107 @@
   },
   "601208": {
    "head": "34c9349195d2ce651bc4da90082a61d5341e0802",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49209964231,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:06:53+00:00",
    "title": "famistudio: 4.5.4 -> 4.5.5"
   },
   "601215": {
    "head": "5cdb032e0a17b30d4e4278ddfa18415771b36b7f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49209535071,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T04:03:08+00:00",
    "title": "gocron: 0.14.3 -> 0.15.1"
   },
   "601216": {
    "head": "0d306500c4190a9efdaa42da2c56afa5e2e6295a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49208964603,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:58:12+00:00",
    "title": "stakk: 3.0.10 -> 3.0.12"
   },
   "601220": {
    "head": "d82d24c2a17b21dbbb759889b6ae9ccc0c7470bd",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49208776997,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:56:30+00:00",
    "title": "python3Packages.wikipedia-api: 0.16.0 -> 0.17.0"
   },
   "601221": {
    "head": "1aa9ec8be9ad0b3e76c853578dc3b1a3ea40d97a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49208100889,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:50:33+00:00",
    "title": "sysdig-cli-scanner: 1.33.0 -> 1.34.0"
   },
   "601229": {
    "head": "d9b89af4b9e4cd50eed85d8056faebf62a6b65bc",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49207544865,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:45:37+00:00",
    "title": "psst: 0-unstable-2026-08-18 -> 0-unstable-2026-12-08"
   },
   "601233": {
    "head": "0d91b52df077327b98959c4c410f6b1f19a6478b",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49206856040,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T03:39:40+00:00",
    "title": "python3Packages.qiskit: 2.6.2 -> 2.6.3"
   },
   "601235": {
