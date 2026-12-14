@@ -64306,8 +64306,17 @@
   },
   "600954": {
    "head": "eab010192a9b9355c4fb01d1b9dfedd7bdd3d818",
+   "on_success": "nothing",
    "previous_run_id": 48863075162,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49224578081,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:07:37+00:00",
    "title": "wtp: 2.11.1 -> 2.11.2"
   },
   "600955": {
@@ -64354,7 +64363,17 @@
   },
   "600961": {
    "head": "b6f12563c8cd82f5d0f8a24201a9017d1479aa01",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49224360703,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:05:55+00:00",
    "title": "helm-docs: 1.15.0 -> 1.15.1"
   },
   "600972": {
@@ -64373,22 +64392,62 @@
   },
   "600984": {
    "head": "ef15b6052b8e2a8ef5b283be6ec2ee1d6051c151",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49223994466,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:03:01+00:00",
    "title": "mpc: 0.35 -> 0.36"
   },
   "600990": {
    "head": "36f2fb6cade407a82907c829e62552abc9b542d0",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49223776675,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:01:17+00:00",
    "title": "freerdp: 3.34.0 -> 3.34.2"
   },
   "601017": {
    "head": "9bf10677a909435d912ab22bb7651311617a667f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49223683981,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:00:37+00:00",
    "title": "python3Packages.zeep: 4.3.3 -> 5.0.0"
   },
   "601022": {
    "head": "4635999df16bec64fc84c8500a93097df005048e",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49223328768,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:57:44+00:00",
    "title": "bitrise: 3.5.0 -> 3.6.0"
   },
   "601024": {
@@ -64399,7 +64458,17 @@
   },
   "601033": {
    "head": "3dea69246e5a2e0fc3519123da68ddecd7d44db9",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49223127075,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:56:02+00:00",
    "title": "argonaut: 2.20.0 -> 2.20.1"
   },
   "601035": {
@@ -65302,6 +65371,7 @@
    "title": "postcss: 8.5.33 -> 8.5.35"
   },
   "601448": {
+   "final": "cancelled after 4 hours",
    "head": "26ac5ab85fcc08a09c808b4a46b29b6ffdfeb39d",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -65332,6 +65402,7 @@
    "title": "grafanaPlugins.grafana-github-datasource: 2.11.1 -> 2.12.0"
   },
   "601464": {
+   "final": "cancelled after 4 hours",
    "head": "7d0026519ee0132c37c51663181ee4f2e4bd9764",
    "on_success": "nothing",
    "previous_run_id": null,
