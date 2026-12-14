@@ -50629,8 +50629,17 @@
   },
   "596308": {
    "head": "b2b1474923802be836fd79286dd04c7da1fbc113",
+   "on_success": "nothing",
    "previous_run_id": 46786747713,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49230492334,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:52:21+00:00",
    "title": "telepresence2: 2.33.3 -> 2.34.1"
   },
   "596309": {
@@ -50983,8 +50992,17 @@
   },
   "596407": {
    "head": "e8b90acb37b514339e403f9451f8655d09037369",
+   "on_success": "nothing",
    "previous_run_id": 47015588469,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49229960137,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:48:25+00:00",
    "title": "lemminx: 0.31.2 -> 0.40.1"
   },
   "596421": {
@@ -51067,8 +51085,17 @@
   },
   "596446": {
    "head": "eb5b24b8238d031af4f0a697f5b993862a077941",
+   "on_success": "nothing",
    "previous_run_id": 47011494528,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49229733741,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:46:43+00:00",
    "title": "cloudlog: 2.9.0 -> 3.1.0"
   },
   "596448": {
@@ -51234,8 +51261,17 @@
   },
   "596556": {
    "head": "d5f4b15a44e2c2314d2fe693dc89fc4987742611",
+   "on_success": "nothing",
    "previous_run_id": 47007644234,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49229492030,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:45:00+00:00",
    "title": "openscadPackages.bosl2: 2.0.787 -> 2.0.791"
   },
   "596560": {
@@ -52119,8 +52155,17 @@
   },
   "596892": {
    "head": "fc6a52d7070245bc9ddc8cc2ae25ed1d8600adf4",
+   "on_success": "nothing",
    "previous_run_id": 47081773763,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49228972149,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:41:04+00:00",
    "title": "bluemap: 5.29 -> 5.31"
   },
   "596893": {
