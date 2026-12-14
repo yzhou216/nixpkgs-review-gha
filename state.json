@@ -52140,8 +52140,17 @@
   },
   "596894": {
    "head": "38eb78ebbea8e5167651ad6f8145ce13aaf2b7ea",
+   "on_success": "nothing",
    "previous_run_id": 47080089607,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49228737369,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:39:22+00:00",
    "title": "civo: 1.6.1 -> 1.8.0"
   },
   "596896": {
@@ -64139,8 +64148,17 @@
   },
   "600832": {
    "head": "4ceb505398a3dcb1ec88132171e6ed0946f595f5",
+   "on_success": "nothing",
    "previous_run_id": 48940956077,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49228217960,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:35:27+00:00",
    "title": "kubectl-node-shell: 1.11.0 -> 1.12.0"
   },
   "600836": {
@@ -64151,14 +64169,32 @@
   },
   "600843": {
    "head": "11fe83708160c3310caf349d56653c42581881c5",
+   "on_success": "nothing",
    "previous_run_id": 48940837568,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49227693073,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:31:31+00:00",
    "title": "jdt-language-server: 1.63.0 -> 1.64.0"
   },
   "600856": {
    "head": "eeaa07309b97b7f1d1d3ba24f3fd5e11bf7106eb",
+   "on_success": "nothing",
    "previous_run_id": 48940775028,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49227601235,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:30:52+00:00",
    "title": "libwpg: 0.3.4 -> 0.3.5"
   },
   "600857": {
@@ -64185,8 +64221,17 @@
   },
   "600895": {
    "head": "c912affeb576d542a11e52bb2039c73cd1cbd501",
+   "on_success": "nothing",
    "previous_run_id": 48940464068,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49227493999,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:30:10+00:00",
    "title": "fence: 0.1.67 -> 0.1.69"
   },
   "600900": {
@@ -64205,8 +64250,17 @@
   },
   "600902": {
    "head": "e423e507e6ffec65ded3fe63d7662e106fe4ccef",
+   "on_success": "nothing",
    "previous_run_id": 48939628931,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49227403840,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:29:31+00:00",
    "title": "musescore-evolution: 3.7.0-unstable-2026-11-24 -> 3.7.0-unstable-2026-12-11"
   },
   "600905": {
@@ -64278,8 +64332,17 @@
   },
   "600943": {
    "head": "cc562dd6fdea3b2e18dcbc64e73d7d100c4e93c8",
+   "on_success": "nothing",
    "previous_run_id": 48939514774,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49226890094,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:25:35+00:00",
    "title": "shelfmark: 1.7.2 -> 1.8.0"
   },
   "600949": {
@@ -64300,8 +64363,17 @@
   },
   "600952": {
    "head": "6e7182e77b832101bfb5981bab30c74e7d966efc",
+   "on_success": "nothing",
    "previous_run_id": 48867305598,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49224796431,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:09:21+00:00",
    "title": "ymuse: 0.22 -> 0.23"
   },
   "600954": {
@@ -64406,9 +64478,19 @@
    "title": "mpc: 0.35 -> 0.36"
   },
   "600990": {
+   "examined": 1,
+   "failed_at": "2026-12-14T06:17:13+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "36f2fb6cade407a82907c829e62552abc9b542d0",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "36f2fb6cade407a82907c829e62552abc9b542d0",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49223776675,
    "status": "dispatched",
@@ -64421,6 +64503,8 @@
    "title": "freerdp: 3.34.0 -> 3.34.2"
   },
   "601017": {
+   "examined": 1,
+   "final": "report: Process completed with exit code 1.",
    "head": "9bf10677a909435d912ab22bb7651311617a667f",
    "on_success": "nothing",
    "previous_run_id": null,
@@ -64457,9 +64541,19 @@
    "tries": 0
   },
   "601033": {
+   "examined": 1,
+   "failed_at": "2026-12-14T06:08:41+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "3dea69246e5a2e0fc3519123da68ddecd7d44db9",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "3dea69246e5a2e0fc3519123da68ddecd7d44db9",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49223127075,
    "status": "dispatched",
@@ -64560,9 +64654,23 @@
    "title": "mir: 2.31.0 -> 2.32.0"
   },
   "601069": {
+   "examined": 1,
+   "failed_at": "2026-12-14T06:06:27+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "9cd3b9a080bb30e7e43e72b03002b77642cd3d70",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "9cd3b9a080bb30e7e43e72b03002b77642cd3d70",
+   "reported_systems": [
+    "aarch64-darwin",
+    "aarch64-linux",
+    "x86_64-linux"
+   ],
    "requeued": true,
    "run_id": 49216649663,
    "status": "dispatched",
@@ -65777,9 +65885,6 @@
   "601647": {
    "examined": 1,
    "failed_at": "2026-12-14T00:29:16+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "ecaef0349408b8bbd17d6ea169110ba895daf24a",
    "on_success": "nothing",
