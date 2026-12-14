@@ -64392,9 +64392,10 @@
    "title": "bitrise: 3.5.0 -> 3.6.0"
   },
   "601024": {
-   "head": "cfe2ff232569ac7e0dde37d0a631ff286998bc9d",
-   "status": "requeue",
-   "title": "python3Packages.types-regex: 2026.11.25.20261127 -> 2026.12.8.20261209"
+   "reason": "not open",
+   "status": "skipped",
+   "title": "python3Packages.types-regex: 2026.11.25.20261127 -> 2026.12.8.20261209",
+   "tries": 0
   },
   "601033": {
    "head": "3dea69246e5a2e0fc3519123da68ddecd7d44db9",
@@ -64795,32 +64796,92 @@
   },
   "601416": {
    "head": "630f3a9a1e4054eb7b5abb116851c5f2e322fdad",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49195713009,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:02:43+00:00",
    "title": "postcss: 8.5.33 -> 8.5.35"
   },
   "601448": {
    "head": "26ac5ab85fcc08a09c808b4a46b29b6ffdfeb39d",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49195640377,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T02:02:03+00:00",
    "title": "emhash: 1.3.0 -> 1.4.1"
   },
   "601451": {
    "head": "68d492c0f5cd2e57ff7cb603c9bb9bf6e3fc828c",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49195107610,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:57:17+00:00",
    "title": "grafanaPlugins.grafana-github-datasource: 2.11.1 -> 2.12.0"
   },
   "601464": {
    "head": "7d0026519ee0132c37c51663181ee4f2e4bd9764",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49194315471,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:50:09+00:00",
    "title": "svelte-language-server: 0.18.8 -> 0.19.0"
   },
   "601470": {
    "head": "d0f89bd445f0a84b9645694f856b52b453f670c3",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49193948866,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:46:47+00:00",
    "title": "tuptime: 5.2.6 -> 5.2.7"
   },
   "601475": {
    "head": "13d9acb816962acc13436fe6fb82a6a39c676516",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49193798636,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:45:26+00:00",
    "title": "oklch-color-picker: 2.4.3 -> 2.4.4"
   },
   "601502": {
@@ -64869,9 +64930,19 @@
    "title": "positron-bin: 2026.11.1-4 -> 2026.12.0-353"
   },
   "601535": {
+   "examined": 1,
+   "failed_at": "2026-12-14T01:55:58+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "7b7c0ab9160d6ff4e0d2f1d8f2d8ed7f5cbf53e5",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "7b7c0ab9160d6ff4e0d2f1d8f2d8ed7f5cbf53e5",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49191092557,
    "status": "dispatched",
@@ -65060,6 +65131,8 @@
    "title": "phpExtensions.blackfire: 2026.11.4 -> 2026.12.2"
   },
   "601621": {
+   "examined": 1,
+   "final": "review (aarch64-linux): Process completed with exit code 143.; review (x86_64-linux): The hosted runner lost communication with the server. Anything in your workflow that terminates the ",
    "head": "3549ed62b64f8ab1b69a170e04dc6af4d15d47f5",
    "on_success": "nothing",
    "previous_run_id": null,
