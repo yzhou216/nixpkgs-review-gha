@@ -34629,9 +34629,21 @@
    "title": "openfga: 1.22.1 -> 1.23.0"
   },
   "591098": {
+   "examined": 1,
+   "failed_at": "2026-12-14T07:36:38+00:00",
+   "failed_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "8b403e6b6421312cd4f8051ddae0e18386ea5748",
    "on_success": "nothing",
    "previous_run_id": 46805281805,
+   "reported_head": "8b403e6b6421312cd4f8051ddae0e18386ea5748",
+   "reported_systems": [
+    "aarch64-darwin",
+    "aarch64-linux"
+   ],
    "requeued": true,
    "run_id": 49233993282,
    "status": "dispatched",
@@ -65704,9 +65716,6 @@
   "601535": {
    "examined": 1,
    "failed_at": "2026-12-14T01:55:58+00:00",
-   "failed_systems": [
-    "aarch64-darwin"
-   ],
    "final": "report: Process completed with exit code 1.",
    "head": "7b7c0ab9160d6ff4e0d2f1d8f2d8ed7f5cbf53e5",
    "on_success": "nothing",
