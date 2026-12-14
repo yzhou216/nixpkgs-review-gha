@@ -64845,12 +64845,32 @@
   },
   "601545": {
    "head": "8a62fbd9b6116497cbaa253729e76d5c7f14b35f",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49190534005,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T01:15:54+00:00",
    "title": "nbutools: 0-unstable-2023-06-06 -> 1.1"
   },
   "601548": {
    "head": "9956b8e25fd31bab18a89f5a560d792f433ce9ad",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49187963400,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T00:53:13+00:00",
    "title": "weaviate: 1.41.0 -> 1.41.3"
   },
   "601556": {
