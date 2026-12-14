@@ -64404,12 +64404,32 @@
   },
   "601035": {
    "head": "a61840953c5d8dc1bd0b31386b4977f86d9bc55a",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49218522195,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:19:26+00:00",
    "title": "grafanaPlugins.jaeger: 13.0.8 -> 13.0.9"
   },
   "601041": {
    "head": "1a55c6c097fd5b06d7acd2044bb6ed111655ddcb",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49217640371,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T05:12:25+00:00",
    "title": "grafanaPlugins.loki: 13.2.5 -> 13.2.6"
   },
   "601044": {
@@ -64544,9 +64564,19 @@
    "title": "prometheus-klipper-exporter: 0.16.0 -> 0.17.0"
   },
   "601091": {
+   "examined": 1,
+   "failed_at": "2026-12-14T05:12:16+00:00",
+   "failed_systems": [
+    "aarch64-darwin"
+   ],
+   "final": "report: Process completed with exit code 1.",
    "head": "7963ce2d1d5107d0ec72a4c8bd515bdcb6e55458",
    "on_success": "nothing",
    "previous_run_id": null,
+   "reported_head": "7963ce2d1d5107d0ec72a4c8bd515bdcb6e55458",
+   "reported_systems": [
+    "aarch64-darwin"
+   ],
    "requeued": true,
    "run_id": 49215209640,
    "status": "dispatched",
