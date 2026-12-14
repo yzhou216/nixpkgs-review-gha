@@ -5180,7 +5180,17 @@
   },
   "553452": {
    "head": "56a47ca8b528d3ba261448ac6161c754f4a3ae91",
-   "status": "requeue",
+   "on_success": "nothing",
+   "previous_run_id": null,
+   "requeued": true,
+   "run_id": 49234083935,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T07:18:26+00:00",
    "title": "ckbcomp: 1.242 -> 1.250"
   },
   "553462": {
@@ -34620,8 +34630,17 @@
   },
   "591098": {
    "head": "8b403e6b6421312cd4f8051ddae0e18386ea5748",
+   "on_success": "nothing",
    "previous_run_id": 46805281805,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49233993282,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T07:17:46+00:00",
    "title": "python3Packages.mail-parser: 4.10.0 -> 4.15.0"
   },
   "591103": {
@@ -50229,8 +50248,17 @@
   },
   "596053": {
    "head": "6f9a95cd4c6a0c456a10ca62f3bca7446254a1b8",
+   "on_success": "nothing",
    "previous_run_id": 46800516685,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49233021808,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T07:10:47+00:00",
    "title": "grafanaPlugins.tempo: 13.4.2 -> 13.5.1"
   },
   "596067": {
@@ -50250,8 +50278,17 @@
   },
   "596070": {
    "head": "e5702889ece19a02f34df4bf047e2991018c76dd",
+   "on_success": "nothing",
    "previous_run_id": 46794344708,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49232490807,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T07:06:57+00:00",
    "title": "python3Packages.pyfaidx: 0.9.2.3 -> 0.9.4"
   },
   "596094": {
@@ -50313,8 +50350,17 @@
   },
   "596124": {
    "head": "74fd4273dccbc71aeb573063d44c8e3a295cb818",
+   "on_success": "nothing",
    "previous_run_id": 46792732969,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49231987551,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T07:03:17+00:00",
    "title": "equicord: 2026-11-21 -> 2026-12-05"
   },
   "596129": {
@@ -50363,8 +50409,17 @@
   },
   "596201": {
    "head": "93c42c2e8f42a0cf31c2baad1eddc2062de2e308",
+   "on_success": "nothing",
    "previous_run_id": 46790348895,
-   "status": "requeue",
+   "requeued": true,
+   "run_id": 49231432123,
+   "status": "dispatched",
+   "systems": [
+    "x86_64-linux",
+    "aarch64-linux",
+    "aarch64-darwin"
+   ],
+   "time": "2026-12-14T06:59:26+00:00",
    "title": "python3Packages.jwcrypto: 1.6.1 -> 1.6.3"
   },
   "596209": {
@@ -65275,6 +65330,7 @@
    "title": "ginkgo: 2.35.0 -> 2.36.0"
   },
   "601293": {
+   "final": "cancelled after 4 hours",
    "head": "51aea69399f755ff84f96fbd10a3c35554531db1",
    "on_success": "nothing",
    "previous_run_id": null,
